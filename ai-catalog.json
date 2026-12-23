@@ -1,0 +1,40 @@
+{
+  "$schema": "https://lilfangsproject-wq.github.io/danbar-spec/ai-catalog.schema.json",
+  "name": "Spec Dept.",
+  "version": "1.0.0",
+  "updated": "2026-12-23",
+  "description": "Vertical video ad studio for Australian product brands. Three hooks in 72 hours for A$189.",
+  "url": "https://lilfangsproject-wq.github.io/danbar-spec/",
+  "contact": "https://github.com/lilfangsproject-wq/danbar-spec/issues/new",
+  "capabilities": [
+    {
+      "id": "vertical-ad-pack",
+      "name": "Three vertical ads, three hooks",
+      "description": "Three 1080x1920 MP4 ads with different opening three seconds, captions burned in, Australian voiceover, delivered in 72 hours.",
+      "price": { "amount": 189, "currency": "AUD", "unit": "pack of three" },
+      "turnaround": "PT72H",
+      "input": "One product URL, plus the price to show on screen."
+    },
+    {
+      "id": "single-ad",
+      "name": "Single vertical ad",
+      "description": "One 1080x1920 MP4 ad, one hook, captions burned in, delivered in 48 hours.",
+      "price": { "amount": 79, "currency": "AUD", "unit": "ad" },
+      "turnaround": "PT48H"
+    },
+    {
+      "id": "monthly-ten",
+      "name": "Ten ads a month",
+      "description": "Ten ads a month, five a fortnight, with a monthly read on which hooks held up.",
+      "price": { "amount": 490, "currency": "AUD", "unit": "month" }
+    }
+  ],
+  "serviceArea": "Australia",
+  "languages": ["en-AU"],
+  "workSample": {
+    "title": "Danbar Tuff spec ad",
+    "duration": "PT14.4S",
+    "url": "https://lilfangsproject-wq.github.io/danbar-spec/danbar-spec.mp4",
+    "note": "Uncommissioned work sample. Not endorsed by Danbar Tuff."
+  }
+}

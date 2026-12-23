@@ -1,0 +1,42 @@
+# Spec Dept. — robots.txt
+# Everyone is welcome, including AI crawlers. The page is a public work sample.
+
+User-agent: *
+Allow: /
+
+# AI crawlers, named explicitly so there is no ambiguity about training vs search vs
+# user-triggered agents. Same permissions as everyone else.
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: meta-externalagent
+Allow: /
+
+User-agent: cohere-ai
+Allow: /
+
+Sitemap: https://lilfangsproject-wq.github.io/danbar-spec/sitemap.xml

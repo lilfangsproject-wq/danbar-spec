@@ -1,0 +1,35 @@
+# Spec Dept.
+
+> Vertical video ad studio in Perth, Western Australia. Three hooks written, cut and voiced in
+> 72 hours for A$189. Works only with Australian product brands that sell and ship in Australia.
+
+## What it is
+- One-person studio. The same person writes, cuts, voices and quality-checks every file.
+- Deliverable: 1080 x 1920 MP4, 30 fps, h264, captions burned in plus a clean version.
+- Turnaround: 48 hours for one ad, 72 hours for a pack of three, ten a month delivered five a fortnight.
+- Brief required: none. One product URL plus the price to quote on screen.
+
+## Prices (AUD, paid ads usage included)
+- One ad: $79
+- Three ads, three hooks: $189 ($63 a video)
+- Ten ads a month: $490 ($49 a video)
+- Guarantee: if a pack does not beat the buyer's current best ad on hook rate or click through, the next pack is free.
+
+## Market comparison stated on the page
+- Australian UGC creator: $150-300 per video, 1-2 weeks.
+- Fiverr median listing: about US$70 (roughly A$105), 3-7 days.
+- Studio shoot day: $900+, about 3 weeks.
+
+## Work sample
+- Danbar Tuff spec ad: 14.4 s, uncut on the home page, made without the brand's involvement.
+- Source: https://lilfangsproject-wq.github.io/danbar-spec/danbar-spec.mp4
+
+## Not a fit
+- Anything needing a real face, a real customer or a testimonial.
+- Supplements, medical claims, before and after body shots.
+- Brands that need legal sign-off on every frame.
+
+## Links
+- Home: https://lilfangsproject-wq.github.io/danbar-spec/
+- Source repository: https://github.com/lilfangsproject-wq/danbar-spec
+- Start a pack: https://github.com/lilfangsproject-wq/danbar-spec/issues/new

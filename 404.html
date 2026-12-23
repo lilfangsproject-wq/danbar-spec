@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page not found — Spec Dept.</title>
+<meta name="robots" content="noindex,follow">
+<meta name="theme-color" content="#0b0b0c">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230b0b0c'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='19' fill='%23f7c400' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E">
+<style>
+@font-face{font-family:'Instrument';src:url(assets/fonts/instrument-serif-400-latin.woff2) format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:'JBM';src:url(assets/fonts/jetbrains-mono-latin.woff2) format('woff2');font-weight:100 800;font-display:swap}
+:root{--ink:#0b0b0c;--paper:#fff;--grey:#8f9089;--yellow:#f7c400;--red:#ad1620;--rule:#3a3a36}
+*{box-sizing:border-box}
+body{margin:0;min-height:100svh;background:var(--ink);color:#fff;display:grid;place-items:center;
+  font-family:system-ui,-apple-system,sans-serif;text-align:center;padding:24px;overflow:hidden}
+.stage{position:relative;width:100%;max-width:560px}
+.rail{position:absolute;left:4%;right:4%;top:34px;height:2px;background:rgba(255,255,255,.28)}
+.rail::before,.rail::after{content:"";position:absolute;top:-3px;width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,.4)}
+.rail::before{left:-4px}.rail::after{right:-4px}
+.digits{display:flex;justify-content:center;gap:clamp(10px,4vw,44px);height:clamp(120px,30vw,200px);
+  position:relative;z-index:2}
+.digit{font-family:'Instrument',Georgia,serif;font-size:clamp(88px,22vw,150px);line-height:1;
+  color:#fff;transform-origin:50% 0;position:relative;
+  animation:swing 4.6s cubic-bezier(.45,0,.55,1) infinite}
+.digit::before{content:"";position:absolute;left:50%;top:-36px;width:1px;height:36px;
+  background:rgba(255,255,255,.35);transform:translateX(-.5px)}
+.digit:nth-child(1){animation-delay:-.2s}
+.digit:nth-child(2){animation-delay:-1.5s}
+.digit:nth-child(3){animation-delay:-2.9s}
+@keyframes swing{0%,100%{transform:rotate(-6deg)}50%{transform:rotate(6deg)}}
+h1{font-family:'Instrument',Georgia,serif;font-weight:400;font-size:clamp(24px,5vw,34px);
+  margin:26px 0 10px;letter-spacing:-.01em}
+p{color:var(--grey);margin:0 auto;max-width:38ch;line-height:1.55;font-size:15.5px}
+.acts{display:flex;gap:10px;justify-content:center;margin-top:26px;flex-wrap:wrap}
+a{display:inline-block;text-decoration:none;font-family:'JBM',monospace;font-size:11.5px;
+  letter-spacing:.12em;text-transform:uppercase;padding:13px 20px;border-radius:2px;
+  border:1px solid var(--rule);color:#fff}
+a.pri{background:var(--yellow);color:#17170f;border-color:var(--yellow)}
+a:hover{border-color:#fff}
+a.pri:hover{background:#fff;border-color:#fff}
+.mono{position:fixed;left:0;right:0;bottom:16px;font-family:'JBM',monospace;font-size:10.5px;
+  letter-spacing:.14em;text-transform:uppercase;color:#8f9089;font-size:11.5px}
+@media(prefers-reduced-motion:reduce){.digit{animation:none;transform:rotate(-4deg)}}
+</style>
+</head>
+<body>
+  <main class="stage">
+    <div class="rail" aria-hidden="true"></div>
+    <div class="digits" role="img" aria-label="404">
+      <span class="digit" aria-hidden="true">4</span>
+      <span class="digit" aria-hidden="true">0</span>
+      <span class="digit" aria-hidden="true">4</span>
+    </div>
+    <h1>This page came off its hook</h1>
+    <p>The link may be old, or the page moved. The rate card and the ad are still where you left them.</p>
+    <div class="acts">
+      <a class="pri" href="/danbar-spec/">Back to the rate card</a>
+      <a href="https://github.com/lilfangsproject-wq/danbar-spec/issues/new">Start a pack</a>
+    </div>
+  </main>
+  <div class="mono">Spec Dept. · 404</div>
+</body>
+</html>
