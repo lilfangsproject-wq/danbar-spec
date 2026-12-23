@@ -1,7 +1,7 @@
 {
   "name": "Spec Dept.",
   "version": "1.0.0",
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "description": "Vertical video ad studio for product brands. Three hooks in 72 hours for $189.",
   "url": "https://lilfangsproject-wq.github.io/danbar-spec/",
   "contact": "https://github.com/lilfangsproject-wq/danbar-spec/issues/new",
@@ -29,6 +29,9 @@
     }
   ],
   "serviceArea": "Worldwide",
+  "payment": "First pack invoiced after delivery, then seven-day terms.",
+  "terms": "https://lilfangsproject-wq.github.io/danbar-spec/terms.html",
+  "notes": "No paying client yet: no client logos or testimonials on the site. Uncommissioned work sample only.",
   "languages": ["en"],
   "workSample": {
     "title": "Danbar Tuff spec ad",

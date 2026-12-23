@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Terms — Spec Dept.</title>
+<meta name="description" content="How a Spec Dept. ad pack works: what you get, when it is invoiced, who owns the files, and what happens if it misses.">
+<link rel="canonical" href="https://lilfangsproject-wq.github.io/danbar-spec/terms.html">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#0a0a0b">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230a0a0b'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='19' fill='%23f7c400' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E">
+<link rel="preload" href="assets/fonts/anton-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Anton;src:url(assets/fonts/anton-latin.woff2) format('woff2');font-weight:400;font-display:swap;unicode-range:U+0000-00FF}
+@font-face{font-family:Archivo;src:url(assets/fonts/archivo-latin.woff2) format('woff2');font-weight:100 900;font-display:swap;unicode-range:U+0000-00FF}
+@font-face{font-family:'JBM';src:url(assets/fonts/jetbrains-mono-latin.woff2) format('woff2');font-weight:100 800;font-display:swap;unicode-range:U+0000-00FF}
+:root{--ink:#0a0a0b;--paper:#f7f7f4;--grey:#a9a9a4;--yellow:#f7c400;--rule:rgba(247,247,244,.15);--m:clamp(20px,4.4vw,68px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ink);color:var(--paper);font-family:Archivo,system-ui,-apple-system,sans-serif;
+  font-size:16px;line-height:1.62;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:760px;margin:0 auto;padding:clamp(56px,9vh,110px) var(--m) clamp(48px,8vh,90px)}
+.top{display:flex;justify-content:space-between;align-items:baseline;gap:16px;margin-bottom:clamp(36px,6vh,64px)}
+.wordmark{font-family:Anton,Impact,sans-serif;font-size:16px;letter-spacing:.055em;text-transform:uppercase;
+  text-decoration:none;display:flex;align-items:center;gap:7px}
+.wordmark i{width:6px;height:6px;background:var(--yellow);border-radius:50%;display:block}
+.back{font-family:'JBM',monospace;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--grey);
+  text-decoration:none;border-bottom:1px solid var(--rule);padding-bottom:2px}
+.back:hover{color:var(--paper);border-color:var(--paper)}
+h1{font-family:Anton,Impact,sans-serif;font-weight:400;font-size:clamp(40px,6vw,72px);line-height:.9;
+  letter-spacing:.01em;text-transform:uppercase;margin:0 0 14px}
+.stamp{font-family:'JBM',monospace;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--grey);
+  margin:0 0 clamp(34px,5vh,54px);padding-bottom:clamp(18px,3vh,26px);border-bottom:1px solid var(--rule)}
+h2{font-family:Anton,Impact,sans-serif;font-weight:400;font-size:clamp(19px,2.2vw,24px);line-height:1.1;
+  text-transform:uppercase;letter-spacing:.02em;margin:clamp(34px,5vh,48px) 0 10px}
+h2:first-of-type{margin-top:0}
+p{margin:0 0 12px;color:#d2d1cb;max-width:62ch}
+b{color:var(--paper)}
+ul{margin:0 0 14px;padding:0 0 0 18px;color:#d2d1cb}
+li{margin-bottom:7px}
+.price{display:grid;grid-template-columns:1fr auto;gap:2px 18px;border-top:1px solid var(--rule);margin:18px 0 6px;padding-top:5px}
+.price div{display:contents}
+.price span{padding:14px 0;border-bottom:1px solid var(--rule);font-size:15px;color:#d2d1cb}
+.price .n{font-variant-numeric:tabular-nums;font-weight:700;color:var(--paper);white-space:nowrap}
+.price .n small{display:block;font-family:'JBM',monospace;font-size:10.5px;font-weight:400;letter-spacing:.08em;
+  text-transform:uppercase;color:var(--grey);text-align:right}
+.cta{display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center;margin-top:14px}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 22px;text-decoration:none;background:var(--yellow);
+  color:#141208;font-weight:700;font-size:13px;letter-spacing:.09em;text-transform:uppercase;border:1px solid var(--yellow)}
+.btn:hover{background:#ffd83a}
+.plain-link{color:var(--paper);font-size:14.5px;text-decoration:none;border-bottom:1px solid rgba(247,247,244,.3);
+  padding-bottom:2px}
+.plain-link:hover{border-color:var(--yellow)}
+footer{border-top:1px solid var(--rule);margin-top:clamp(44px,7vh,70px);padding-top:22px}
+footer p{color:var(--grey);font-size:13px;line-height:1.6;max-width:60ch;margin:0 0 8px}
+footer a{color:var(--grey);text-decoration:none;border-bottom:1px solid rgba(156,156,150,.35)}
+footer a:hover{color:var(--paper)}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <div class="top">
+    <a class="wordmark" href="/danbar-spec/"><i aria-hidden="true"></i>Spec Dept.</a>
+    <a class="back" href="/danbar-spec/">Back to the film</a>
+  </div>
+
+  <h1>Terms</h1>
+  <p class="stamp">Last updated 24 December 2026 · these are short on purpose</p>
+
+  <h2>Who you are dealing with</h2>
+  <p>Spec Dept. is one person: Seth, working from Perth, Western Australia. There is no company behind
+    him, no account manager and no sales team. Reply to any Spec Dept. email and you are talking to the
+    person who cuts the file.</p>
+
+  <h2>What you are buying</h2>
+  <p>Video ad production. You send a product link, I write the hooks, cut the ads, record the voice and
+    deliver finished files.</p>
+  <div class="price">
+    <div><span>One ad, one hook</span><span class="n">$79<small>48 hours</small></span></div>
+    <div><span>Three ads, three hooks</span><span class="n">$189<small>72 hours</small></span></div>
+    <div><span>Ten ads a month</span><span class="n">$490<small>five a fortnight</small></span></div>
+  </div>
+  <p>Prices are USD. Paid ad usage is included at every price.</p>
+
+  <h2>What you send</h2>
+  <ul>
+    <li>The product URL, and the price you want shown on screen.</li>
+    <li>Where the invoice goes.</li>
+    <li>Product photos or footage if you have them. If you send them, you are confirming you have the
+      right to use them.</li>
+  </ul>
+  <p>That is the whole brief. No call, no deck, no retainer.</p>
+
+  <h2>Turnaround</h2>
+  <p>The clock starts when the product link and the price arrive on a working day, Perth time (GMT+8).
+    One ad is 48 hours, a pack of three is 72. If I miss that window and you have not caused the delay,
+    tell me and the pack is free.</p>
+
+  <h2>Changes</h2>
+  <p>One round of changes on every cut, free, if you ask within seven days of delivery. That covers the
+    price on screen, the text, the order of the beats and the voice. Further rounds are quoted before I
+    start them, and I will tell you if a change is going to cost extra rather than invoicing you for a
+    surprise.</p>
+
+  <h2>Payment</h2>
+  <p>Your first pack is invoiced on delivery, with seven days to pay. Nothing is charged before the files
+    are with you. After that, invoices are on seven-day terms.</p>
+
+  <h2>Who owns what</h2>
+  <p>You get the finished files and a worldwide, perpetual licence to run them as paid or organic
+    advertising on any platform, with no per-platform fee and no renewal. Cut them, re-caption them, run
+    them for as long as they work.</p>
+  <p>I keep the right to show the finished ad as a work sample here and in my portfolio. Tell me before
+    delivery if you would rather I did not, and it stays off the site.</p>
+
+  <h2>Samples and credits</h2>
+  <p>The Danbar Tuff film on the home page was made without that brand's involvement, is not endorsed by
+    them, and was not paid for. It is labelled that way everywhere it appears.</p>
+
+  <h2>What I will not make</h2>
+  <ul>
+    <li>Medical, health or supplement claims, and before/after body shots.</li>
+    <li>Anything using a real person's face, voice or customer story without their written permission.</li>
+    <li>Ads that imply a brand has endorsed something it has not.</li>
+    <li>Work that needs legal sign-off on every frame. I cannot promise that turnaround.</li>
+  </ul>
+
+  <h2>If it is not right</h2>
+  <p>If a delivered pack gets the brief wrong — wrong price, wrong product, broken captions — tell me
+    within seven days. I fix it or you do not pay for it. Nothing is paid up front on the first pack, so
+    there is nothing to refund.</p>
+  <p>The performance guarantee is separate and measurable: if a pack does not beat your current best ad on
+    hook rate or click-through, the next pack is free. You can check that yourself in Ads Manager.</p>
+
+  <h2>The limits</h2>
+  <p>I cannot promise a particular return on ad spend, a particular cost per acquisition or that a
+    platform will approve a creative. What I promise is the files, the deadline and the fix above. My
+    liability is limited to what you paid for the pack.</p>
+  <p>These terms are governed by the law of Western Australia. Nothing here removes rights you have under
+    Australian Consumer Law.</p>
+
+  <h2>Start</h2>
+  <div class="cta">
+    <a class="btn" href="https://github.com/lilfangsproject-wq/danbar-spec/issues/new?title=Pack%20of%20three&body=Product%20URL%3A%0APrice%20to%20show%3A%0AInvoice%20to%3A">Start a pack</a>
+    <a class="plain-link" href="/danbar-spec/">Watch the film first</a>
+  </div>
+
+  <footer>
+    <p>Spec Dept. · Perth, Western Australia · one person, no agency. No cookies, no trackers, no
+      analytics on this page.</p>
+    <p><a href="/danbar-spec/">Home</a> · <a href="https://github.com/lilfangsproject-wq/danbar-spec">Source</a></p>
+  </footer>
+</main>
+</body>
+</html>

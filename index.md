@@ -1,6 +1,6 @@
 # Spec Dept.
 
-Three ads, cut in a weekend. Vertical video ad studio, working with brands worldwide.
+Three vertical ads in 72 hours. One-person studio, working with brands anywhere.
 
 You send one link. I write the hook, cut three versions and voice them, and the files are yours
 72 hours later. No call, no brief document, no retainer.
@@ -13,7 +13,7 @@ You send one link. I write the hook, cut three versions and voice them, and the 
 | Three ads, three hooks | $189 | 63 | 72 hours |
 | Ten a month | $490 | 49 | 5 a fortnight |
 
-Paid ads usage included. Payment on delivery the first time, then invoice on seven day terms.
+Paid ads usage included. Your first pack is invoiced after delivery, then seven day terms. Nothing is charged before the files land.
 
 ## Against the market
 
@@ -46,7 +46,17 @@ Made without the brand's involvement as an uncommissioned work sample, not endor
 **What if the ads are no good?** If a pack does not beat your current best ad on hook rate or click
 through, the next pack is free.
 
-**Who is behind it?** One person. No account managers, no offshore edit queue.
+**Who is behind it?** Seth, in Perth, Western Australia. One person writes, cuts, voices and checks
+every file. No account managers, no offshore edit queue.
+
+**Have you done this for anyone else?** Not for money yet. The film above is the whole portfolio, which
+is why the first pack is invoiced after delivery and why the starting rate is held for two years.
+
+## No client list
+
+There are no client logos or testimonials on the site, because no brand has paid for an ad yet. What
+stands in for them: a finished film, the exact pack contents, a written price, a written terms page, and
+an invoice that arrives after delivery.
 
 ## Not a fit
 
@@ -57,7 +67,9 @@ through, the next pack is free.
 
 ## Links
 
+- Terms: https://lilfangsproject-wq.github.io/danbar-spec/terms.html
 - Start a pack: https://github.com/lilfangsproject-wq/danbar-spec/issues/new
 - Source: https://github.com/lilfangsproject-wq/danbar-spec
 
-Published 2026-12-23. Contact through the issue tracker above.
+Published 2026-12-23, updated 2026-12-24. Orders through the issue link above, or reply to the email
+that brought you to the site.

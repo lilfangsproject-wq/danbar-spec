@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Spec Dept. — three vertical ads in 72 hours</title>
-<meta name="description" content="Vertical video ads for product brands. Three hooks written, cut and voiced in 72 hours for $189. Send one link, no brief, paid ads usage included.">
+<meta name="description" content="Vertical video ads for product brands. Three hooks written, cut and voiced in 72 hours for $189. One link is the brief, paid ads usage included, and your first pack is invoiced after delivery.">
 <link rel="canonical" href="https://lilfangsproject-wq.github.io/danbar-spec/">
 <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
 <meta name="theme-color" content="#0a0a0b">
@@ -13,7 +13,7 @@
 <meta property="og:type" content="website">
 <meta property="og:locale" content="en_US">
 <meta property="og:title" content="Spec Dept. — three vertical ads in 72 hours">
-<meta property="og:description" content="Three hooks written, cut and voiced in 72 hours for $189. One link is the brief.">
+<meta property="og:description" content="Three hooks written, cut and voiced in 72 hours for $189. One link is the brief. Nothing is invoiced until the files land.">
 <meta property="og:url" content="https://lilfangsproject-wq.github.io/danbar-spec/">
 <meta property="og:image" content="https://lilfangsproject-wq.github.io/danbar-spec/poster.jpg">
 <meta property="og:image:width" content="1080">
@@ -38,6 +38,7 @@
       "priceRange": "$79-$490",
       "currenciesAccepted": "USD",
       "areaServed": { "@type": "Place", "name": "Worldwide" },
+      "address": { "@type": "PostalAddress", "addressLocality": "Perth", "addressRegion": "WA", "addressCountry": "AU" },
       "founder": { "@id": "https://lilfangsproject-wq.github.io/danbar-spec/#person" },
       "sameAs": ["https://github.com/lilfangsproject-wq/danbar-spec"],
       "makesOffer": [
@@ -120,7 +121,7 @@ p{margin:0}
 .vs-capsule-nav-link:hover,.vs-capsule-nav-link:focus-visible{color:var(--paper)}
 .vs-capsule-nav-link[aria-current]{color:#141208;background:var(--paper);box-shadow:0 2px 10px -3px rgba(0,0,0,.6)}
 .vs-capsule-nav-link:focus-visible{outline:2px solid var(--yellow);outline-offset:2px}
-@media(max-width:520px){.vs-capsule-nav{font-size:13.5px}.vs-capsule-nav-link{padding:9px 12px}}
+@media(max-width:520px){.vs-capsule-nav{font-size:12.5px;letter-spacing:-.01em}.vs-capsule-nav-link{padding:8px 10px}}
 
 /* ---------------- hero ---------------- */
 .hero{position:relative;min-height:100svh;display:grid;grid-template-columns:1.05fr .95fr;
@@ -165,6 +166,9 @@ h1 .l2{display:block;padding-left:.06em}
 
 /* ---------------- sections ---------------- */
 section{padding:clamp(64px,9vh,120px) 0;border-bottom:1px solid var(--rule)}
+/* sections that also carry .wrap lost their vertical rhythm to the .wrap shorthand */
+section.wrap{padding-top:clamp(64px,9vh,120px);padding-bottom:clamp(64px,9vh,120px)}
+section[id]{scroll-margin-top:76px}
 .sec-head{display:flex;align-items:baseline;gap:18px;margin-bottom:clamp(30px,4vh,52px)}
 .sec-head .rule-line{flex:1;height:1px;background:var(--rule);transform-origin:0 50%}
 h2{font-size:clamp(30px,4.4vw,58px);letter-spacing:.008em}
@@ -266,7 +270,7 @@ h2{font-size:clamp(30px,4.4vw,58px);letter-spacing:.008em}
 .tiers .amt{font-family:Anton,Impact,sans-serif;font-size:clamp(28px,2.8vw,38px);letter-spacing:.008em;line-height:1;white-space:nowrap;font-variant-numeric:tabular-nums}
 .tiers .amt small{font-family:'JBM',monospace;font-size:11px;letter-spacing:.08em;color:var(--grey);display:block;text-align:right;margin-top:2px}
 .tiers li.pick{background:linear-gradient(90deg,rgba(247,196,0,.06),transparent 70%);position:relative}
-.tiers li.pick::before{content:"Most taken";position:absolute;left:0;top:-9px;font-family:'JBM',monospace;
+.tiers li.pick::before{content:"Best value";position:absolute;left:0;top:-9px;font-family:'JBM',monospace;
   font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:#141208;background:var(--yellow);padding:2px 7px}
 .tiers li.pick .who{padding-left:0}
 .stack{margin-top:clamp(28px,3.6vh,38px);border:0;border-top:1px solid var(--rule);padding:clamp(18px,2.4vh,24px) 0 0}
@@ -338,6 +342,44 @@ footer{padding:clamp(40px,6vh,64px) 0 clamp(34px,5vh,52px)}
 .foot a{color:var(--grey);text-decoration:none;border-bottom:1px solid rgba(156,156,150,.35)}
 .foot a:hover{color:var(--paper);border-color:var(--paper)}
 
+.cta-note{font-family:Archivo,sans-serif;font-size:13.5px;line-height:1.62;letter-spacing:0;
+  text-transform:none;color:#a9a9a4;max-width:46ch;margin-top:4px}
+.cta-note b{color:var(--paper)}
+
+/* ---------------- trust strip ---------------- */
+.trust{border-bottom:1px solid var(--rule);background:var(--ink);padding-bottom:8px}
+.trust-in{max-width:1180px;margin:0 auto;padding:0 var(--m);display:grid;grid-template-columns:repeat(4,1fr)}
+.trust-in div{padding:20px 14px 12px 0;border-right:1px solid var(--rule-2);
+  font-family:'JBM',monospace;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--grey)}
+.trust-in div:last-child{border-right:0}
+.trust-in b{display:block;font-family:Archivo,sans-serif;font-size:14.5px;font-weight:600;letter-spacing:-.01em;
+  text-transform:none;color:var(--paper);margin-bottom:2px}
+@media(max-width:760px){
+  .trust-in{grid-template-columns:1fr 1fr}
+  .trust-in div{padding:14px 12px 14px 0}
+  .trust-in div:nth-child(2){border-right:0}
+  .trust-in div:nth-child(n+3){border-top:1px solid var(--rule-2)}
+  .trust-in b{font-size:13.5px}
+}
+
+/* ---------------- studio: no logos, no quotes ---------------- */
+.plain{display:grid;grid-template-columns:1.06fr .94fr;gap:clamp(26px,5vw,64px);align-items:start}
+@media(max-width:860px){.plain{grid-template-columns:1fr}}
+.plain p{color:#cbcac4;font-size:16.5px;line-height:1.62;max-width:46ch}
+.plain p+p{margin-top:15px}
+.plain p b{color:var(--paper)}
+.sig{display:flex;align-items:center;gap:10px;margin-top:26px;padding-top:18px;border-top:1px solid var(--rule-2)}
+.sig i{width:7px;height:7px;border-radius:50%;background:var(--yellow);display:block;flex:none}
+.deal{border:1px solid var(--rule);background:var(--ink-2);padding:clamp(20px,3vw,30px)}
+.deal h3{font-family:'JBM',monospace;font-size:11px;font-weight:400;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--grey);margin:0 0 16px}
+.deal ul{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.deal li{display:grid;grid-template-columns:15px 1fr;gap:11px;font-size:14.5px;line-height:1.5;color:#d2d1cb}
+.deal li svg{width:13px;height:13px;margin-top:4px;color:var(--yellow);flex:none}
+.deal-link{display:inline-block;margin-top:20px;font-family:'JBM',monospace;font-size:11px;letter-spacing:.1em;
+  text-transform:uppercase;color:var(--paper);text-decoration:none;border-bottom:1px solid var(--yellow);padding-bottom:2px}
+.deal-link:hover{color:var(--yellow)}
+
 /* reveals */
 .reveal{opacity:0;transform:translateY(18px);transition:opacity .7s cubic-bezier(.2,.7,.3,1),transform .7s cubic-bezier(.2,.7,.3,1)}
 .reveal.in{opacity:1;transform:none}
@@ -354,6 +396,7 @@ footer{padding:clamp(40px,6vh,64px) 0 clamp(34px,5vh,52px)}
       <ul class="vs-capsule-nav-list">
         <li><a class="vs-capsule-nav-link" href="#film" aria-current="page">The film</a></li>
         <li><a class="vs-capsule-nav-link" href="#frames">Frames</a></li>
+        <li><a class="vs-capsule-nav-link" href="#studio">Studio</a></li>
         <li><a class="vs-capsule-nav-link" href="#rate">Rate</a></li>
         <li><a class="vs-capsule-nav-link" href="#answers">Answers</a></li>
         <li><a class="vs-capsule-nav-link" href="#start">Start</a></li>
@@ -372,7 +415,7 @@ footer{padding:clamp(40px,6vh,64px) 0 clamp(34px,5vh,52px)}
         <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4 12.5 8l-4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
       </a>
       <a class="btn btn-ghost" href="#film">Watch the ad</a>
-      <span class="price-note">$189 for three · $79 for one</span>
+      <span class="price-note">$189 for three · $79 for one · nothing invoiced until the files land</span>
     </div>
   </div>
   <div class="hero-media">
@@ -385,14 +428,25 @@ footer{padding:clamp(40px,6vh,64px) 0 clamp(34px,5vh,52px)}
   </div>
 </header>
 
+<div class="trust" aria-label="How the job runs">
+  <div class="trust-in">
+    <div><b>Nothing up front</b>First pack invoiced on delivery</div>
+    <div><b>72 hours</b>Link in, three cuts out</div>
+    <div><b>Usage included</b>Paid ads, worldwide, no renewal</div>
+    <div><b>One person</b>Same hands, first frame to last</div>
+  </div>
+</div>
+
 <section id="film" class="wrap">
   <div class="sec-head"><h2>The film, beat by beat</h2><span class="rule-line reveal" aria-hidden="true"></span></div>
   <div class="film">
     <div class="film-side reveal">
       <p>The hook is the product. Under three seconds to stop a thumb, then a reason to keep watching,
         then a price on screen. Everything else is craft.</p>
-      <p>This one was made for a chew toy brand that did not ask for it. No brief came from them,
-        no money changed hands, and they have not endorsed it. It exists to show what $63 buys.</p>
+      <p>This one was made without a brief and without a client. Danbar Tuff never asked for it,
+        never paid for it and has not endorsed it. It is here so you can judge the cut itself
+        before you spend anything, which is a fairer test than a quote from someone you have
+        never met.</p>
       <ul class="beats">
         <li><span class="t">0.0s</span><span><b>Hook</b>“Every toy dies in 3 days.” Accusation first, product second.</span></li>
         <li><span class="t">3.6s</span><span><b>The problem</b>The dog destroys everything. Show the damage, not the claim.</span></li>
@@ -440,7 +494,7 @@ footer{padding:clamp(40px,6vh,64px) 0 clamp(34px,5vh,52px)}
           <span class="who">Three ads, three hooks</span>
           <span class="amt">$189<small>72 hours</small></span>
           <span class="what">Three different first three seconds on the same product, so you learn which hook the
-            platform likes instead of guessing. This is the one people buy.</span>
+            platform rewards instead of guessing. Start here if you have never run this product before.</span>
         </li>
         <li>
           <span class="who">Ten a month</span>
@@ -496,7 +550,45 @@ footer{padding:clamp(40px,6vh,64px) 0 clamp(34px,5vh,52px)}
     <dt>Why is it this cheap?</dt>
     <dd>Because there is no crew, no studio, no account manager and no office. One person, one machine,
       the same files a studio would hand you.</dd>
+    <dt>Have you done this for anyone else?</dt>
+    <dd>Not for money yet. The film above is the whole portfolio. That is why your first pack is
+      invoiced after it is delivered, and why the price you start at is the price you keep for two
+      years. Send the product and I will tell you whether it is a fit before you commit to anything.</dd>
+    <dt>Who am I dealing with?</dt>
+    <dd>Seth, in Perth, Western Australia. I write, cut, voice and check every file myself. There is no
+      account manager and no edit queue, so the reply you get comes from the person doing the work.
+      Expect an answer inside one working day, Perth time.</dd>
   </dl>
+</section>
+
+<section id="studio" class="wrap">
+  <div class="sec-head"><h2>No logos. No quotes.</h2><span class="rule-line reveal" aria-hidden="true"></span></div>
+  <div class="plain">
+    <div class="reveal">
+      <p>You are early. No brand has paid me for an ad yet, so there is no client wall on this page and
+        nobody I could honestly quote. A logo wall is easy to mock up and it does not survive one phone
+        call to the brand, so it is not here.</p>
+      <p>What is here instead: a finished film cut to the standard a paying job gets, the exact files a
+        pack contains, a written price, and an invoice that arrives after the work does.</p>
+      <p><b>Being early is the discount.</b> The rate you buy at is the rate you keep for two years. Your
+        first pack is invoiced on delivery, so if the work is not worth paying for, you owe nothing.</p>
+      <div class="sig"><i aria-hidden="true"></i><span class="mono">Seth · Perth, Western Australia · GMT+8</span></div>
+    </div>
+    <div class="reveal">
+      <div class="deal">
+        <h3>The deal, in writing</h3>
+        <ul>
+          <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m3.5 8.5 3 3 6-7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Three 1080 × 1920 cuts in 72 hours, or one in 48</span></li>
+          <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m3.5 8.5 3 3 6-7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Captions burned in, plus a clean version of each cut</span></li>
+          <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m3.5 8.5 3 3 6-7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg><span>One round of changes on every cut, no charge</span></li>
+          <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m3.5 8.5 3 3 6-7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Paid ad usage, worldwide, no expiry and no renewal</span></li>
+          <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m3.5 8.5 3 3 6-7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Invoiced after delivery on your first pack, then 7-day terms</span></li>
+          <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m3.5 8.5 3 3 6-7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg><span>I may show the finished ad as a sample unless you tell me not to</span></li>
+        </ul>
+        <a class="deal-link" href="terms.html">Full terms of service</a>
+      </div>
+    </div>
+  </div>
 </section>
 
 <section class="wrap">
@@ -528,26 +620,33 @@ footer{padding:clamp(40px,6vh,64px) 0 clamp(34px,5vh,52px)}
     <div class="vs-cta-banner-ring" aria-hidden="true"><i></i></div>
     <div class="vs-cta-banner-in">
       <h2>Send one link. Three ads back by Friday.</h2>
-      <p>Open an issue with the product URL and the price to show on screen. That is the whole brief.
-        First three packs are invoiced after delivery, so nothing is paid up front.</p>
+      <p>The brief is the product URL and the price to put on screen. Nothing else is needed, and
+        nothing is invoiced until the files are with you.</p>
       <div class="vs-cta-actions">
-        <a class="vs-cta-btn" href="https://github.com/lilfangsproject-wq/danbar-spec/issues/new?title=Pack%20of%20three&body=Product%20URL%3A%0APrice%20to%20show%3A">
+        <a class="vs-cta-btn" href="https://github.com/lilfangsproject-wq/danbar-spec/issues/new?title=Pack%20of%20three&body=Product%20URL%3A%0APrice%20to%20show%3A%0AInvoice%20to%3A">
           <span class="vs-cta-btn-body">Start a pack
             <svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true"><path d="M3 8h9M8.5 4 12.5 8l-4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
           </span>
         </a>
-        <a class="vs-cta-link" href="#rate">See the rate card first</a>
+        <a class="vs-cta-link" href="terms.html">Read the terms first</a>
       </div>
+      <p class="cta-note">
+        That opens a one-line order form: product URL, price to show, where the invoice goes. Prefer
+        email? Reply to the message that brought you here and I will take it from that thread.
+      </p>
     </div>
   </div>
 </section>
 
 <footer class="wrap">
   <div class="foot">
-    <p>Danbar Tuff is a real brand. This ad was made without their involvement as an uncommissioned work
-      sample and is not endorsed by them. Footage and frames generated with AI; product shapes taken from
-      the brand's own product images. Prices in USD.</p>
-    <p><a href="https://github.com/lilfangsproject-wq/danbar-spec">Source</a> ·
+    <p>Spec Dept. is one person: Seth, in Perth, Western Australia, working with brands anywhere.
+      This page sets no cookies and runs no trackers or analytics.</p>
+    <p>Danbar Tuff has not commissioned, paid for or endorsed the ad shown here. It is an
+      uncommissioned work sample. Footage generated with AI; product shapes taken from the brand's
+      own product images. Prices in USD.</p>
+    <p><a href="terms.html">Terms</a> ·
+      <a href="https://github.com/lilfangsproject-wq/danbar-spec">Source</a> ·
       <a href="https://github.com/lilfangsproject-wq/danbar-spec/issues/new">Start a pack</a> ·
       Spec Dept. · 2026</p>
   </div>

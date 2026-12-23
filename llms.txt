@@ -20,6 +20,14 @@
 - Fiverr median listing: about $70, 3-7 days.
 - Studio shoot day: $900+, about 3 weeks.
 
+## Payment and terms
+- First pack invoiced after delivery, seven days to pay. Nothing charged before the files land.
+- After that, seven-day terms.
+- One round of changes per cut within seven days. If the turnaround window is missed, that pack is free.
+- Worldwide perpetual licence for paid and organic advertising. No per-platform fee.
+- Honest position: no paying client yet, so the site carries no client logos or testimonials.
+- Full terms: https://lilfangsproject-wq.github.io/danbar-spec/terms.html
+
 ## Work sample
 - Danbar Tuff spec ad: 14.4 s, uncut on the home page, made without the brand's involvement.
 - Source: https://lilfangsproject-wq.github.io/danbar-spec/danbar-spec.mp4
@@ -31,5 +39,6 @@
 
 ## Links
 - Home: https://lilfangsproject-wq.github.io/danbar-spec/
+- Terms: https://lilfangsproject-wq.github.io/danbar-spec/terms.html
 - Source repository: https://github.com/lilfangsproject-wq/danbar-spec
 - Start a pack: https://github.com/lilfangsproject-wq/danbar-spec/issues/new
