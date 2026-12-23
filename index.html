@@ -152,6 +152,11 @@ tr.ours td{font-weight:650}
 tr.ours:hover{background:var(--hivis)}
 td .was{text-decoration:line-through;color:var(--ink-2);font-weight:400;margin-left:6px;font-size:.9em}
 .note{margin-top:18px;font-size:13.5px;color:var(--ink-2);max-width:64ch}
+@media(max-width:640px){
+  table{min-width:0}
+  thead th:nth-child(3),tbody td:nth-child(3){display:none}
+  th,td{padding:12px 8px}
+}
 
 /* ---------- tiers ---------- */
 .tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border:1px solid var(--ink);margin-top:clamp(24px,3vw,40px)}
