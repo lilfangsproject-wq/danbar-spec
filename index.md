@@ -1,15 +1,19 @@
 # Hook Dept.
 
-Vertical ads for 4WD, trade and workshop gear, built from the product's own spec sheet. One-person
-studio working with brands anywhere.
+Every ad your company needs, made by one person, from one link. Video, hooks, statics, carousels,
+cutdowns, crops, launch notes. Any product, any market.
 
-You send one link and the price to put on screen. The first hook is free: one finished cut of your own
-product, made before any money is discussed. After that, three cuts in 72 hours for $189.
+You send one product link and the price to put on screen. The first ad is free: one finished cut of your
+own product, made before any money is discussed and never invoiced.
 
-Most agencies do not understand machinery. I was a mechanical fitter, so the load rating, the thread
-pitch and the thing that actually fails are not a research task.
+## Why it is easy
 
-## The free hook
+No brief. No call. No onboarding document. The brief is the product link.
+The clock starts when the link arrives, not when a meeting gets booked.
+The person who writes the hook cuts the file and answers the email. There is no account manager in
+between, because there is no agency.
+
+## The free ad
 
 One finished 8 to 15 second vertical cut of your product, captioned, made to run. No invoice, no
 obligation, no card. A handful a week, while slots last. Tell me the product and I will say whether I
@@ -19,92 +23,75 @@ think I can beat what you are already running.
 
 | Bought as | Price | Per video | Delivery |
 |---|---|---|---|
-| The first hook on your product | $0 | 0 | 2 working days |
+| The first ad on your product | $0 | 0 | 48 hours |
 | Ten written hooks | $29 | - | 48 hours |
 | One ad | $79 | 79 | 48 hours |
 | Three ads, three hooks | $189 | 63 | 72 hours |
 | Ten a month | $490 | 49 | 5 a fortnight |
+| The ad department, monthly | $2,900 | - | up to 20 assets a month |
 
 USD. Paid ads usage included at every price. The pack is invoiced after delivery, then seven day terms.
-Nothing is charged before the files land.
+Nothing is charged before the files land. The ad department is one client at a time, so it is asked for,
+not ordered.
 
-## Worked examples
+## What we make
 
-Three briefs I wrote myself, for products nobody paid me to make. None of these brands have seen them.
-Each one shows the hooks, the build, the delivered files and the price. Every number in them comes from
-that brand's published spec sheet, never from me.
+Vertical video ads. Written hooks, ranked. Statics. Carousels. Cutdowns at 6, 10 and 15 seconds. Crops at
+1:1, 4:5, 16:9 and 9:16. Thumbnails. Scripts. Landing page copy. Launch notes. Translations. Anything
+else: describe it and get a fixed quote before work starts.
 
-**Canopy drawer kit, $1,850 fitted.** Hooks: "This drawer fits. Your fridge doesn't." / "Ten
-millimetres. That's what stops the slide closing." / "Nobody checks the lid height until the drawers are
-already in." Build: the gap, the drawing with internal height, the slide closing on a run planned right,
-the price with a fitment end card.
+## The work on the page
 
-**Hydraulic quick-couplers, $60 to $140.** Hooks: "Same thread. Different pressure rating. One of them
-costs you a pump." / "The cheap one fails at the collar, not the hose." / "You can't see the rating.
-That's the problem."
+Nine ads, made with no client, no brief and no brand involvement. None of these brands paid, and none
+have seen them.
 
-**Brake bleeder kit, $89.** Hooks: "Two hours bleeding brakes with a mate. Four minutes on your own." /
-"It holds 400ml. That's one caliper, no refill." / "The air comes out of the caliper, not the bottle."
+- Jewellery: "Green with envy." emerald ring.
+- Tools: "Same head. Different length." bolt layout plate.
+- Tool storage: "Socket storage." socket drawer.
+- Food: "Rain again." bakery.
+- Fashion: "Style the print." embroidered denim.
+- Trade: "Loose bolts everywhere?" magnetic parts tray.
+- 4WD: "The handle takes 35 mm." fitment check.
+- Stills: sunglasses and t-shirt statics with the price and the shop on the frame.
 
-## Ask for more
+## Written briefs on the page
 
-The rate card is the starting point. Ask for a written hook sheet, extra lengths or aspect ratios, silent
-loops, another ending, stills, translations or one-page launch notes. If the request is outside the
-standard tiers you get a fixed quote before work starts.
+Three products nobody hired me for. Each line is the opening I would shoot, written from the number that
+decides whether the product works.
 
-## The work sample
+**Canopy drawer kit, $1,850 fitted.** "This drawer fits. Your fridge doesn't." / "Ten millimetres. That's
+what stops the slide closing."
 
-Danbar Tuff spec ad: 14.4 seconds, 1080x1920, 30 fps, h264. Hook: "Every toy dies in 3 days."
-Made without the brand's involvement as an uncommissioned work sample, not endorsed by them. It is a dog
-toy, so it proves the cutting, not the technical knowledge; the next public sample will be a trade
-product with its spec sheet published beside it.
+**Hydraulic quick-couplers, $60 to $140.** "Same thread. Different pressure rating. One of them costs you
+a pump." / "The cheap one fails at the collar, not the hose."
 
-- Video: https://hookdept.com/danbar-spec.mp4
-- Poster: https://hookdept.com/poster.jpg
+**Brake bleeder kit, $89.** "Two hours bleeding brakes with a mate. Four minutes on your own." / "It
+holds 400 ml. That's one caliper, no refill."
+
+## Market
+
+Published prices and quotes, read October 2026: white-label studios $500 minimum then $100 to $120 a
+video; studio packages $140 to $160; a UGC creator $150 to $300 and one to two weeks; a self-serve AI
+tool $5 to $50, where the buyer writes, checks and finishes it.
 
 ## The short answers
 
-**What is this?** A one-person ad studio. Vertical ads for technical products, 1080x1920, captions
-burned in, voiceover included.
+**What is this?** An ad department for businesses that need ads and do not want an agency.
 
-**What does it cost?** The first hook is free. Then $29 for ten written hooks, $79 for one ad, $189 for
-three, $490 a month for ten.
+**What does it cost?** The first ad is free. Then $79 for one, $189 for three, $490 a month for ten, or
+$2,900 a month for the whole department.
 
-**How fast is it?** 48 hours for a single ad, 72 hours for a pack of three, two working days for the
-free hook.
+**How fast is it?** 48 hours for the free ad, 72 for three. The clock starts when the link arrives.
 
-**Do I need to send a brief?** No. One product URL plus the price you want quoted.
+**Do I need a brief?** No. One product URL, the price to show and what you want back.
 
 **What if the ads are no good?** If a pack does not beat your current best ad on hook rate or click
-through, the next pack is free.
+through, that pack is not invoiced.
 
-**What if I have no best ad?** Then the bar is the platform benchmark: roughly a quarter of impressions
-reaching three seconds on Meta, a third on TikTok. Miss it and I rewrite the hook.
-
-**Who is behind it?** Seth, a former mechanical fitter. One person writes,
-cuts, voices and checks every file. No account managers, no offshore edit queue.
-
-**Have you done this for anyone else?** Not for money yet. The film above is the whole portfolio, which
-is why the first hook is free and why the starting rate is held for two years.
-
-## No client list
-
-There are no client logos or testimonials on the site, because no brand has paid for an ad yet. What
-stands in for them: a finished film, three worked briefs with their spec numbers shown, a written price,
-a written terms page, and a free first cut.
-
-## Not a fit
-
-- Anything needing a real face, a real customer or a testimonial.
-- Supplements, medical claims, before and after body shots.
-- Brands that need legal sign-off on every frame.
-- Products that cannot be shown without a studio and a stylist.
+**Who am I dealing with?** Seth. One person writes, cuts, voices and checks every file.
 
 ## Links
 
+- Home: https://hookdept.com/
 - Terms: https://hookdept.com/terms.html
-- Start a free hook: https://github.com/lilfangsproject-wq/danbar-spec/issues/new?title=Free%20hook%20request
 - Source: https://github.com/lilfangsproject-wq/danbar-spec
-
-Published 2026-12-23, updated 2026-12-24. Requests through the issue link above, or reply to the email
-or DM that brought you to the site.

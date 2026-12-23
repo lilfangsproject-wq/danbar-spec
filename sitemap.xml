@@ -8,14 +8,14 @@
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <image:image>
-      <image:loc>https://hookdept.com/poster.jpg</image:loc>
-      <image:title>A blue heeler chewing a moulded chew toy — Danbar Tuff spec ad</image:title>
+      <image:loc>https://hookdept.com/wall/orvane-ring.jpg</image:loc>
+      <image:title>An emerald ring on red silk — "Green with envy" spec ad</image:title>
     </image:image>
     <video:video>
-      <video:thumbnail_loc>https://hookdept.com/poster.jpg</video:thumbnail_loc>
-      <video:title>Danbar Tuff spec ad — every toy dies in 3 days</video:title>
-      <video:description>14.4 second vertical ad cut for Danbar Tuff, a chew toy brand, as an uncommissioned work sample.</video:description>
-      <video:content_loc>https://hookdept.com/danbar-spec.mp4</video:content_loc>
+      <video:thumbnail_loc>https://hookdept.com/wall/orvane-ring.jpg</video:thumbnail_loc>
+      <video:title>"Green with envy" — emerald ring spec ad</video:title>
+      <video:description>Fourteen second vertical jewellery ad, made as an uncommissioned work sample with no brand involvement.</video:description>
+      <video:content_loc>https://hookdept.com/wall/orvane-hero.mp4</video:content_loc>
       <video:duration>15</video:duration>
       <video:publication_date>2026-12-23</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>

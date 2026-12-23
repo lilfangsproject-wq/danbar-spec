@@ -2,14 +2,14 @@
   "name": "Hook Dept.",
   "version": "1.0.0",
   "updated": "2026-12-24",
-  "description": "Vertical video ad studio for 4WD, trade and workshop gear. Ads built from the product's own spec sheet; the first hook is free.",
+  "description": "The ad department for any company: vertical video, hooks, statics, cutdowns, crops and launch notes for any product in any market. One product link is the brief; the first ad is free.",
   "url": "https://hookdept.com/",
-  "contact": "mailto:hello@hookdept.com",
+  "contact": "https://github.com/lilfangsproject-wq/danbar-spec/issues/new",
   "capabilities": [
     {
       "id": "free-first-hook",
-      "name": "Free first hook",
-      "description": "One finished 8-15 second 1080x1920 cut of the buyer's own product, captions burned in, made before any payment is discussed. Never invoiced.",
+      "name": "Free first ad",
+      "description": "One finished 8-15 second 1080x1920 cut of the buyer's own product, captions burned in, made before any payment is discussed, delivered in 48 hours. Never invoiced.",
       "price": {
         "amount": 0,
         "currency": "USD",
@@ -76,25 +76,41 @@
       "id": "custom-request",
       "name": "Custom request",
       "description": "Describe the ad or deliverable; fixed price and deadline quoted before work starts."
+    },
+    {
+      "id": "ad-department",
+      "name": "The ad department, monthly",
+      "description": "Every ad format for one client at a time: up to twenty finished assets a month, hooks rewritten until one holds, statics, crops, launch notes and a monthly read on what is working.",
+      "price": {
+        "amount": 2900,
+        "currency": "USD",
+        "unit": "month"
+      },
+      "turnaround": "P1M",
+      "input": "One product range and the markets it sells in."
     }
   ],
   "serviceArea": "Worldwide",
   "payment": "First pack invoiced after delivery, then seven-day terms.",
   "terms": "https://hookdept.com/terms.html",
-  "notes": "No paying client yet: no client logos or testimonials on the site. Worked examples are briefs the studio wrote, not client work. Uncommissioned work sample only.",
+  "notes": "No paying client yet: no client logos or testimonials on the site. All nine examples are work samples made without the brands' involvement, and none of those brands have seen them.",
   "languages": [
     "en"
   ],
   "workSample": {
-    "title": "Danbar Tuff spec ad",
-    "duration": "PT14.4S",
-    "url": "https://hookdept.com/danbar-spec.mp4",
-    "note": "Uncommissioned work sample. Not endorsed by Danbar Tuff."
+    "title": "Green with envy, emerald ring spec ad",
+    "duration": "PT14S",
+    "url": "https://hookdept.com/wall/orvane-hero.mp4",
+    "note": "Uncommissioned work sample. Not endorsed by the brand, and no client paid for it. Nine more are on the page."
   },
   "industries": [
-    "4WD and off-road accessories",
-    "trade and workshop equipment",
-    "industrial and hydraulic fittings",
-    "machinery and dealer inventory"
+    "consumer goods",
+    "fashion",
+    "food and hospitality",
+    "jewellery",
+    "tools and trade",
+    "4WD and automotive",
+    "industrial fittings",
+    "dealers and retail"
   ]
 }
