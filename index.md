@@ -1,4 +1,4 @@
-# Spec Dept.
+# Hook Dept.
 
 Vertical ads for 4WD, trade and workshop gear, built from the product's own spec sheet. One-person
 studio working with brands anywhere.
