@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Spec Dept. — ads, hooks and cutdowns in 72 hours</title>
-<meta name="description" content="Ads, hooks, cutdowns and launch notes for product brands. Send one product link; three ads in 72 hours for $189. Custom requests quoted first.">
+<title>Spec Dept. — first hook free, for 4WD, trade and workshop gear</title>
+<meta name="description" content="Vertical ads for 4WD, trade and workshop gear, built from the product's own spec sheet. Your first hook is cut free, before you pay anything. Three cuts in 72 hours for $189.">
 <link rel="canonical" href="https://lilfangsproject-wq.github.io/danbar-spec/">
 <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
 <meta name="theme-color" content="#0a0a0b">
@@ -12,8 +12,8 @@
 <meta property="og:site_name" content="Spec Dept.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="en_US">
-<meta property="og:title" content="Spec Dept. — ads, hooks and cutdowns in 72 hours">
-<meta property="og:description" content="Ads, hooks, cutdowns and launch notes. One link is the brief; nothing is invoiced until the files land.">
+<meta property="og:title" content="Spec Dept. — first hook free, for 4WD, trade and workshop gear">
+<meta property="og:description" content="Vertical ads for 4WD, trade and workshop gear, built to your spec sheet. The first hook is free; nothing is invoiced until you say yes.">
 <meta property="og:url" content="https://lilfangsproject-wq.github.io/danbar-spec/">
 <meta property="og:image" content="https://lilfangsproject-wq.github.io/danbar-spec/poster.jpg">
 <meta property="og:image:width" content="1080">
@@ -34,11 +34,11 @@
       "@id": "https://lilfangsproject-wq.github.io/danbar-spec/#business",
       "name": "Spec Dept.",
       "url": "https://lilfangsproject-wq.github.io/danbar-spec/",
-      "description": "Vertical video ad studio for product brands. Ads, hooks, cutdowns and launch notes in 72 hours.",
+      "description": "Vertical video ad studio for 4WD, trade and workshop gear. Ads built from the product's own spec sheet; first hook free.",
       "priceRange": "$79-$490",
       "currenciesAccepted": "USD",
       "areaServed": { "@type": "Place", "name": "Worldwide" },
-      "address": { "@type": "PostalAddress", "addressLocality": "Perth", "addressRegion": "WA", "addressCountry": "AU" },
+      "address": { "@type": "PostalAddress", "addressCountry": "AU" },
       "founder": { "@id": "https://lilfangsproject-wq.github.io/danbar-spec/#person" },
       "sameAs": ["https://github.com/lilfangsproject-wq/danbar-spec"],
       "makesOffer": [
@@ -56,7 +56,7 @@
       "url": "https://lilfangsproject-wq.github.io/danbar-spec/", "name": "Spec Dept.", "inLanguage": "en",
       "publisher": { "@id": "https://lilfangsproject-wq.github.io/danbar-spec/#business" } },
     { "@type": "WebPage", "@id": "https://lilfangsproject-wq.github.io/danbar-spec/#webpage",
-      "url": "https://lilfangsproject-wq.github.io/danbar-spec/", "name": "Spec Dept. — ads, hooks and cutdowns in 72 hours",
+      "url": "https://lilfangsproject-wq.github.io/danbar-spec/", "name": "Spec Dept. — first hook free, for 4WD, trade and workshop gear",
       "isPartOf": { "@id": "https://lilfangsproject-wq.github.io/danbar-spec/#website" },
       "about": { "@id": "https://lilfangsproject-wq.github.io/danbar-spec/#business" }, "inLanguage": "en",
       "datePublished": "2026-12-23", "dateModified": "2026-12-24",
@@ -132,7 +132,7 @@ p{margin:0}
 h1{font-size:clamp(46px,7.1vw,104px);letter-spacing:.014em;line-height:.84;margin-bottom:clamp(22px,3vh,32px);text-wrap:balance}
 h1 em{font-style:normal;color:var(--yellow)}
 h1 .l2{display:block;padding-left:.06em}
-.lede{font-size:clamp(16px,1.5vw,19px);line-height:1.5;color:#d2d1cb;max-width:30ch;margin-bottom:clamp(26px,3.4vh,38px)}
+.lede{font-size:clamp(16px,1.5vw,19px);line-height:1.5;color:#d2d1cb;max-width:42ch;margin-bottom:clamp(26px,3.4vh,38px)}
 .lede b{color:var(--paper);font-weight:600}
 .hero-act{display:flex;flex-wrap:wrap;align-items:center;gap:16px 26px}
 .btn{display:inline-flex;align-items:center;gap:11px;padding:17px 24px;border-radius:0;text-decoration:none;
@@ -259,6 +259,35 @@ h2{font-size:clamp(30px,4.4vw,58px);letter-spacing:.008em}
 .vs-stories-arrow svg{width:16px;height:16px}
 @media(max-width:760px){.vs-stories-arrow{display:none}}
 
+/* ---------------- worked examples ---------------- */
+.ex-lead{color:#cbcac4;font-size:16.5px;line-height:1.6;max-width:64ch;margin:-8px 0 clamp(22px,3vh,34px)}
+.ex-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 clamp(22px,3vh,32px)}
+.ex-tab{appearance:none;cursor:pointer;background:transparent;color:var(--grey);border:1px solid var(--rule);
+  font-family:'JBM',monospace;font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;
+  padding:11px 16px;transition:background .18s,color .18s,border-color .18s;text-align:left}
+.ex-tab:hover{color:var(--paper);border-color:#3a3a3c}
+.ex-tab[aria-selected="true"]{background:var(--paper);color:#141208;border-color:var(--paper)}
+.ex-tab:focus-visible{outline:2px solid var(--yellow);outline-offset:2px}
+.ex-panel{border-top:1px solid var(--rule);padding-top:clamp(20px,3vh,32px)}
+.ex-panel[hidden]{display:none}
+.ex-brief{font-size:15.5px;line-height:1.55;color:var(--grey);max-width:70ch;margin:0 0 clamp(22px,3vh,30px)}
+.ex-brief .mono{color:var(--yellow);margin-right:10px}
+.ex-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,52px)}
+.ex-grid h3{font-family:'JBM',monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--grey);font-weight:400;margin:0 0 14px}
+.ex-hooks{list-style:none;counter-reset:hk;margin:0;padding:0}
+.ex-hooks li{counter-increment:hk;position:relative;padding:13px 0 13px 34px;border-bottom:1px solid var(--rule-2);
+  font-size:17px;line-height:1.42;letter-spacing:-.005em;color:#eeede7}
+.ex-hooks li::before{content:counter(hk)".";position:absolute;left:0;top:14px;font-family:'JBM',monospace;
+  font-size:11.5px;color:var(--yellow);letter-spacing:.06em}
+.ex-foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:10px 24px;
+  margin-top:clamp(22px,3vh,30px);padding-top:14px;border-top:1px solid var(--rule)}
+.ex-files{font-family:'JBM',monospace;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--grey)}
+.ex-price{font-family:Anton,Impact,sans-serif;font-size:clamp(22px,2.4vw,30px);letter-spacing:.01em;color:var(--paper)}
+.ex-need{font-size:14.5px;line-height:1.5;color:var(--grey);max-width:76ch;margin:14px 0 0}
+.ex-need b{color:#dcdbd4;font-weight:600}
+@media(max-width:820px){.ex-grid{grid-template-columns:1fr}.ex-hooks li{font-size:16px}}
+
 /* rate */
 .rate{display:grid;grid-template-columns:1.12fr .88fr;gap:clamp(28px,5vw,70px);align-items:start}
 @media(max-width:900px){.rate{grid-template-columns:1fr}}
@@ -270,9 +299,11 @@ h2{font-size:clamp(30px,4.4vw,58px);letter-spacing:.008em}
 .tiers .amt{font-family:Anton,Impact,sans-serif;font-size:clamp(28px,2.8vw,38px);letter-spacing:.008em;line-height:1;white-space:nowrap;font-variant-numeric:tabular-nums}
 .tiers .amt small{font-family:'JBM',monospace;font-size:11px;letter-spacing:.08em;color:var(--grey);display:block;text-align:right;margin-top:2px}
 .tiers li.pick{background:linear-gradient(90deg,rgba(247,196,0,.06),transparent 70%);position:relative}
-.tiers li.pick::before{content:"Best value";position:absolute;left:0;top:-9px;font-family:'JBM',monospace;
+.tiers li.pick::before{content:"Best value";position:absolute;right:0;top:-9px;font-family:'JBM',monospace;
   font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:#141208;background:var(--yellow);padding:2px 7px}
 .tiers li.pick .who{padding-left:0}
+.tiers li.free .amt{color:var(--yellow)}
+
 .stack{margin-top:clamp(28px,3.6vh,38px);border:0;border-top:1px solid var(--rule);padding:clamp(18px,2.4vh,24px) 0 0}
 .stack h3{font-family:Archivo,sans-serif;font-size:12px;letter-spacing:.11em;text-transform:uppercase;
   color:var(--grey);font-weight:600;margin:0 0 12px}
@@ -404,9 +435,8 @@ footer{padding:clamp(40px,6vh,64px) 0 clamp(34px,5vh,52px)}
   <div class="vs-capsule-nav-bar">
     <div class="vs-capsule-nav-track">
       <ul class="vs-capsule-nav-list">
-        <li><a class="vs-capsule-nav-link" href="#film" aria-current="page">The film</a></li>
-        <li><a class="vs-capsule-nav-link" href="#frames">Frames</a></li>
-        <li><a class="vs-capsule-nav-link" href="#studio">Studio</a></li>
+        <li><a class="vs-capsule-nav-link" href="#examples">Examples</a></li>
+        <li><a class="vs-capsule-nav-link" href="#film" aria-current="page">Film</a></li>
         <li><a class="vs-capsule-nav-link" href="#rate">Rate</a></li>
         <li><a class="vs-capsule-nav-link" href="#extras">Ask</a></li>
         <li><a class="vs-capsule-nav-link" href="#answers">Answers</a></li>
@@ -418,14 +448,15 @@ footer{padding:clamp(40px,6vh,64px) 0 clamp(34px,5vh,52px)}
 
 <header class="hero" id="top">
   <div class="hero-copy">
-    <h1>Ads. Hooks.<span class="l2">Cutdowns. <em>72 hours.</em></span></h1>
-    <p class="lede">Send one product link and say what you need: a single ad, a pack of hooks, extra cuts, or the plan to run them. I write, cut and voice it. <b>No brief, no call, no retainer.</b></p>
+    <h1>Send the link.<span class="l2">First hook <em>free.</em></span></h1>
+    <p class="lede">Vertical ads for 4WD, trade and workshop gear, built from the product's own spec
+      sheet. You get one finished hook, on your own product, <b>before you pay anything.</b></p>
     <div class="hero-act">
-      <a class="btn" href="#start">Start a request
+      <a class="btn" href="#start">Get the free hook
         <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4 12.5 8l-4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
       </a>
-      <a class="btn btn-ghost" href="#film">Watch the ad</a>
-      <span class="price-note">$189 for three · $79 for one · custom requests quoted first</span>
+      <a class="btn btn-ghost" href="#examples">See a worked example</a>
+      <span class="price-note">Free hook first · $79 one ad · $189 three · nothing invoiced until you say yes</span>
     </div>
   </div>
   <div class="hero-media">
@@ -440,12 +471,119 @@ footer{padding:clamp(40px,6vh,64px) 0 clamp(34px,5vh,52px)}
 
 <div class="trust" aria-label="How the job runs">
   <div class="trust-in">
-    <div><b>Nothing up front</b>First pack invoiced on delivery</div>
-    <div><b>72 hours</b>Link in, three cuts out</div>
-    <div><b>Usage included</b>Paid ads, worldwide, no renewal</div>
-    <div><b>One person</b>Same hands, first frame to last</div>
+    <div><b>Free hook first</b>One finished cut, never invoiced</div>
+    <div><b>Built to the sheet</b>Every number comes from yours</div>
+    <div><b>72 hours</b>Three cuts, clock starts at the link</div>
+    <div><b>One person</b>A former fitter, on the tools</div>
   </div>
 </div>
+
+<section id="examples" class="wrap">
+  <div class="sec-head"><h2>Three briefs I wrote myself</h2><span class="rule-line reveal" aria-hidden="true"></span></div>
+  <p class="ex-lead">No client paid for these and none of these brands have seen them. They are here to show
+    the thinking before you send me anything: the hooks, the build, the files, the price. Pick the product
+    closest to yours. The dimensions, ratings and capacities are the kind of number a brand publishes;
+    where I quote a price or a clearance I have marked it as an example, because that is a number you
+    would give me.</p>
+
+  <div class="ex-tabs" role="tablist" aria-label="Worked examples">
+    <button class="ex-tab" type="button" role="tab" id="tab-canopy" aria-controls="ex-canopy" aria-selected="true">Canopy drawers</button>
+    <button class="ex-tab" type="button" role="tab" id="tab-hydraulic" aria-controls="ex-hydraulic" aria-selected="false">Hydraulic coupling</button>
+    <button class="ex-tab" type="button" role="tab" id="tab-bleeder" aria-controls="ex-bleeder" aria-selected="false">Brake bleeder</button>
+  </div>
+
+  <div class="ex-panels">
+    <div class="ex-panel" role="tabpanel" id="ex-canopy" aria-labelledby="tab-canopy" tabindex="0">
+      <p class="ex-brief"><span class="mono">Brief I wrote</span>Canopy drawer kit &middot; $1,850 fitted &middot; sold direct
+        to ute owners who already have the canopy on</p>
+      <div class="ex-grid">
+        <div>
+          <h3>Three hooks</h3>
+          <ol class="ex-hooks">
+            <li>&ldquo;This drawer fits. Your fridge doesn&rsquo;t.&rdquo;</li>
+            <li>&ldquo;Ten millimetres. That&rsquo;s what stops the slide closing.&rdquo;</li>
+            <li>&ldquo;Nobody checks the lid height until the drawers are already in.&rdquo;</li>
+          </ol>
+        </div>
+        <div>
+          <h3>The 20-second build</h3>
+          <ul class="beats">
+            <li><span class="t">0.0s</span><span><b>Hook</b>The gap between drawer top and canopy lid, fridge slide jammed into it. One shot, no text. The clearance is the number you would give me.</span></li>
+            <li><span class="t">3.2s</span><span><b>The number</b>Their drawing on screen, internal height circled, the fridge&rsquo;s own height beside it.</span></li>
+            <li><span class="t">7.0s</span><span><b>The proof</b>The slide closing on a run that was planned right. Single take.</span></li>
+            <li><span class="t">11.5s</span><span><b>The price</b>$1,850 fitted, with &ldquo;check your fridge model first&rdquo; as the end card.</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="ex-foot">
+        <span class="ex-files">3 &times; 20s cuts &middot; 3 &times; 6s bumpers &middot; 9 stills &middot; captions &middot; fitment end card</span>
+        <span class="ex-price">$189 &middot; 72 hours</span>
+      </div>
+      <p class="ex-need"><b>What I would need from you:</b> the drawer drawing with internal dimensions, the
+        fridge model it has to clear, and one phone clip of a slide closing.</p>
+    </div>
+
+    <div class="ex-panel" role="tabpanel" id="ex-hydraulic" aria-labelledby="tab-hydraulic" tabindex="0" hidden>
+      <p class="ex-brief"><span class="mono">Brief I wrote</span>Hydraulic quick-couplers &middot; $60 to $140 each &middot;
+        sold to workshops, farms and anyone who owns an excavator</p>
+      <div class="ex-grid">
+        <div>
+          <h3>Three hooks</h3>
+          <ol class="ex-hooks">
+            <li>&ldquo;Same thread. Different pressure rating. One of them costs you a pump.&rdquo;</li>
+            <li>&ldquo;The cheap one fails at the collar, not the hose.&rdquo;</li>
+            <li>&ldquo;You can&rsquo;t see the rating. That&rsquo;s the problem.&rdquo;</li>
+          </ol>
+        </div>
+        <div>
+          <h3>The 18-second build</h3>
+          <ul class="beats">
+            <li><span class="t">0.0s</span><span><b>Hook</b>Two couplings side by side on a bench, identical from the outside. Beat of silence.</span></li>
+            <li><span class="t">3.0s</span><span><b>The difference</b>The collar and the stamped rating, macro, with the number held on screen.</span></li>
+            <li><span class="t">7.5s</span><span><b>The proof</b>Their own test footage under load. One take, no slow motion.</span></li>
+            <li><span class="t">12.0s</span><span><b>The price</b>$60 to $140, with the spec table and the machine it protects.</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="ex-foot">
+        <span class="ex-files">3 &times; 18s cuts &middot; 3 &times; 6s bumpers &middot; 6 stills &middot; captions &middot; spec end card</span>
+        <span class="ex-price">$189 &middot; 72 hours</span>
+      </div>
+      <p class="ex-need"><b>What I would need from you:</b> the pressure ratings from your sheet, and either a
+        bench clip of a coupling under load or permission to film your own.</p>
+    </div>
+
+    <div class="ex-panel" role="tabpanel" id="ex-bleeder" aria-labelledby="tab-bleeder" tabindex="0" hidden>
+      <p class="ex-brief"><span class="mono">Brief I wrote</span>Brake bleeder kit &middot; $89 &middot; sold to home
+        mechanics and small workshops who work alone</p>
+      <div class="ex-grid">
+        <div>
+          <h3>Three hooks</h3>
+          <ol class="ex-hooks">
+            <li>&ldquo;Two hours bleeding brakes with a mate. Four minutes on your own.&rdquo;</li>
+            <li>&ldquo;It holds 400ml. That&rsquo;s one caliper, no refill.&rdquo;</li>
+            <li>&ldquo;The air comes out of the caliper, not the bottle.&rdquo;</li>
+          </ol>
+        </div>
+        <div>
+          <h3>The 15-second build</h3>
+          <ul class="beats">
+            <li><span class="t">0.0s</span><span><b>Hook</b>A pedal pumping with nobody in the driver&rsquo;s seat. The absence is the hook.</span></li>
+            <li><span class="t">2.8s</span><span><b>The problem</b>The mate, the phone call, the waiting. Two cuts, fast.</span></li>
+            <li><span class="t">6.4s</span><span><b>The proof</b>One hand on the bottle, one on the caliper, one continuous take.</span></li>
+            <li><span class="t">10.8s</span><span><b>The price</b>$89, with the capacity from their sheet on screen.</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="ex-foot">
+        <span class="ex-files">3 &times; 15s cuts &middot; 3 &times; 6s bumpers &middot; 9 stills &middot; captions &middot; clean version</span>
+        <span class="ex-price">$189 &middot; 72 hours</span>
+      </div>
+      <p class="ex-need"><b>What I would need from you:</b> the bottle capacity and hose length from the sheet,
+        and one clip of a caliper being bled on a real car.</p>
+    </div>
+  </div>
+</section>
 
 <section id="film" class="wrap">
   <div class="sec-head"><h2>The film, beat by beat</h2><span class="rule-line reveal" aria-hidden="true"></span></div>
@@ -457,10 +595,12 @@ footer{padding:clamp(40px,6vh,64px) 0 clamp(34px,5vh,52px)}
         never paid for it and has not endorsed it. It is here so you can judge the cut itself
         before you spend anything, which is a fairer test than a quote from someone you have
         never met.</p>
+      <p>It is a dog toy, which tells a fitter nothing about a canopy. The next sample on this page
+        will be a trade product, with the spec sheet it was built from printed beside it.</p>
       <ul class="beats">
         <li><span class="t">0.0s</span><span><b>Hook</b>“Every toy dies in 3 days.” Accusation first, product second.</span></li>
         <li><span class="t">3.6s</span><span><b>The problem</b>The dog destroys everything. Show the damage, not the claim.</span></li>
-        <li><span class="t">7.2s</span><span><b>The proof</b>The same jaw on the product, no cuts. One unbroken take.</span></li>
+        <li><span class="t">7.2s</span><span><b>The proof</b>The same jaw on the product, no cutaways, no text on screen.</span></li>
         <li><span class="t">10.8s</span><span><b>The price</b>$49.95 on screen, with the crossed-out one under it.</span></li>
       </ul>
     </div>
@@ -495,6 +635,19 @@ footer{padding:clamp(40px,6vh,64px) 0 clamp(34px,5vh,52px)}
   <div class="rate">
     <div class="reveal">
       <ul class="tiers">
+        <li class="free">
+          <span class="who">The first hook</span>
+          <span class="amt">$0<small>2 working days</small></span>
+          <span class="what">One finished cut of your own product, made before any money is discussed
+            and never invoiced. If it is not good enough to run, you owe nothing and I have spent an
+            afternoon badly.</span>
+        </li>
+        <li>
+          <span class="who">Ten hooks</span>
+          <span class="amt">$29<small>48 hours</small></span>
+          <span class="what">Ten opening lines for one product, ranked, with the first three seconds
+            storyboarded. Text, yours to keep, whether or not you buy the cuts.</span>
+        </li>
         <li>
           <span class="who">One ad</span>
           <span class="amt">$79<small>48 hours</small></span>
@@ -519,7 +672,7 @@ footer{padding:clamp(40px,6vh,64px) 0 clamp(34px,5vh,52px)}
           <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m3.5 8.5 3 3 6-7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Captions burned in, plus a clean version of each cut</span></li>
           <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m3.5 8.5 3 3 6-7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Voiceover in English, or silent with the script written for your own read</span></li>
           <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m3.5 8.5 3 3 6-7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Paid ads usage on every file. No per-platform licence, no renewal</span></li>
-          <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m3.5 8.5 3 3 6-7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg><span>A fourth hook free on the three pack, so you get four shots at attention for $189</span></li>
+          <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m3.5 8.5 3 3 6-7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg><span>A fourth hook written free on the three pack, so you test four openings, not three</span></li>
         </ul>
       </div>
     </div>
@@ -527,16 +680,16 @@ footer{padding:clamp(40px,6vh,64px) 0 clamp(34px,5vh,52px)}
       <p class="mono" style="margin-bottom:14px">Bought as</p>
       <ul class="market">
         <li class="ours"><span>Three here<span class="n">$63 a video</span></span><span class="p">$189</span></li>
-        <li><span>Buzzmybrand, white label<span class="n">$500 minimum, then $120–100 a video</span></span><span class="p">from $100</span></li>
+        <li><span>Buzzmybrand, white label<span class="n">$500 minimum, then $100–120 a video</span></span><span class="p">$500+</span></li>
         <li><span>FrameGen, studio<span class="n">product-led, two rounds of changes</span></span><span class="p">$140–160</span></li>
         <li><span>Admiral Media, studio<span class="n">€363–500 at 20 to 80 videos</span></span><span class="p">€363+</span></li>
         <li><span>UGC creator, regional rates<span class="n">filmed by a real person, 1–2 weeks</span></span><span class="p">$150–300</span></li>
         <li><span>Self-serve AI tool<span class="n">$5–50, you write, check and finish it</span></span><span class="p">$5–50</span></li>
       </ul>
-      <p class="mono" style="margin-top:12px;color:var(--grey-2)">Published prices, checked October 2026</p>
+      <p class="mono" style="margin-top:12px;color:var(--grey-2)">Published prices and quotes, read October 2026 — check them</p>
       <div class="guarantee">
         <p><b>The only guarantee I can measure:</b> if a pack does not beat your current best ad on hook rate
-          or click through, the next pack is free. That is a real test because the platform hands you the
+          or click through, that pack is not invoiced. That is a real test because the platform hands you the
           number — 3-second plays divided by impressions.</p>
       </div>
       <p class="mono" style="margin-top:16px;color:var(--grey-2)">Hooks, extra cuts and launch notes are quoted first. Ask for what you need.</p>
@@ -575,27 +728,40 @@ footer{padding:clamp(40px,6vh,64px) 0 clamp(34px,5vh,52px)}
   <div class="sec-head"><h2>The short answers</h2><span class="rule-line reveal" aria-hidden="true"></span></div>
   <dl class="qa reveal">
     <dt>What is this?</dt>
-    <dd>A one-person ad studio. Vertical ads for product brands, 1080 × 1920, captions burned in,
-      voiceover included.</dd>
+    <dd>A one-person ad studio for products that have to be shown working: 4WD and canopy gear,
+      workshop and trade equipment, machinery, industrial fittings. Vertical, 1080 × 1920, captions
+      burned in, voiceover included.</dd>
     <dt>What does it cost?</dt>
-    <dd>$79 for one, $189 for three, $490 a month for ten. Three at $189 is $63 a video, paid ads usage included.</dd>
+    <dd>The first hook is free. After that: $79 for one ad, $189 for three, $29 for a sheet of ten
+      hooks, $490 a month for ten. Three at $189 is $63 a video, paid ads usage included.</dd>
+    <dt>What exactly is the free hook?</dt>
+    <dd>One finished 8 to 15 second cut of your product, captioned, made to run. You are not invoiced
+      for it and not obliged to buy anything after it. I do a handful a week, so tell me what the
+      product is and I will say whether I have a slot and whether I think I can beat what you are
+      running.</dd>
     <dt>How fast?</dt>
     <dd>48 hours for one, 72 for three. The clock starts when the link arrives, not when a call gets booked.</dd>
     <dt>Do I need a brief?</dt>
     <dd>No. One product URL plus the price you want quoted on screen. Say what you need: a single ad, a hook sheet, extra cuts or a launch plan. A photo set helps.</dd>
     <dt>What if the ads are no good?</dt>
-    <dd>If the pack does not beat your best ad on hook rate or click through, the next pack is free.</dd>
+    <dd>If it does not beat your best ad on hook rate or click through, that pack is not invoiced, and
+      I tell you what I think went wrong before you decide whether to try again.</dd>
+    <dt>What if I have no best ad to beat?</dt>
+    <dd>Then the bar is the platform benchmark, not my opinion: about a quarter of impressions need
+      to reach three seconds on Meta, a third on TikTok. Those are working numbers, not published
+      promises. Beat them and the hook is earning its budget. Miss them and I rewrite the hook and you
+      keep the first cut anyway.</dd>
     <dt>Why is it this cheap?</dt>
     <dd>Because there is no crew, no studio, no account manager and no office. One person, one machine,
       the same files a studio would hand you.</dd>
     <dt>Have you done this for anyone else?</dt>
-    <dd>Not for money yet. The film above is the whole portfolio. That is why your first pack is
-      invoiced after it is delivered, and why the price you start at is the price you keep for two
-      years. Send the product and I will tell you whether it is a fit before you commit to anything.</dd>
+    <dd>Not for money yet. The film and the three briefs above are the whole portfolio. That is why
+      the first hook is free, why your first paid pack is invoiced after you approve it, and why the price
+      you start at is the price you keep for two years. Send the product and I will tell you whether it is a fit before you commit to anything.</dd>
     <dt>Who am I dealing with?</dt>
-    <dd>Seth, in Perth, Western Australia. I write, cut, voice and check every file myself. There is no
-      account manager and no edit queue, so the reply you get comes from the person doing the work.
-      Expect an answer inside one working day, Perth time.</dd>
+    <dd>Seth. I write, cut, voice and check every file myself, from anywhere the work needs to be
+      done. There is no account manager and no edit queue, so the reply comes from the person doing the
+      work. Expect an answer inside one working day.</dd>
   </dl>
 </section>
 
@@ -606,11 +772,12 @@ footer{padding:clamp(40px,6vh,64px) 0 clamp(34px,5vh,52px)}
       <p>You are early. No brand has paid me for an ad yet, so there is no client wall on this page and
         nobody I could honestly quote. A logo wall is easy to mock up and it does not survive one phone
         call to the brand, so it is not here.</p>
-      <p>What is here instead: a finished film cut to the standard a paying job gets, the exact files a
-        pack contains, a written price, and an invoice that arrives after the work does.</p>
+      <p>What is here instead: a finished film cut to the standard a paying job gets, three worked
+        briefs with their real spec numbers, the exact files a pack contains, a written price, and a
+        finished hook of your own product before you are asked for anything.</p>
       <p><b>Being early is the discount.</b> The rate you buy at is the rate you keep for two years. Your
         first pack is invoiced on delivery, so if the work is not worth paying for, you owe nothing.</p>
-      <div class="sig"><i aria-hidden="true"></i><span class="mono">Seth · Perth, Western Australia · GMT+8</span></div>
+      <div class="sig"><i aria-hidden="true"></i><span class="mono">Seth · Spec Dept. · GMT+8</span></div>
     </div>
     <div class="reveal">
       <div class="deal">
@@ -620,7 +787,7 @@ footer{padding:clamp(40px,6vh,64px) 0 clamp(34px,5vh,52px)}
           <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m3.5 8.5 3 3 6-7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Captions burned in, plus a clean version of each cut</span></li>
           <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m3.5 8.5 3 3 6-7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg><span>One round of changes on every cut, no charge</span></li>
           <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m3.5 8.5 3 3 6-7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Paid ad usage, worldwide, no expiry and no renewal</span></li>
-          <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m3.5 8.5 3 3 6-7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Invoiced after delivery on your first pack, then 7-day terms</span></li>
+          <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m3.5 8.5 3 3 6-7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Your first pack is invoiced only after you have seen it and said yes, then 7-day terms</span></li>
           <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m3.5 8.5 3 3 6-7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg><span>I may show the finished ad as a sample unless you tell me not to</span></li>
         </ul>
         <a class="deal-link" href="terms.html">Full terms of service</a>
@@ -657,20 +824,22 @@ footer{padding:clamp(40px,6vh,64px) 0 clamp(34px,5vh,52px)}
   <div class="vs-cta-banner">
     <div class="vs-cta-banner-ring" aria-hidden="true"><i></i></div>
     <div class="vs-cta-banner-in">
-      <h2>Send one link. Ask for what you need.</h2>
-      <p>The brief is the product URL, the price to put on screen and anything else you want in the pack:
-        hooks, extra cuts or launch notes. Nothing is invoiced until the files are with you.</p>
+      <h2>Send one link. Get the hook first.</h2>
+      <p>The brief is the product URL, the price to put on screen and what you want back. Start with the
+        free hook: one finished cut of your product, before any money is discussed. Then ask for ads,
+        extra hooks, cutdowns or the plan to run them.</p>
       <div class="vs-cta-actions">
-        <a class="vs-cta-btn" href="https://github.com/lilfangsproject-wq/danbar-spec/issues/new?title=Ad%20request&body=Product%20URL%3A%0APrice%20to%20show%3A%0AWhat%20I%20need%3A%0AInvoice%20to%3A">
-          <span class="vs-cta-btn-body">Start a request
+        <a class="vs-cta-btn" href="https://github.com/lilfangsproject-wq/danbar-spec/issues/new?title=Free%20hook%20request&body=Product%20URL%3A%0APrice%20to%20show%3A%0AWhat%20I%20want%20(free%20hook%2C%20ads%2C%20hooks%2C%20something%20else)%3A%0AWho%20to%20reply%20to%3A">
+          <span class="vs-cta-btn-body">Send for the free hook
             <svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true"><path d="M3 8h9M8.5 4 12.5 8l-4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
           </span>
         </a>
         <a class="vs-cta-link" href="terms.html">Read the terms first</a>
       </div>
       <p class="cta-note">
-        That opens a one-line order form: product URL, price to show, where the invoice goes. Prefer
-        email? Reply to the message that brought you here and I will take it from that thread.
+        That opens a one-line form: product URL, price to show, what you want back, who to reply to.
+        No payment details, and nothing is invoiced until you have seen the hook and said yes. Prefer a
+        message? Reply to the email or DM that brought you here and I will take it from that thread.
       </p>
     </div>
   </div>
@@ -678,19 +847,46 @@ footer{padding:clamp(40px,6vh,64px) 0 clamp(34px,5vh,52px)}
 
 <footer class="wrap">
   <div class="foot">
-    <p>Spec Dept. is one person: Seth, in Perth, Western Australia, working with brands anywhere.
+    <p>Spec Dept. is one person: Seth, working with brands anywhere.
       This page sets no cookies and runs no trackers or analytics.</p>
     <p>Danbar Tuff has not commissioned, paid for or endorsed the ad shown here. It is an
       uncommissioned work sample. Footage generated with AI; product shapes taken from the brand's
       own product images. Prices in USD.</p>
     <p><a href="terms.html">Terms</a> ·
       <a href="https://github.com/lilfangsproject-wq/danbar-spec">Source</a> ·
-      <a href="https://github.com/lilfangsproject-wq/danbar-spec/issues/new">Start a pack</a> ·
+      <a href="https://github.com/lilfangsproject-wq/danbar-spec/issues/new?title=Free%20hook%20request">Start a free hook</a> ·
       Spec Dept. · 2026</p>
   </div>
 </footer>
 
 <script src="assets/player.js" defer></script>
+<script>
+/* ---------------- worked examples: tabs ---------------- */
+(function(){
+  const tabs = [...document.querySelectorAll('.ex-tab')];
+  if(!tabs.length) return;
+  const panels = tabs.map(t => document.getElementById(t.getAttribute('aria-controls')));
+  function pick(i){
+    tabs.forEach((t,j) => {
+      const on = i === j;
+      t.setAttribute('aria-selected', on ? 'true' : 'false');
+      t.tabIndex = on ? 0 : -1;
+      if(panels[j]) panels[j].hidden = !on;
+    });
+  }
+  tabs.forEach((t,i) => {
+    t.addEventListener('click', () => pick(i));
+    t.addEventListener('keydown', e => {
+      if(e.key === 'ArrowRight' || e.key === 'ArrowLeft'){
+        e.preventDefault();
+        const n = (i + (e.key === 'ArrowRight' ? 1 : -1) + tabs.length) % tabs.length;
+        pick(n); tabs[n].focus();
+      }
+    });
+  });
+  pick(0);
+})();
+</script>
 <script>
 /* ---------------- capsule nav: pill follows the active link ---------------- */
 (function(){

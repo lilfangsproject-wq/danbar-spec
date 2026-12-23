@@ -1,13 +1,16 @@
 # Spec Dept.
 
-> Vertical video ad studio working with brands worldwide. Three hooks written, cut and voiced in
-> 72 hours for $189. Works with any product brand that ships internationally.
+> Vertical video ad studio for 4WD, trade and workshop gear, built from the product's own spec sheet.
+> The first hook is cut free, before any money is discussed. Three cuts in 72 hours for $189 after that.
+> Run by a former mechanical fitter, working with brands anywhere.
 
 ## What it is
 - One-person studio. The same person writes, cuts, voices and quality-checks every file.
 - Deliverable: 1080 x 1920 MP4, 30 fps, h264, captions burned in plus a clean version.
 - Turnaround: 48 hours for one ad, 72 hours for a pack of three, ten a month delivered five a fortnight.
 - Brief required: none. One product URL plus the price to quote on screen.
+- Free first hook: one finished 8-15 second cut of the buyer's own product, made before payment is
+  discussed, never invoiced. A handful a week while slots last.
 
 ## Extra requests
 - Hook sheet: written opening lines for the product, delivered as text.
@@ -16,10 +19,21 @@
 - Anything else: describe the request; fixed quote before work starts.
 
 ## Prices (USD, paid ads usage included)
+- The first hook on your product: $0, two working days
+- Ten written hooks: $29
 - One ad: $79
 - Three ads, three hooks: $189 ($63 a video)
 - Ten ads a month: $490 ($49 a video)
 - Guarantee: if a pack does not beat the buyer's current best ad on hook rate or click through, the next pack is free.
+
+## Worked examples on the page
+Three briefs written by the studio, for products nobody paid it to make; none of those brands have seen
+them. Each shows three hooks, the beat sheet, the delivered files and the price.
+- Canopy drawer kit, $1,850 fitted: hook "This drawer fits. Your fridge doesn't."
+- Hydraulic quick-couplers, $60-$140: hook "Same thread. Different pressure rating. One of them costs
+  you a pump."
+- Brake bleeder kit, $89: hook "Two hours bleeding brakes with a mate. Four minutes on your own."
+Every number in them comes from the brand's own published spec sheet.
 
 ## Market comparison stated on the page
 - UGC creator, regional rates: $150-300 per video, 1-2 weeks.
@@ -27,7 +41,8 @@
 - Studio shoot day: $900+, about 3 weeks.
 
 ## Payment and terms
-- First pack invoiced after delivery, seven days to pay. Nothing charged before the files land.
+- Free first hook is a sample, not a contract: no invoice, no obligation, no right to bill later.
+- First paid pack invoiced after delivery, seven days to pay. Nothing charged before the files land.
 - After that, seven-day terms.
 - One round of changes per cut within seven days. If the turnaround window is missed, that pack is free.
 - Worldwide perpetual licence for paid and organic advertising. No per-platform fee.
@@ -38,6 +53,10 @@
 - Danbar Tuff spec ad: 14.4 s, uncut on the home page, made without the brand's involvement.
 - Source: https://lilfangsproject-wq.github.io/danbar-spec/danbar-spec.mp4
 
+## Who it is for
+- Physical products that have to be demonstrated before someone buys: 4WD storage, workshop and trade
+  equipment, machinery, industrial fittings, dealer inventory.
+
 ## Not a fit
 - Anything needing a real face, a real customer or a testimonial.
 - Supplements, medical claims, before and after body shots.
@@ -47,4 +66,4 @@
 - Home: https://lilfangsproject-wq.github.io/danbar-spec/
 - Terms: https://lilfangsproject-wq.github.io/danbar-spec/terms.html
 - Source repository: https://github.com/lilfangsproject-wq/danbar-spec
-- Start a pack: https://github.com/lilfangsproject-wq/danbar-spec/issues/new
+- Start a free hook: https://github.com/lilfangsproject-wq/danbar-spec/issues/new?title=Free%20hook%20request

@@ -2,10 +2,22 @@
   "name": "Spec Dept.",
   "version": "1.0.0",
   "updated": "2026-12-24",
-  "description": "Vertical video ad studio for product brands. Ads, hooks, cutdowns and launch notes in 72 hours.",
+  "description": "Vertical video ad studio for 4WD, trade and workshop gear. Ads built from the product's own spec sheet; the first hook is free.",
   "url": "https://lilfangsproject-wq.github.io/danbar-spec/",
   "contact": "https://github.com/lilfangsproject-wq/danbar-spec/issues/new",
   "capabilities": [
+    {
+      "id": "free-first-hook",
+      "name": "Free first hook",
+      "description": "One finished 8-15 second 1080x1920 cut of the buyer's own product, captions burned in, made before any payment is discussed. Never invoiced.",
+      "price": {
+        "amount": 0,
+        "currency": "USD",
+        "unit": "hook"
+      },
+      "turnaround": "PT48H",
+      "input": "One product URL, plus the price to show on screen."
+    },
     {
       "id": "vertical-ad-pack",
       "name": "Three vertical ads, three hooks",
@@ -42,7 +54,13 @@
     {
       "id": "hook-sheet",
       "name": "Hook sheet",
-      "description": "Written opening lines and scripts for one product, with the angle each takes, delivered as text."
+      "description": "Written opening lines and scripts for one product, with the angle each takes, delivered as text.",
+      "price": {
+        "amount": 29,
+        "currency": "USD",
+        "unit": "ten hooks"
+      },
+      "turnaround": "PT48H"
     },
     {
       "id": "extra-cuts",
@@ -63,7 +81,7 @@
   "serviceArea": "Worldwide",
   "payment": "First pack invoiced after delivery, then seven-day terms.",
   "terms": "https://lilfangsproject-wq.github.io/danbar-spec/terms.html",
-  "notes": "No paying client yet: no client logos or testimonials on the site. Uncommissioned work sample only.",
+  "notes": "No paying client yet: no client logos or testimonials on the site. Worked examples are briefs the studio wrote, not client work. Uncommissioned work sample only.",
   "languages": [
     "en"
   ],
@@ -72,5 +90,11 @@
     "duration": "PT14.4S",
     "url": "https://lilfangsproject-wq.github.io/danbar-spec/danbar-spec.mp4",
     "note": "Uncommissioned work sample. Not endorsed by Danbar Tuff."
-  }
+  },
+  "industries": [
+    "4WD and off-road accessories",
+    "trade and workshop equipment",
+    "industrial and hydraulic fittings",
+    "machinery and dealer inventory"
+  ]
 }
