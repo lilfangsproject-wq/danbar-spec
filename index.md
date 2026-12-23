@@ -1,6 +1,6 @@
 # Spec Dept.
 
-Three ads, cut in a weekend. Vertical video ad studio in Perth, Western Australia.
+Three ads, cut in a weekend. Vertical video ad studio, working with brands worldwide.
 
 You send one link. I write the hook, cut three versions and voice them, and the files are yours
 72 hours later. No call, no brief document, no retainer.
@@ -9,9 +9,9 @@ You send one link. I write the hook, cut three versions and voice them, and the 
 
 | Bought as | Price | Per video | Delivery |
 |---|---|---|---|
-| One ad | A$79 | 79 | 48 hours |
-| Three ads, three hooks | A$189 | 63 | 72 hours |
-| Ten a month | A$490 | 49 | 5 a fortnight |
+| One ad | $79 | 79 | 48 hours |
+| Three ads, three hooks | $189 | 63 | 72 hours |
+| Ten a month | $490 | 49 | 5 a fortnight |
 
 Paid ads usage included. Payment on delivery the first time, then invoice on seven day terms.
 
@@ -20,8 +20,8 @@ Paid ads usage included. Payment on delivery the first time, then invoice on sev
 | Bought as | Per video | Delivery |
 |---|---|---|
 | Three here | $63 | 72 hours |
-| Fiverr, median listing | about A$105 | 3-7 days |
-| Australian UGC creator | $150-300 | 1-2 weeks |
+| Fiverr, median listing | about $70 | 3-7 days |
+| UGC creator, regional rates | $150-300 | 1-2 weeks |
 | Studio, one shoot day | $900+ | 3 weeks |
 
 ## The work sample
@@ -34,8 +34,8 @@ Made without the brand's involvement as an uncommissioned work sample, not endor
 
 ## The short answers
 
-**What is this?** A one-person ad studio. Vertical video ads for Australian product brands,
-1080x1920, captions burned in, Australian voiceover.
+**What is this?** A one-person ad studio. Vertical video ads for product brands,
+1080x1920, captions burned in, voiceover included.
 
 **What does it cost?** $79 for one ad, $189 for three, $490 a month for ten. Three at $189 is $63 a video.
 
@@ -46,7 +46,7 @@ Made without the brand's involvement as an uncommissioned work sample, not endor
 **What if the ads are no good?** If a pack does not beat your current best ad on hook rate or click
 through, the next pack is free.
 
-**Who is behind it?** One person in Perth. No account managers, no offshore edit queue.
+**Who is behind it?** One person. No account managers, no offshore edit queue.
 
 ## Not a fit
 

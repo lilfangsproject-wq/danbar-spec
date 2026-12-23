@@ -1,7 +1,7 @@
 # Spec Dept.
 
-> Vertical video ad studio in Perth, Western Australia. Three hooks written, cut and voiced in
-> 72 hours for A$189. Works only with Australian product brands that sell and ship in Australia.
+> Vertical video ad studio working with brands worldwide. Three hooks written, cut and voiced in
+> 72 hours for $189. Works with any product brand that ships internationally.
 
 ## What it is
 - One-person studio. The same person writes, cuts, voices and quality-checks every file.
@@ -9,15 +9,15 @@
 - Turnaround: 48 hours for one ad, 72 hours for a pack of three, ten a month delivered five a fortnight.
 - Brief required: none. One product URL plus the price to quote on screen.
 
-## Prices (AUD, paid ads usage included)
+## Prices (USD, paid ads usage included)
 - One ad: $79
 - Three ads, three hooks: $189 ($63 a video)
 - Ten ads a month: $490 ($49 a video)
 - Guarantee: if a pack does not beat the buyer's current best ad on hook rate or click through, the next pack is free.
 
 ## Market comparison stated on the page
-- Australian UGC creator: $150-300 per video, 1-2 weeks.
-- Fiverr median listing: about US$70 (roughly A$105), 3-7 days.
+- UGC creator, regional rates: $150-300 per video, 1-2 weeks.
+- Fiverr median listing: about $70, 3-7 days.
 - Studio shoot day: $900+, about 3 weeks.
 
 ## Work sample
