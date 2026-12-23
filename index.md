@@ -24,6 +24,10 @@ Paid ads usage included. Your first pack is invoiced after delivery, then seven 
 | UGC creator, regional rates | $150-300 | 1-2 weeks |
 | Studio, one shoot day | $900+ | 3 weeks |
 
+## Ask for more
+
+The rate card is the starting point. Ask for a written hook sheet, extra lengths or aspect ratios, silent loops, another ending, or one-page launch notes. If the request is outside the three-standard tiers, you get a fixed quote before work starts.
+
 ## The work sample
 
 Danbar Tuff spec ad: 14.4 seconds, 1080x1920, 30 fps, h264. Hook: "Every toy dies in 3 days."

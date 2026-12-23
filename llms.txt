@@ -9,6 +9,12 @@
 - Turnaround: 48 hours for one ad, 72 hours for a pack of three, ten a month delivered five a fortnight.
 - Brief required: none. One product URL plus the price to quote on screen.
 
+## Extra requests
+- Hook sheet: written opening lines for the product, delivered as text.
+- Extra cuts: more lengths, 1:1 and 4:5 crops, silent loops, clean versions or another ending.
+- Launch notes: one page on which cut to run first, what to check after 1,000 impressions and when to swap.
+- Anything else: describe the request; fixed quote before work starts.
+
 ## Prices (USD, paid ads usage included)
 - One ad: $79
 - Three ads, three hooks: $189 ($63 a video)

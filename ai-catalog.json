@@ -2,7 +2,7 @@
   "name": "Spec Dept.",
   "version": "1.0.0",
   "updated": "2026-12-24",
-  "description": "Vertical video ad studio for product brands. Three hooks in 72 hours for $189.",
+  "description": "Vertical video ad studio for product brands. Ads, hooks, cutdowns and launch notes in 72 hours.",
   "url": "https://lilfangsproject-wq.github.io/danbar-spec/",
   "contact": "https://github.com/lilfangsproject-wq/danbar-spec/issues/new",
   "capabilities": [
@@ -10,7 +10,11 @@
       "id": "vertical-ad-pack",
       "name": "Three vertical ads, three hooks",
       "description": "Three 1080x1920 MP4 ads with different opening three seconds, captions burned in, voiceover included, delivered in 72 hours.",
-      "price": { "amount": 189, "currency": "USD", "unit": "pack of three" },
+      "price": {
+        "amount": 189,
+        "currency": "USD",
+        "unit": "pack of three"
+      },
       "turnaround": "PT72H",
       "input": "One product URL, plus the price to show on screen."
     },
@@ -18,21 +22,51 @@
       "id": "single-ad",
       "name": "Single vertical ad",
       "description": "One 1080x1920 MP4 ad, one hook, captions burned in, delivered in 48 hours.",
-      "price": { "amount": 79, "currency": "USD", "unit": "ad" },
+      "price": {
+        "amount": 79,
+        "currency": "USD",
+        "unit": "ad"
+      },
       "turnaround": "PT48H"
     },
     {
       "id": "monthly-ten",
       "name": "Ten ads a month",
       "description": "Ten ads a month, five a fortnight, with a monthly read on which hooks held up.",
-      "price": { "amount": 490, "currency": "USD", "unit": "month" }
+      "price": {
+        "amount": 490,
+        "currency": "USD",
+        "unit": "month"
+      }
+    },
+    {
+      "id": "hook-sheet",
+      "name": "Hook sheet",
+      "description": "Written opening lines and scripts for one product, with the angle each takes, delivered as text."
+    },
+    {
+      "id": "extra-cuts",
+      "name": "Extra cuts",
+      "description": "Additional lengths, 1:1 and 4:5 crops, silent loops, clean versions or another ending. Quoted before work."
+    },
+    {
+      "id": "launch-notes",
+      "name": "Launch notes",
+      "description": "One-page test plan: which cut to run first, what to check after 1,000 impressions, when to swap the hook."
+    },
+    {
+      "id": "custom-request",
+      "name": "Custom request",
+      "description": "Describe the ad or deliverable; fixed price and deadline quoted before work starts."
     }
   ],
   "serviceArea": "Worldwide",
   "payment": "First pack invoiced after delivery, then seven-day terms.",
   "terms": "https://lilfangsproject-wq.github.io/danbar-spec/terms.html",
   "notes": "No paying client yet: no client logos or testimonials on the site. Uncommissioned work sample only.",
-  "languages": ["en"],
+  "languages": [
+    "en"
+  ],
   "workSample": {
     "title": "Danbar Tuff spec ad",
     "duration": "PT14.4S",

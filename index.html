@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Spec Dept. — three vertical ads in 72 hours</title>
-<meta name="description" content="Vertical video ads for product brands. Three hooks written, cut and voiced in 72 hours for $189. One link is the brief, paid ads usage included, and your first pack is invoiced after delivery.">
+<title>Spec Dept. — ads, hooks and cutdowns in 72 hours</title>
+<meta name="description" content="Ads, hooks, cutdowns and launch notes for product brands. Send one product link; three ads in 72 hours for $189. Custom requests quoted first.">
 <link rel="canonical" href="https://lilfangsproject-wq.github.io/danbar-spec/">
 <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
 <meta name="theme-color" content="#0a0a0b">
@@ -12,8 +12,8 @@
 <meta property="og:site_name" content="Spec Dept.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="en_US">
-<meta property="og:title" content="Spec Dept. — three vertical ads in 72 hours">
-<meta property="og:description" content="Three hooks written, cut and voiced in 72 hours for $189. One link is the brief. Nothing is invoiced until the files land.">
+<meta property="og:title" content="Spec Dept. — ads, hooks and cutdowns in 72 hours">
+<meta property="og:description" content="Ads, hooks, cutdowns and launch notes. One link is the brief; nothing is invoiced until the files land.">
 <meta property="og:url" content="https://lilfangsproject-wq.github.io/danbar-spec/">
 <meta property="og:image" content="https://lilfangsproject-wq.github.io/danbar-spec/poster.jpg">
 <meta property="og:image:width" content="1080">
@@ -34,7 +34,7 @@
       "@id": "https://lilfangsproject-wq.github.io/danbar-spec/#business",
       "name": "Spec Dept.",
       "url": "https://lilfangsproject-wq.github.io/danbar-spec/",
-      "description": "Vertical video ad studio for product brands. Three hooks written, cut and voiced in 72 hours for $189.",
+      "description": "Vertical video ad studio for product brands. Ads, hooks, cutdowns and launch notes in 72 hours.",
       "priceRange": "$79-$490",
       "currenciesAccepted": "USD",
       "areaServed": { "@type": "Place", "name": "Worldwide" },
@@ -56,10 +56,10 @@
       "url": "https://lilfangsproject-wq.github.io/danbar-spec/", "name": "Spec Dept.", "inLanguage": "en",
       "publisher": { "@id": "https://lilfangsproject-wq.github.io/danbar-spec/#business" } },
     { "@type": "WebPage", "@id": "https://lilfangsproject-wq.github.io/danbar-spec/#webpage",
-      "url": "https://lilfangsproject-wq.github.io/danbar-spec/", "name": "Spec Dept. — three vertical ads in 72 hours",
+      "url": "https://lilfangsproject-wq.github.io/danbar-spec/", "name": "Spec Dept. — ads, hooks and cutdowns in 72 hours",
       "isPartOf": { "@id": "https://lilfangsproject-wq.github.io/danbar-spec/#website" },
       "about": { "@id": "https://lilfangsproject-wq.github.io/danbar-spec/#business" }, "inLanguage": "en",
-      "datePublished": "2026-12-23", "dateModified": "2026-12-23",
+      "datePublished": "2026-12-23", "dateModified": "2026-12-24",
       "primaryImageOfPage": { "@type": "ImageObject", "url": "https://lilfangsproject-wq.github.io/danbar-spec/poster.jpg", "width": 1080, "height": 1920 },
       "mainEntity": { "@id": "https://lilfangsproject-wq.github.io/danbar-spec/#business" } },
     { "@type": "VideoObject", "name": "Danbar Tuff spec ad — every toy dies in 3 days",
@@ -121,7 +121,7 @@ p{margin:0}
 .vs-capsule-nav-link:hover,.vs-capsule-nav-link:focus-visible{color:var(--paper)}
 .vs-capsule-nav-link[aria-current]{color:#141208;background:var(--paper);box-shadow:0 2px 10px -3px rgba(0,0,0,.6)}
 .vs-capsule-nav-link:focus-visible{outline:2px solid var(--yellow);outline-offset:2px}
-@media(max-width:520px){.vs-capsule-nav{font-size:12.5px;letter-spacing:-.01em}.vs-capsule-nav-link{padding:8px 10px}}
+@media(max-width:520px){.vs-capsule-nav{font-size:11.5px;letter-spacing:-.01em}.vs-capsule-nav-bar{max-width:calc(100vw - 16px);overflow-x:auto;scrollbar-width:none}.vs-capsule-nav-bar::-webkit-scrollbar{display:none}.vs-capsule-nav-link{padding:7px 8px}}
 
 /* ---------------- hero ---------------- */
 .hero{position:relative;min-height:100svh;display:grid;grid-template-columns:1.05fr .95fr;
@@ -380,6 +380,16 @@ footer{padding:clamp(40px,6vh,64px) 0 clamp(34px,5vh,52px)}
   text-transform:uppercase;color:var(--paper);text-decoration:none;border-bottom:1px solid var(--yellow);padding-bottom:2px}
 .deal-link:hover{color:var(--yellow)}
 
+
+/* asks */
+.asks-intro{color:var(--grey);max-width:58ch;margin:-16px 0 28px;font-size:15px;line-height:1.5}
+.asks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:var(--rule);border:1px solid var(--rule)}
+.ask{background:var(--ink);padding:clamp(20px,3vw,32px);display:flex;flex-direction:column;gap:11px;min-width:0}
+.ask .tag{font-family:'JBM',monospace;font-size:11px;letter-spacing:.11em;text-transform:uppercase;color:var(--yellow)}
+.ask h3{font-family:Anton,Impact,sans-serif;font-size:clamp(22px,2.3vw,30px);letter-spacing:.01em;line-height:.95;text-transform:uppercase}
+.ask p{color:#d2d1cb;font-size:15px;line-height:1.5;max-width:38ch}
+@media(max-width:760px){.asks{grid-template-columns:1fr}}
+
 /* reveals */
 .reveal{opacity:0;transform:translateY(18px);transition:opacity .7s cubic-bezier(.2,.7,.3,1),transform .7s cubic-bezier(.2,.7,.3,1)}
 .reveal.in{opacity:1;transform:none}
@@ -398,6 +408,7 @@ footer{padding:clamp(40px,6vh,64px) 0 clamp(34px,5vh,52px)}
         <li><a class="vs-capsule-nav-link" href="#frames">Frames</a></li>
         <li><a class="vs-capsule-nav-link" href="#studio">Studio</a></li>
         <li><a class="vs-capsule-nav-link" href="#rate">Rate</a></li>
+        <li><a class="vs-capsule-nav-link" href="#extras">Ask</a></li>
         <li><a class="vs-capsule-nav-link" href="#answers">Answers</a></li>
         <li><a class="vs-capsule-nav-link" href="#start">Start</a></li>
       </ul>
@@ -407,15 +418,14 @@ footer{padding:clamp(40px,6vh,64px) 0 clamp(34px,5vh,52px)}
 
 <header class="hero" id="top">
   <div class="hero-copy">
-    <h1>Three ads.<span class="l2">Cut in <em>72 hours.</em></span></h1>
-    <p class="lede">Vertical video for product brands. You send one link. I write the hook,
-      cut three versions and voice them. <b>No brief, no call, no retainer.</b></p>
+    <h1>Ads. Hooks.<span class="l2">Cutdowns. <em>72 hours.</em></span></h1>
+    <p class="lede">Send one product link and say what you need: a single ad, a pack of hooks, extra cuts, or the plan to run them. I write, cut and voice it. <b>No brief, no call, no retainer.</b></p>
     <div class="hero-act">
-      <a class="btn" href="#start">Start a pack
+      <a class="btn" href="#start">Start a request
         <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4 12.5 8l-4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
       </a>
       <a class="btn btn-ghost" href="#film">Watch the ad</a>
-      <span class="price-note">$189 for three · $79 for one · nothing invoiced until the files land</span>
+      <span class="price-note">$189 for three · $79 for one · custom requests quoted first</span>
     </div>
   </div>
   <div class="hero-media">
@@ -529,7 +539,35 @@ footer{padding:clamp(40px,6vh,64px) 0 clamp(34px,5vh,52px)}
           or click through, the next pack is free. That is a real test because the platform hands you the
           number — 3-second plays divided by impressions.</p>
       </div>
+      <p class="mono" style="margin-top:16px;color:var(--grey-2)">Hooks, extra cuts and launch notes are quoted first. Ask for what you need.</p>
     </div>
+  </div>
+</section>
+
+<section id="extras" class="wrap">
+  <div class="sec-head"><h2>Ask for it</h2><span class="rule-line reveal" aria-hidden="true"></span></div>
+  <p class="asks-intro reveal">The rate card is the starting point. If the job needs more than three vertical cuts, say so in the brief and you get a fixed quote before I start.</p>
+  <div class="asks reveal">
+    <article class="ask">
+      <span class="tag">01 · Hooks</span>
+      <h3>Hooks and scripts</h3>
+      <p>A written sheet of opening lines for the product, with the angle each one takes. Yours as text, so it can also feed captions, landing copy and the next shoot.</p>
+    </article>
+    <article class="ask">
+      <span class="tag">02 · Cuts</span>
+      <h3>More formats</h3>
+      <p>Extra lengths, 1:1 and 4:5 crops, silent loops, clean versions or another ending. Ask for the list you need and I will quote it first.</p>
+    </article>
+    <article class="ask">
+      <span class="tag">03 · Launch</span>
+      <h3>A plan to run it</h3>
+      <p>A one-page test plan with the order to run the cuts, the number to check after 1,000 impressions and when to swap the hook. No dashboard, no retainer.</p>
+    </article>
+    <article class="ask">
+      <span class="tag">04 · Other</span>
+      <h3>Something else</h3>
+      <p>Describe the ad, the angle or the deliverable you want. If I can make it, you get a fixed price and a clear deadline before any work starts.</p>
+    </article>
   </div>
 </section>
 
@@ -544,7 +582,7 @@ footer{padding:clamp(40px,6vh,64px) 0 clamp(34px,5vh,52px)}
     <dt>How fast?</dt>
     <dd>48 hours for one, 72 for three. The clock starts when the link arrives, not when a call gets booked.</dd>
     <dt>Do I need a brief?</dt>
-    <dd>No. One product URL plus the price you want quoted on screen. A photo set helps.</dd>
+    <dd>No. One product URL plus the price you want quoted on screen. Say what you need: a single ad, a hook sheet, extra cuts or a launch plan. A photo set helps.</dd>
     <dt>What if the ads are no good?</dt>
     <dd>If the pack does not beat your best ad on hook rate or click through, the next pack is free.</dd>
     <dt>Why is it this cheap?</dt>
@@ -619,12 +657,12 @@ footer{padding:clamp(40px,6vh,64px) 0 clamp(34px,5vh,52px)}
   <div class="vs-cta-banner">
     <div class="vs-cta-banner-ring" aria-hidden="true"><i></i></div>
     <div class="vs-cta-banner-in">
-      <h2>Send one link. Three ads back by Friday.</h2>
-      <p>The brief is the product URL and the price to put on screen. Nothing else is needed, and
-        nothing is invoiced until the files are with you.</p>
+      <h2>Send one link. Ask for what you need.</h2>
+      <p>The brief is the product URL, the price to put on screen and anything else you want in the pack:
+        hooks, extra cuts or launch notes. Nothing is invoiced until the files are with you.</p>
       <div class="vs-cta-actions">
-        <a class="vs-cta-btn" href="https://github.com/lilfangsproject-wq/danbar-spec/issues/new?title=Pack%20of%20three&body=Product%20URL%3A%0APrice%20to%20show%3A%0AInvoice%20to%3A">
-          <span class="vs-cta-btn-body">Start a pack
+        <a class="vs-cta-btn" href="https://github.com/lilfangsproject-wq/danbar-spec/issues/new?title=Ad%20request&body=Product%20URL%3A%0APrice%20to%20show%3A%0AWhat%20I%20need%3A%0AInvoice%20to%3A">
+          <span class="vs-cta-btn-body">Start a request
             <svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true"><path d="M3 8h9M8.5 4 12.5 8l-4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
           </span>
         </a>
