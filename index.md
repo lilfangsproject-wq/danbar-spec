@@ -59,8 +59,8 @@ Made without the brand's involvement as an uncommissioned work sample, not endor
 toy, so it proves the cutting, not the technical knowledge; the next public sample will be a trade
 product with its spec sheet published beside it.
 
-- Video: https://lilfangsproject-wq.github.io/danbar-spec/danbar-spec.mp4
-- Poster: https://lilfangsproject-wq.github.io/danbar-spec/poster.jpg
+- Video: https://hookdept.com/danbar-spec.mp4
+- Poster: https://hookdept.com/poster.jpg
 
 ## The short answers
 
@@ -102,7 +102,7 @@ a written terms page, and a free first cut.
 
 ## Links
 
-- Terms: https://lilfangsproject-wq.github.io/danbar-spec/terms.html
+- Terms: https://hookdept.com/terms.html
 - Start a free hook: https://github.com/lilfangsproject-wq/danbar-spec/issues/new?title=Free%20hook%20request
 - Source: https://github.com/lilfangsproject-wq/danbar-spec
 

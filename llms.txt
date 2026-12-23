@@ -47,11 +47,11 @@ Every number in them comes from the brand's own published spec sheet.
 - One round of changes per cut within seven days. If the turnaround window is missed, that pack is free.
 - Worldwide perpetual licence for paid and organic advertising. No per-platform fee.
 - Honest position: no paying client yet, so the site carries no client logos or testimonials.
-- Full terms: https://lilfangsproject-wq.github.io/danbar-spec/terms.html
+- Full terms: https://hookdept.com/terms.html
 
 ## Work sample
 - Danbar Tuff spec ad: 14.4 s, uncut on the home page, made without the brand's involvement.
-- Source: https://lilfangsproject-wq.github.io/danbar-spec/danbar-spec.mp4
+- Source: https://hookdept.com/danbar-spec.mp4
 
 ## Who it is for
 - Physical products that have to be demonstrated before someone buys: 4WD storage, workshop and trade
@@ -63,7 +63,7 @@ Every number in them comes from the brand's own published spec sheet.
 - Brands that need legal sign-off on every frame.
 
 ## Links
-- Home: https://lilfangsproject-wq.github.io/danbar-spec/
-- Terms: https://lilfangsproject-wq.github.io/danbar-spec/terms.html
+- Home: https://hookdept.com/
+- Terms: https://hookdept.com/terms.html
 - Source repository: https://github.com/lilfangsproject-wq/danbar-spec
 - Start a free hook: https://github.com/lilfangsproject-wq/danbar-spec/issues/new?title=Free%20hook%20request

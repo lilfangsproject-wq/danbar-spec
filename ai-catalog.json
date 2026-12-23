@@ -3,8 +3,8 @@
   "version": "1.0.0",
   "updated": "2026-12-24",
   "description": "Vertical video ad studio for 4WD, trade and workshop gear. Ads built from the product's own spec sheet; the first hook is free.",
-  "url": "https://lilfangsproject-wq.github.io/danbar-spec/",
-  "contact": "https://github.com/lilfangsproject-wq/danbar-spec/issues/new",
+  "url": "https://hookdept.com/",
+  "contact": "mailto:hello@hookdept.com",
   "capabilities": [
     {
       "id": "free-first-hook",
@@ -80,7 +80,7 @@
   ],
   "serviceArea": "Worldwide",
   "payment": "First pack invoiced after delivery, then seven-day terms.",
-  "terms": "https://lilfangsproject-wq.github.io/danbar-spec/terms.html",
+  "terms": "https://hookdept.com/terms.html",
   "notes": "No paying client yet: no client logos or testimonials on the site. Worked examples are briefs the studio wrote, not client work. Uncommissioned work sample only.",
   "languages": [
     "en"
@@ -88,7 +88,7 @@
   "workSample": {
     "title": "Danbar Tuff spec ad",
     "duration": "PT14.4S",
-    "url": "https://lilfangsproject-wq.github.io/danbar-spec/danbar-spec.mp4",
+    "url": "https://hookdept.com/danbar-spec.mp4",
     "note": "Uncommissioned work sample. Not endorsed by Danbar Tuff."
   },
   "industries": [
