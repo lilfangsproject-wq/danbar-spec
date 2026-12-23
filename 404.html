@@ -8,7 +8,7 @@
 <meta name="theme-color" content="#0b0b0c">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230b0b0c'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='19' fill='%23f7c400' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E">
 <style>
-@font-face{font-family:'Instrument';src:url(assets/fonts/instrument-serif-400-latin.woff2) format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:'Archivo';src:url(assets/fonts/archivo-latin.woff2) format('woff2');font-weight:100 900;font-display:swap}
 @font-face{font-family:'JBM';src:url(assets/fonts/jetbrains-mono-latin.woff2) format('woff2');font-weight:100 800;font-display:swap}
 :root{--ink:#0b0b0c;--paper:#fff;--grey:#8f9089;--yellow:#f7c400;--red:#ad1620;--rule:#3a3a36}
 *{box-sizing:border-box}
@@ -20,7 +20,7 @@ body{margin:0;min-height:100svh;background:var(--ink);color:#fff;display:grid;pl
 .rail::before{left:-4px}.rail::after{right:-4px}
 .digits{display:flex;justify-content:center;gap:clamp(10px,4vw,44px);height:clamp(120px,30vw,200px);
   position:relative;z-index:2}
-.digit{font-family:'Instrument',Georgia,serif;font-size:clamp(88px,22vw,150px);line-height:1;
+.digit{font-family:'Archivo',system-ui,sans-serif;font-weight:800;letter-spacing:-.05em;font-size:clamp(88px,22vw,150px);line-height:1;
   color:#fff;transform-origin:50% 0;position:relative;
   animation:swing 4.6s cubic-bezier(.45,0,.55,1) infinite}
 .digit::before{content:"";position:absolute;left:50%;top:-36px;width:1px;height:36px;
@@ -29,7 +29,7 @@ body{margin:0;min-height:100svh;background:var(--ink);color:#fff;display:grid;pl
 .digit:nth-child(2){animation-delay:-1.5s}
 .digit:nth-child(3){animation-delay:-2.9s}
 @keyframes swing{0%,100%{transform:rotate(-6deg)}50%{transform:rotate(6deg)}}
-h1{font-family:'Instrument',Georgia,serif;font-weight:400;font-size:clamp(24px,5vw,34px);
+h1{font-family:'Archivo',system-ui,sans-serif;font-weight:800;letter-spacing:-.04em;font-size:clamp(24px,5vw,34px);
   margin:26px 0 10px;letter-spacing:-.01em}
 p{color:var(--grey);margin:0 auto;max-width:38ch;line-height:1.55;font-size:15.5px}
 .acts{display:flex;gap:10px;justify-content:center;margin-top:26px;flex-wrap:wrap}
