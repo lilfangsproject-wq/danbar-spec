@@ -3,8 +3,8 @@
 Every ad your company needs, made by one person, from one link. Video, hooks, statics, carousels,
 cutdowns, crops, launch notes. Any product, any market.
 
-You send one product link and the price to put on screen. The first ad is free: one finished cut of your
-own product, made before any money is discussed and never invoiced.
+You send one product link and the price to put on screen. Demo first: one short demo cut of your own
+product, made before any money is discussed and never invoiced.
 
 ## Why it is easy
 
@@ -13,17 +13,17 @@ The clock starts when the link arrives, not when a meeting gets booked.
 The person who writes the hook cuts the file and answers the email. There is no account manager in
 between, because there is no agency.
 
-## The free ad
+## The demo ad
 
-One finished 8 to 15 second vertical cut of your product, captioned, made to run. No invoice, no
-obligation, no card. A handful a week, while slots last. Tell me the product and I will say whether I
-think I can beat what you are already running.
+A short demo cut of your product, captioned and made to run, so you can see the style before you order
+the full ad. It is not the full ad. No invoice, no obligation, no card. Tell me the product and I will
+say whether I think I can beat what you are already running.
 
 ## Prices
 
 | Bought as | Price | Per video | Delivery |
 |---|---|---|---|
-| The first ad on your product | $0 | 0 | 48 hours |
+| Demo ad on your product | $0 | - | 48 hours |
 | Ten written hooks | $29 | - | 48 hours |
 | One ad | $79 | 79 | 48 hours |
 | Three ads, three hooks | $189 | 63 | 72 hours |
@@ -77,10 +77,10 @@ tool $5 to $50, where the buyer writes, checks and finishes it.
 
 **What is this?** An ad department for businesses that need ads and do not want an agency.
 
-**What does it cost?** The first ad is free. Then $79 for one, $189 for three, $490 a month for ten, or
+**What does it cost?** One ad is $79, three are $189, ten a month is $490, or
 $2,900 a month for the whole department.
 
-**How fast is it?** 48 hours for the free ad, 72 for three. The clock starts when the link arrives.
+**How fast is it?** A demo cut in 48 hours, 72 for three. The clock starts when the link arrives.
 
 **Do I need a brief?** No. One product URL, the price to show and what you want back.
 

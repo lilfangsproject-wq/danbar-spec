@@ -1,8 +1,8 @@
 # Hook Dept.
 
 > The ad department for any company: vertical video, written hooks, statics, carousels, cutdowns, crops,
-> launch notes. Any product, any market. One product link is the brief. The first ad is free and never
-> invoiced.
+> launch notes. Any product, any market. One product link is the brief. Demo first: see a short demo
+> cut before you order the full ad.
 
 ## What it is
 - One-person studio. The same person writes, cuts, voices and checks every file, anywhere in the world.
@@ -12,11 +12,11 @@
   crops on request.
 - Turnaround: 48 hours for one ad, 72 hours for a pack of three, ten a month delivered five a fortnight.
 - Brief required: none. One product URL plus the price to show on screen.
-- Free first ad: one finished 8 to 15 second cut of the buyer's own product, made before payment is
-  discussed, never invoiced. A handful a week.
+- Demo ad: a short demo cut of the buyer's own product, made before payment is discussed, never
+  invoiced. It is not the full ad.
 
 ## Prices (USD, paid ads usage included)
-- The first ad on your product: $0, 48 hours, never invoiced
+- Demo ad on your product: $0, 48 hours, short sample cut
 - Ten written hooks: $29
 - One ad: $79
 - Three ads, three hooks: $189 ($63 a video), 72 hours
@@ -53,7 +53,7 @@ Published prices and quotes, read October 2026.
 - Self-serve AI tool: $5-50, the buyer writes, checks and finishes it
 
 ## Payment and terms
-- Free first ad is a sample, not a contract: no invoice, no obligation, no right to bill later.
+- The demo is a short sample cut, not the full ad and not a contract: no invoice, no obligation, no right to bill later.
 - First paid pack invoiced after delivery, seven days to pay. Nothing charged before the files land.
 - One round of changes per cut within seven days. If the turnaround window is missed, that pack is free.
 - Worldwide perpetual licence for paid and organic advertising. No per-platform fee.
@@ -73,4 +73,4 @@ Published prices and quotes, read October 2026.
 - Home: https://hookdept.com/
 - Terms: https://hookdept.com/terms.html
 - Source repository: https://github.com/lilfangsproject-wq/danbar-spec
-- Start a free ad: https://github.com/lilfangsproject-wq/danbar-spec/issues/new?title=Free%20ad%20request
+- Get a demo ad: https://github.com/lilfangsproject-wq/danbar-spec/issues/new?title=Demo%20ad%20request

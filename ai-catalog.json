@@ -2,18 +2,18 @@
   "name": "Hook Dept.",
   "version": "1.0.0",
   "updated": "2026-12-24",
-  "description": "The ad department for any company: vertical video, hooks, statics, cutdowns, crops and launch notes for any product in any market. One product link is the brief; the first ad is free.",
+  "description": "The ad department for any company: vertical video, hooks, statics, cutdowns, crops and launch notes for any product in any market. One product link is the brief. Demo first: see a short demo cut before you order the full ad.",
   "url": "https://hookdept.com/",
-  "contact": "https://github.com/lilfangsproject-wq/danbar-spec/issues/new",
+  "contact": "mailto:hello@hookdept.com",
   "capabilities": [
     {
-      "id": "free-first-hook",
-      "name": "Free first ad",
-      "description": "One finished 8-15 second 1080x1920 cut of the buyer's own product, captions burned in, made before any payment is discussed, delivered in 48 hours. Never invoiced.",
+      "id": "demo-ad",
+      "name": "Demo ad",
+      "description": "A short demo cut of the buyer's own product, captions burned in, made before any payment is discussed, delivered in 48 hours. Not the full ad.",
       "price": {
         "amount": 0,
         "currency": "USD",
-        "unit": "hook"
+        "unit": "demo"
       },
       "turnaround": "PT48H",
       "input": "One product URL, plus the price to show on screen."
