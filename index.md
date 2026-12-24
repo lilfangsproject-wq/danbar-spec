@@ -42,16 +42,15 @@ else: describe it and get a fixed quote before work starts.
 
 ## The work on the page
 
-Nine ads, made with no client, no brief and no brand involvement. None of these brands paid, and none
+Eight ads, made with no client, no brief and no brand involvement. None of these brands paid, and none
 have seen them.
 
 - Jewellery: "Green with envy." emerald ring.
-- Tools: "Same head. Different length." bolt layout plate.
-- Tool storage: "Socket storage." socket drawer.
+- Tools: "Same head. Wrong length. Job stops." bolt layout plate.
 - Food: "Rain again." bakery.
-- Fashion: "Style the print." embroidered denim.
+- Fashion: "Sunflowers stitched in. Worn on the street." embroidered denim.
 - Trade: "Loose bolts everywhere?" magnetic parts tray.
-- 4WD: "The handle takes 35 mm." fitment check.
+- 4WD: "Fridge fits. Handle doesn't." fitment check.
 - Stills: sunglasses and t-shirt statics with the price and the shop on the frame.
 
 ## Written briefs on the page
