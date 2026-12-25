@@ -86,9 +86,9 @@
     "en"
   ],
   "workSample": {
-    "title": "Every ad you need. Made to order. — Hook Dept. spec ad",
+    "title": "Great product. Empty store? — Hook Dept. spec ad",
     "duration": "PT15S",
-    "url": "https://hookdept.com/wall/edge-wall-shell.mp4",
+    "url": "https://hookdept.com/wall/pair-east-name.mp4",
     "note": "Uncommissioned work sample. No client paid for it. Flagship example on the page."
   },
   "industries": [
@@ -103,6 +103,12 @@
     "dealers and retail"
   ],
   "moreWorkSamples": [
+    {
+      "title": "Every ad you need. Made to order. — Hook Dept. spec ad",
+      "duration": "PT15S",
+      "url": "https://hookdept.com/wall/edge-wall-shell.mp4",
+      "note": "Uncommissioned work sample. No client paid for it. Flagship example on the page."
+    },
     {
       "title": "Pick your pop, PIP citrus soda spec ad",
       "duration": "PT30S",

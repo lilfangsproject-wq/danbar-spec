@@ -8,6 +8,20 @@
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <image:image>
+      <image:loc>https://hookdept.com/wall/pair-east-name.jpg</image:loc>
+      <image:title>Great product. Empty store? — Hook Dept. spec ad</image:title>
+    </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://hookdept.com/wall/pair-east-name.jpg</video:thumbnail_loc>
+      <video:title>Great product. Empty store? — Hook Dept. spec ad</video:title>
+      <video:description>Fifteen second vertical spec ad for Hook Dept. A dark shop with a quiet till, a phone showing hookdept.com, then a rush of customers. Uncommissioned work sample.</video:description>
+      <video:content_loc>https://hookdept.com/wall/pair-east-name.mp4</video:content_loc>
+      <video:duration>15</video:duration>
+      <video:publication_date>2026-12-26</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:live>no</video:live>
+    </video:video>
+    <image:image>
       <image:loc>https://hookdept.com/wall/edge-wall-shell.jpg</image:loc>
       <image:title>Hook Dept. — every ad you need, made to order spec ad</image:title>
     </image:image>
