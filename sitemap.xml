@@ -4,9 +4,23 @@
         xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://hookdept.com/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://hookdept.com/wall/edge-wall-shell.jpg</image:loc>
+      <image:title>Hook Dept. — every ad you need, made to order spec ad</image:title>
+    </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://hookdept.com/wall/edge-wall-shell.jpg</video:thumbnail_loc>
+      <video:title>Every ad you need. Made to order. — Hook Dept. spec ad</video:title>
+      <video:description>Fifteen second vertical spec ad for Hook Dept. A late-night scroll, a soda can with a clock face, three products and an end card. Uncommissioned work sample.</video:description>
+      <video:content_loc>https://hookdept.com/wall/edge-wall-shell.mp4</video:content_loc>
+      <video:duration>15</video:duration>
+      <video:publication_date>2026-12-26</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:live>no</video:live>
+    </video:video>
     <image:image>
       <image:loc>https://hookdept.com/wall/pip-pop.jpg</image:loc>
       <image:title>PIP citrus soda — Pick your pop spec ad</image:title>

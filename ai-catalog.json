@@ -86,10 +86,10 @@
     "en"
   ],
   "workSample": {
-    "title": "Pick your pop, PIP citrus soda spec ad",
-    "duration": "PT30S",
-    "url": "https://hookdept.com/wall/pip-pop.mp4",
-    "note": "Uncommissioned work sample. Not endorsed by a brand, and no client paid for it. Flagship example on the page."
+    "title": "Every ad you need. Made to order. — Hook Dept. spec ad",
+    "duration": "PT15S",
+    "url": "https://hookdept.com/wall/edge-wall-shell.mp4",
+    "note": "Uncommissioned work sample. No client paid for it. Flagship example on the page."
   },
   "industries": [
     "consumer goods",
@@ -101,5 +101,13 @@
     "4WD and automotive",
     "industrial fittings",
     "dealers and retail"
+  ],
+  "moreWorkSamples": [
+    {
+      "title": "Pick your pop, PIP citrus soda spec ad",
+      "duration": "PT30S",
+      "url": "https://hookdept.com/wall/pip-pop.mp4",
+      "note": "Uncommissioned work sample. Not endorsed by a brand, and no client paid for it."
+    }
   ]
 }
