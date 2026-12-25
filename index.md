@@ -3,8 +3,7 @@
 Every ad your company needs, made by one person, from one link. Video, hooks, statics, carousels,
 cutdowns, crops, launch notes. Any product, any market.
 
-You send one product link and the price to put on screen. Demo first: one short demo cut of your own
-product, made before any money is discussed and never invoiced.
+You send one product link and the price to put on screen.
 
 ## Why it is easy
 
@@ -13,17 +12,10 @@ The clock starts when the link arrives, not when a meeting gets booked.
 The person who writes the hook cuts the file and answers the email. There is no account manager in
 between, because there is no agency.
 
-## The demo ad
-
-A short demo cut of your product, captioned and made to run, so you can see the style before you order
-the full ad. It is not the full ad. No invoice, no obligation, no card. Tell me the product and I will
-say whether I think I can beat what you are already running.
-
 ## Prices
 
 | Bought as | Price | Per video | Delivery |
 |---|---|---|---|
-| Demo ad on your product | $0 | - | 48 hours |
 | Ten written hooks | $29 | - | 48 hours |
 | One ad | $79 | 79 | 48 hours |
 | Three ads, three hooks | $189 | 63 | 72 hours |
@@ -42,16 +34,19 @@ else: describe it and get a fixed quote before work starts.
 
 ## The work on the page
 
-Eight ads, made with no client, no brief and no brand involvement. None of these brands paid, and none
+Ten ads, made with no client, no brief and no brand involvement. None of these brands paid, and none
 have seen them.
 
+- Drinks: "Pick your pop." PIP soda.
+- Gadgets: "Find it. Hear it." ORB finder.
+- Apps: "Compare your rosters." SwingMate app.
+- Sport: "One more." runner.
+- Food and drink: "With a spoon?" Mori matcha whisk.
+- Beauty: "Gloss, not glasses." Milky Pink lip gloss.
 - Jewellery: "Green with envy." emerald ring.
 - Tools: "Same head. Wrong length. Job stops." bolt layout plate.
-- Food: "Rain again." bakery.
 - Fashion: "Sunflowers stitched in. Worn on the street." embroidered denim.
-- Trade: "Loose bolts everywhere?" magnetic parts tray.
-- 4WD: "Fridge fits. Handle doesn't." fitment check.
-- Stills: sunglasses and t-shirt statics with the price and the shop on the frame.
+- Stills: t-shirt static with the price and the shop on the frame.
 
 ## Written briefs on the page
 
@@ -80,7 +75,7 @@ tool $5 to $50, where the buyer writes, checks and finishes it.
 **What does it cost?** One ad is $79, three are $189, ten a month is $490, or
 $2,900 a month for the whole department.
 
-**How fast is it?** A demo cut in 48 hours, 72 for three. The clock starts when the link arrives.
+**How fast is it?** One ad in 48 hours, 72 for three. The clock starts when the link arrives.
 
 **Do I need a brief?** No. One product URL, the price to show and what you want back.
 

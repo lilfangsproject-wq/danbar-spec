@@ -1,23 +1,11 @@
 {
   "name": "Hook Dept.",
   "version": "1.0.0",
-  "updated": "2026-12-24",
-  "description": "The ad department for any company: vertical video, hooks, statics, cutdowns, crops and launch notes for any product in any market. One product link is the brief. Demo first: see a short demo cut before you order the full ad.",
+  "updated": "2026-12-25",
+  "description": "The ad department for any company: vertical video, hooks, statics, cutdowns, crops and launch notes for any product in any market. One product link is the brief.",
   "url": "https://hookdept.com/",
   "contact": "mailto:hello@hookdept.com",
   "capabilities": [
-    {
-      "id": "demo-ad",
-      "name": "Demo ad",
-      "description": "A short demo cut of the buyer's own product, captions burned in, made before any payment is discussed, delivered in 48 hours. Not the full ad.",
-      "price": {
-        "amount": 0,
-        "currency": "USD",
-        "unit": "demo"
-      },
-      "turnaround": "PT48H",
-      "input": "One product URL, plus the price to show on screen."
-    },
     {
       "id": "vertical-ad-pack",
       "name": "Three vertical ads, three hooks",
