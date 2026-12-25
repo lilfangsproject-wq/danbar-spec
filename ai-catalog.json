@@ -93,18 +93,19 @@
   "serviceArea": "Worldwide",
   "payment": "First pack invoiced after delivery, then seven-day terms.",
   "terms": "https://hookdept.com/terms.html",
-  "notes": "No paying client yet: no client logos or testimonials on the site. All eight examples are work samples made without the brands' involvement, and none of those brands have seen them.",
+  "notes": "No paying client yet: no client logos or testimonials on the site. All examples are work samples made without the brands' involvement, and none of those brands have seen them.",
   "languages": [
     "en"
   ],
   "workSample": {
-    "title": "Green with envy, emerald ring spec ad",
-    "duration": "PT14S",
-    "url": "https://hookdept.com/wall/orvane-hero.mp4",
-    "note": "Uncommissioned work sample. Not endorsed by the brand, and no client paid for it. Eight examples are on the page."
+    "title": "Pick your pop, PIP citrus soda spec ad",
+    "duration": "PT30S",
+    "url": "https://hookdept.com/wall/pip-pop.mp4",
+    "note": "Uncommissioned work sample. Not endorsed by a brand, and no client paid for it. Flagship example on the page."
   },
   "industries": [
     "consumer goods",
+    "drinks",
     "fashion",
     "food and hospitality",
     "jewellery",

@@ -4,20 +4,20 @@
         xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://hookdept.com/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <image:image>
-      <image:loc>https://hookdept.com/wall/orvane-ring.jpg</image:loc>
-      <image:title>An emerald ring on red silk — "Green with envy" spec ad</image:title>
+      <image:loc>https://hookdept.com/wall/pip-pop.jpg</image:loc>
+      <image:title>PIP citrus soda — Pick your pop spec ad</image:title>
     </image:image>
     <video:video>
-      <video:thumbnail_loc>https://hookdept.com/wall/orvane-ring.jpg</video:thumbnail_loc>
-      <video:title>"Green with envy" — emerald ring spec ad</video:title>
-      <video:description>Fourteen second vertical jewellery ad, made as an uncommissioned work sample with no brand involvement.</video:description>
-      <video:content_loc>https://hookdept.com/wall/orvane-hero.mp4</video:content_loc>
-      <video:duration>15</video:duration>
-      <video:publication_date>2026-12-23</video:publication_date>
+      <video:thumbnail_loc>https://hookdept.com/wall/pip-pop.jpg</video:thumbnail_loc>
+      <video:title>Pick your pop — PIP citrus soda spec ad</video:title>
+      <video:description>Thirty second vertical drinks ad for a fictional citrus soda. Uncommissioned work sample with no brand involvement.</video:description>
+      <video:content_loc>https://hookdept.com/wall/pip-pop.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-25</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
       <video:live>no</video:live>
     </video:video>
