@@ -3,25 +3,25 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Hook Dept. Every ad you need</title>
-<meta name="description" content="Hook Dept. makes every ad a product needs: vertical video, hooks, statics, cutdowns, crops and launch plans. Send one product link. Get the finished ad back in 48 hours.">
+<title>hookedept | Product video ads in 48 hours</title>
+<meta name="description" content="Send a product link and price. Get a vertical video ad with captions and voiceover in 48 hours for US$79. Watch the hookedept showreel.">
 <link rel="canonical" href="https://hookdept.com/">
 <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
 <meta name="theme-color" content="#0a0a0b">
-<meta name="author" content="Hook Dept.">
-<meta property="og:site_name" content="Hook Dept.">
+<meta name="author" content="hookedept">
+<meta property="og:site_name" content="hookedept">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="en_US">
-<meta property="og:title" content="Hook Dept. Every ad you need">
-<meta property="og:description" content="Video ads, hooks, statics, cutdowns and the plan to run them. One link is the brief. Finished ad back in 48 hours.">
+<meta property="og:title" content="hookedept | Product video ads in 48 hours">
+<meta property="og:description" content="Send a product link and price. Get a vertical video ad with captions and voiceover in 48 hours for US$79. Watch the hookedept showreel.">
 <meta property="og:url" content="https://hookdept.com/">
-<meta property="og:image" content="https://hookdept.com/wall/snuffle-mat.jpg">
-<meta property="og:image:width" content="720">
-<meta property="og:image:height" content="1280">
-<meta property="og:image:alt" content="A golden retriever and a cup of coffee, Why my coffee is always cold.">
+<meta property="og:image" content="https://hookdept.com/wall/showreel.jpg">
+<meta property="og:image:width" content="1152">
+<meta property="og:image:height" content="768">
+<meta property="og:image:alt" content="Three ad concepts: citrus soda, a dive watch and lip gloss.">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://hookdept.com/wall/pair-east-name.jpg">
-<meta name="twitter:image:alt" content="Great product. Empty store? in a dark shop before the rush.">
+<meta name="twitter:image" content="https://hookdept.com/wall/showreel.jpg">
+<meta name="twitter:image:alt" content="Three ad concepts: citrus soda, a dive watch and lip gloss.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230a0a0b'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='19' fill='%231fe3c1' text-anchor='middle'%3EH%3C/text%3E%3C/svg%3E">
 <link rel="preload" href="assets/fonts/anton-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -32,9 +32,9 @@
     {
       "@type": "ProfessionalService",
       "@id": "https://hookdept.com/#business",
-      "name": "Hook Dept.",
+      "name": "hookedept",
       "url": "https://hookdept.com/",
-      "description": "Ad studio for products that have to fit. Vertical video ads, written hooks, statics, cutdowns, crops and launch plans.",
+      "description": "Independent product ad studio. Vertical video ads, written hooks, statics, cutdowns, crops and launch plans.",
       "priceRange": "$79-$2900",
       "currenciesAccepted": "USD",
       "areaServed": { "@type": "Place", "name": "Worldwide" },
@@ -55,14 +55,14 @@
     { "@type": "Person", "@id": "https://hookdept.com/#person", "name": "Seth",
       "jobTitle": "Ad maker", "worksFor": { "@id": "https://hookdept.com/#business" } },
     { "@type": "WebSite", "@id": "https://hookdept.com/#website",
-      "url": "https://hookdept.com/", "name": "Hook Dept.", "inLanguage": "en",
+      "url": "https://hookdept.com/", "name": "hookedept", "inLanguage": "en",
       "publisher": { "@id": "https://hookdept.com/#business" } },
     { "@type": "FAQPage", "@id": "https://hookdept.com/#faq",
       "mainEntity": [
         { "@type": "Question", "name": "What does it cost?",
           "acceptedAnswer": { "@type": "Answer", "text": "One ad is $79, three are $149, ten a month is $490, or $2,900 a month for the whole ad department. Prices are USD, paid ads usage included." } },
         { "@type": "Question", "name": "How fast?",
-          "acceptedAnswer": { "@type": "Answer", "text": "One ad in 48 hours. A pack of three in 72 hours. The clock starts when the product link arrives." } },
+          "acceptedAnswer": { "@type": "Answer", "text": "One ad in 48 hours. A pack of three in 72 hours. The clock starts when the link and price arrive on a working day (GMT+8)." } },
         { "@type": "Question", "name": "Do I need to send a brief?",
           "acceptedAnswer": { "@type": "Answer", "text": "No. One product link, the price to show on screen and what you want back. A photo set helps." } },
         { "@type": "Question", "name": "What if the ads are no good?",
@@ -82,818 +82,433 @@
   --paper:#f7f7f4;
   --grey:#a9a9a4;
   --grey-2:#7b7b76;
-  --yellow:#1fe3c1;
+  --mint:#1fe3c1;
   --comet1:#d9fff8; --comet2:#1fe3c1; --comet3:#007a68;
   --rule:rgba(247,247,244,.15);
   --rule-2:rgba(247,247,244,.08);
   --m:clamp(20px,4.4vw,68px);
 }
+@font-face{font-family:Bricolage;src:url(assets/fonts/bricolage-800-latin.woff2) format('woff2');font-weight:800;font-display:swap}
+:root{color-scheme:dark;--edge:clamp(20px,5vw,88px);--gap:clamp(12px,1.4vw,24px);--round:15px;--sub:#c0c0bf;--mono:JBM,monospace;--curve:cubic-bezier(.16,1,.3,1)}
 *{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-body{margin:0;background:var(--ink);color:var(--paper);font-family:Archivo,system-ui,-apple-system,sans-serif;
-  font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
-img,video{max-width:100%}
-a{color:inherit}
-h1,h2,h3{font-family:Anton,Impact,system-ui,sans-serif;font-weight:400;margin:0;letter-spacing:.005em;line-height:.84;text-transform:uppercase}
-p{margin:0}
-.mono.plain{text-transform:none;letter-spacing:.02em;font-size:12px}
-.mono{font-family:'JBM',monospace;font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--grey)}
-.wrap{max-width:1180px;margin:0 auto;padding:0 var(--m)}
-.rule{height:1px;background:var(--rule);border:0;margin:0}
-
-/* ---------------- capsule nav (vividsites shape) ---------------- */
-.wordmark{position:fixed;top:20px;left:clamp(16px,3vw,34px);z-index:59;font-family:Anton,Impact,sans-serif;
-  font-size:16px;letter-spacing:.055em;text-transform:uppercase;color:var(--paper);text-decoration:none;
-  line-height:1;display:flex;align-items:center;gap:7px}
-.wordmark i{width:6px;height:6px;background:var(--yellow);display:block;border-radius:50%}
-@media(max-width:560px){.wordmark{display:none}}
-.vs-capsule-nav{position:fixed;left:0;right:0;top:14px;z-index:60;display:flex;justify-content:center;
-  pointer-events:none;font-family:Archivo,sans-serif;font-size:15.5px}
-.vs-capsule-nav.hide{transform:translateY(-140%);transition:transform .32s cubic-bezier(.2,0,0,1)}
-.vs-capsule-nav.show{transform:none;transition:transform .4s cubic-bezier(.2,1.2,.3,1)}
-.vs-capsule-nav-bar{position:relative;display:flex;pointer-events:auto;padding:6px;border-radius:999px;
-  background:rgba(14,14,17,.55);-webkit-backdrop-filter:blur(20px) saturate(1.7);backdrop-filter:blur(20px) saturate(1.7);
-  box-shadow:inset 0 0 0 .5px rgba(247,247,244,.16),inset 0 1px 0 rgba(255,255,255,.1),0 12px 34px -14px rgba(0,0,0,.7)}
-.vs-capsule-nav-track{position:relative;display:flex}
-.vs-capsule-nav-list{display:flex;gap:2px;margin:0;padding:0;list-style:none;position:relative;z-index:1}
-.vs-capsule-nav-link{display:block;padding:12px 20px;border-radius:999px;transition:background-color .28s,color .18s;color:rgba(247,247,244,.8);
-  text-decoration:none;font-weight:500;letter-spacing:-.01em;white-space:nowrap;transition:color .18s}
-.vs-capsule-nav-link:hover,.vs-capsule-nav-link:focus-visible{color:var(--paper)}
-.vs-capsule-nav-link[aria-current]{color:#141208;background:var(--paper);box-shadow:0 2px 10px -3px rgba(0,0,0,.6)}
-.vs-capsule-nav-link:focus-visible{outline:2px solid var(--yellow);outline-offset:2px}
-@media(max-width:520px){.vs-capsule-nav{font-size:11.5px;letter-spacing:-.01em}.vs-capsule-nav-bar{max-width:calc(100vw - 16px);overflow-x:auto;scrollbar-width:none}.vs-capsule-nav-bar::-webkit-scrollbar{display:none}.vs-capsule-nav-link{padding:7px 8px}}
-
-/* ---------------- hero ---------------- */
-.hero{position:relative;min-height:100svh;display:grid;grid-template-columns:1.05fr .95fr;
-  align-items:stretch;background:var(--ink);border-bottom:1px solid var(--rule)}
-@media(max-width:900px){.hero{grid-template-columns:1fr;min-height:auto}}
-.hero-copy{display:flex;flex-direction:column;justify-content:center;padding:clamp(92px,11vh,140px) var(--m) clamp(40px,6vh,72px);
-  position:relative;z-index:2}
-h1{font-size:clamp(44px,6.5vw,96px);letter-spacing:.014em;line-height:.94;margin-bottom:clamp(22px,3vh,32px);text-wrap:balance}
-h1 em{font-style:normal;color:var(--yellow)}
-h1 .l2{display:block;padding-left:.06em}
-.lede{font-size:clamp(16px,1.5vw,19px);line-height:1.5;color:#d2d1cb;max-width:42ch;margin-bottom:clamp(26px,3.4vh,38px)}
-.lede b{color:var(--paper);font-weight:600}
-.hero-act{display:flex;flex-wrap:wrap;align-items:center;gap:16px 26px}
-.btn{display:inline-flex;align-items:center;gap:11px;padding:17px 24px;border-radius:0;text-decoration:none;
-  font-weight:700;font-size:13.5px;letter-spacing:.09em;text-transform:uppercase;
-  background:var(--yellow);color:#141208;border:1px solid var(--yellow);box-shadow:0 6px 28px rgba(31,227,193,.30);
-  transition:transform .25s cubic-bezier(.3,1.4,.5,1),background-color .2s,color .2s}
-.btn:hover{transform:translateY(-2px);background:#5ff0d4;box-shadow:0 10px 36px rgba(31,227,193,.45)}
-.btn:active{transform:translateY(0) scale(.985)}
-.btn svg{width:15px;height:15px;transition:transform .35s cubic-bezier(.3,1.4,.5,1)}
-.btn:hover svg{transform:translateX(3px)}
-.btn-ghost{background:transparent;color:var(--paper);border-color:rgba(247,247,244,.5)}
-.btn-ghost:hover{background:rgba(247,247,244,.14);color:var(--paper);border-color:var(--paper)}
-.price-note{flex:0 0 100%;margin-top:4px;font-family:'Archivo',sans-serif;font-weight:650;font-size:14px;letter-spacing:.01em;
-  color:var(--paper)}
-.hero-media{position:relative;overflow:hidden;border-left:1px solid var(--rule);background:#000}
-@media(max-width:900px){.hero-media{border-left:0;border-top:1px solid var(--rule);aspect-ratio:3/4;max-height:78svh}}
-.hero-media video{width:100%;height:100%;object-fit:cover;object-position:50% 38%;display:block}
-.hero-media::after{content:"";position:absolute;inset:0;pointer-events:none;
-  background:linear-gradient(90deg,rgba(10,10,11,.5),transparent 26%)}
-@media(max-width:900px){.hero-media::after{background:linear-gradient(180deg,rgba(10,10,11,.55),transparent 22%)}}
-.corner{position:absolute;width:9px;height:9px;border:1px solid rgba(247,247,244,.5);pointer-events:none;z-index:3}
-.corner.tl{top:18px;left:18px;border-right:0;border-bottom:0}
-.corner.tr{top:18px;right:18px;border-left:0;border-bottom:0}
-.corner.bl{bottom:18px;left:18px;border-right:0;border-top:0}
-.corner.br{bottom:18px;right:18px;border-left:0;border-top:0}
-.hero-meta{position:absolute;bottom:22px;left:22px;z-index:3;display:flex;align-items:center;gap:10px;
-  font-family:'JBM',monospace;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:rgba(247,247,244,.82)}
-.hero-meta b{color:var(--yellow);font-weight:400}
-.spec-badge{position:absolute;top:20px;right:20px;z-index:3;font-family:'JBM',monospace;font-size:11.5px;
-  letter-spacing:.12em;text-transform:uppercase;color:#141208;background:var(--yellow);padding:5px 9px;border-radius:2px}
-
-/* ---------------- sections ---------------- */
-section{padding:clamp(64px,9vh,120px) 0;border-bottom:1px solid var(--rule)}
-/* sections that also carry .wrap lost their vertical rhythm to the .wrap shorthand */
-section.wrap{padding-top:clamp(64px,9vh,120px);padding-bottom:clamp(64px,9vh,120px)}
-section[id]{scroll-margin-top:76px}
-.sec-head{display:flex;align-items:baseline;gap:18px;margin-bottom:clamp(30px,4vh,52px)}
-.sec-head .rule-line{flex:1;height:1px;background:var(--rule);transform-origin:0 50%}
-h2{font-size:clamp(30px,4.4vw,58px);letter-spacing:.008em}
-
-/* film */
-.film{display:grid;grid-template-columns:.92fr 1.08fr;gap:clamp(26px,5vw,72px);align-items:start}
-@media(max-width:900px){.film{grid-template-columns:1fr}}
-.film-side{padding-top:6px}
-.film-side p{color:#cbcac4;font-size:16.5px;line-height:1.6;max-width:42ch}
-.film-side p+p{margin-top:16px}
-.beats{list-style:none;margin:clamp(24px,3.4vh,38px) 0 0;padding:0;border-top:1px solid var(--rule)}
-.beats li{display:grid;grid-template-columns:64px 1fr;gap:14px;padding:14px 0;border-bottom:1px solid var(--rule-2)}
-.beats .t{font-family:'JBM',monospace;font-size:11.5px;letter-spacing:.08em;color:var(--yellow);padding-top:3px}
-.beats b{display:block;font-weight:600;font-size:15.5px;margin-bottom:3px}
-.beats span{color:var(--grey);font-size:14.5px;line-height:1.45;display:block}
-
-/* chaptered player */
-.player-col{display:flex;flex-direction:column;align-items:center;gap:14px}
-@media(max-width:900px){.player-col{align-items:stretch}}
-.chaptered{position:relative;background:#000;border:1px solid var(--rule);aspect-ratio:9/16;width:100%;max-width:390px;
-  overflow:hidden;outline:none;line-height:0}
-@media(max-width:900px){.chaptered{max-width:none}}
-.chaptered video{width:100%;height:100%;object-fit:cover;display:block}
-.chaptered:focus-visible{outline:2px solid var(--yellow);outline-offset:3px}
-.p-ui{position:absolute;left:0;right:0;bottom:0;padding:0 12px 10px;
-  background:linear-gradient(to top,rgba(0,0,0,.85),rgba(0,0,0,.4) 55%,transparent)}
-.p-track{position:relative;height:22px;display:flex;align-items:center;cursor:pointer;touch-action:none}
-.p-rail{position:relative;flex:1;height:5px;display:flex;gap:3px}
-.p-rail i{position:relative;display:block;height:100%;background:rgba(255,255,255,.26);overflow:hidden}
-.p-rail i u{position:absolute;inset:0;display:block;background:var(--yellow);transform:scaleX(0);transform-origin:0 50%}
-.p-track:hover .p-rail{transform:scaleY(1.5)}
-.p-knob{position:absolute;left:0;top:50%;width:12px;height:12px;margin:-6px 0 0 -6px;border-radius:50%;
-  background:var(--yellow);pointer-events:none;box-shadow:0 1px 4px rgba(0,0,0,.5)}
-.p-row{display:flex;align-items:center;gap:4px;height:36px}
-.p-btn{all:unset;width:32px;height:32px;display:grid;place-items:center;cursor:pointer;color:#fff;border-radius:4px}
-.p-btn:hover{background:rgba(255,255,255,.14)}
-.p-btn:focus-visible{outline:2px solid var(--yellow);outline-offset:1px}
-.p-btn svg{width:20px;height:20px}
-.p-btn .i-pause{display:none}
-.chaptered.is-playing .p-btn .i-play{display:none}
-.chaptered.is-playing .p-btn .i-pause{display:block}
-.p-btn .i-x{display:none}
-.p-btn.is-muted .i-x{display:block}
-.p-btn.is-muted .i-waves{display:none}
-.p-time{font-family:'JBM',monospace;font-size:11px;letter-spacing:.04em;color:#fff;white-space:nowrap}
-.p-chap{flex:1;font-family:'JBM',monospace;font-size:11px;letter-spacing:.07em;color:var(--yellow);
-  text-transform:uppercase;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding-left:5px}
-
-/* stories / frames */
-.frames-note{color:var(--grey);font-size:15px;max-width:52ch;margin:0 0 26px}
-.vs-stories{position:relative;width:100%;outline:none;--h:520px;--w:calc(var(--h) * 9 / 16)}
-@media(max-width:900px){.vs-stories{--h:440px}}
-@media(max-width:560px){.vs-stories{--h:400px}}
-.vs-stories-scroller{display:flex;align-items:center;gap:16px;overflow-x:auto;overflow-y:hidden;
-  scroll-snap-type:x mandatory;padding:6px max(0px,calc((100% - var(--w)) / 2)) 6px;scrollbar-width:none}
-.vs-stories-scroller::-webkit-scrollbar{display:none}
-.vs-stories-card{position:relative;flex:none;width:var(--w);height:var(--h);scroll-snap-align:center;
-  border-radius:4px;overflow:hidden;background:#111;isolation:isolate;
-  box-shadow:inset 0 0 0 1px rgba(247,247,244,.14),0 40px 70px -40px rgba(0,0,0,.9)}
-.vs-stories-card::after{content:"";position:absolute;inset:0;z-index:8;background:#0a0a0b;opacity:var(--dim,0);pointer-events:none}
-.vs-stories-slide{position:absolute;inset:0;margin:0;opacity:0;transition:opacity .22s linear}
-.vs-stories-slide.on{opacity:1}
-.vs-stories-slide img{width:100%;height:100%;object-fit:cover;display:block;transform:scale(1.03);transition:transform 6s linear}
-.vs-stories-slide.on img{transform:scale(1)}
-.vs-stories-slide figcaption{position:absolute;left:0;right:0;bottom:46px;z-index:2;text-align:center;
-  font-family:'JBM',monospace;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#fff;
-  text-shadow:0 1px 8px rgba(0,0,0,.9);padding:0 8px}
-.vs-stories-shade{position:absolute;inset:0;z-index:3;pointer-events:none;
-  background:linear-gradient(to bottom,rgba(0,0,0,.5),transparent 24%,transparent 76%,rgba(0,0,0,.55))}
-.vs-stories-chrome{position:absolute;inset:0;z-index:5;pointer-events:none}
-.vs-stories-bars{position:absolute;left:10px;right:10px;top:10px;display:flex;gap:4px}
-.vs-stories-bars span{position:relative;flex:1;height:2.5px;border-radius:2px;overflow:hidden;background:rgba(255,255,255,.34)}
-.vs-stories-bars i{position:absolute;inset:0;background:#fff;transform-origin:0 50%;transform:scaleX(0);border-radius:2px}
-.vs-stories-head{position:absolute;left:12px;top:24px;display:flex;align-items:center;gap:8px;
-  font-family:'JBM',monospace;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#fff}
-.vs-stories-av{width:22px;height:22px;border-radius:50%;overflow:hidden;border:1px solid rgba(255,255,255,.6)}
-.vs-stories-av img{width:100%;height:100%;object-fit:cover;display:block}
-.vs-stories-tap{position:absolute;top:52px;bottom:52px;z-index:4;border:0;padding:0;background:none;cursor:pointer;outline:none}
-.vs-stories-tap.prev{left:0;width:32%}
-.vs-stories-tap.next{right:0;width:68%}
-.vs-stories-arrow{all:unset;position:absolute;top:50%;margin-top:-18px;width:36px;height:36px;border-radius:50%;
-  display:grid;place-items:center;cursor:pointer;color:var(--ink);background:rgba(247,247,244,.94);
-  box-shadow:0 6px 18px -6px rgba(0,0,0,.7);transition:transform .3s cubic-bezier(.3,1.5,.5,1)}
-.vs-stories-arrow:hover{transform:scale(1.09)}
-.vs-stories-arrow.prev{left:calc(50% - var(--w)/2 - 46px)}
-.vs-stories-arrow.next{right:calc(50% - var(--w)/2 - 46px)}
-.vs-stories-arrow[disabled]{opacity:0;pointer-events:none}
-.vs-stories-arrow svg{width:16px;height:16px}
-@media(max-width:760px){.vs-stories-arrow{display:none}}
-
-/* ---------------- worked examples ---------------- */
-.ex-lead{color:#cbcac4;font-size:16.5px;line-height:1.6;max-width:64ch;margin:-8px 0 clamp(22px,3vh,34px)}
-.ex-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 clamp(22px,3vh,32px)}
-.ex-tab{appearance:none;cursor:pointer;background:transparent;color:var(--grey);border:1px solid var(--rule);
-  font-family:'JBM',monospace;font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;
-  padding:11px 16px;transition:background .18s,color .18s,border-color .18s;text-align:left}
-.ex-tab:hover{color:var(--paper);border-color:#3a3a3c}
-.ex-tab[aria-selected="true"]{background:var(--paper);color:#141208;border-color:var(--paper)}
-.ex-tab:focus-visible{outline:2px solid var(--yellow);outline-offset:2px}
-.ex-panel{border-top:1px solid var(--rule);padding-top:clamp(20px,3vh,32px)}
-.ex-panel[hidden]{display:none}
-.ex-brief{font-size:15.5px;line-height:1.55;color:var(--grey);max-width:70ch;margin:0 0 clamp(22px,3vh,30px)}
-.ex-brief .mono{color:var(--yellow);margin-right:10px}
-.ex-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,52px)}
-.ex-grid h3{font-family:'JBM',monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;
-  color:var(--grey);font-weight:400;margin:0 0 14px}
-.ex-hooks{list-style:none;counter-reset:hk;margin:0;padding:0}
-.ex-hooks li{counter-increment:hk;position:relative;padding:13px 0 13px 34px;border-bottom:1px solid var(--rule-2);
-  font-size:17px;line-height:1.42;letter-spacing:-.005em;color:#eeede7}
-.ex-hooks li::before{content:counter(hk)".";position:absolute;left:0;top:14px;font-family:'JBM',monospace;
-  font-size:11.5px;color:var(--yellow);letter-spacing:.06em}
-.ex-foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:10px 24px;
-  margin-top:clamp(22px,3vh,30px);padding-top:14px;border-top:1px solid var(--rule)}
-.ex-files{font-family:'JBM',monospace;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--grey)}
-.ex-price{font-family:Anton,Impact,sans-serif;font-size:clamp(22px,2.4vw,30px);letter-spacing:.01em;color:var(--paper)}
-.ex-need{font-size:14.5px;line-height:1.5;color:var(--grey);max-width:76ch;margin:14px 0 0}
-.ex-need b{color:#dcdbd4;font-weight:600}
-@media(max-width:820px){.ex-grid{grid-template-columns:1fr}.ex-hooks li{font-size:16px}}
-
-/* rate */
-.rate{display:grid;grid-template-columns:1.12fr .88fr;gap:clamp(28px,5vw,70px);align-items:start}
-@media(max-width:900px){.rate{grid-template-columns:1fr}}
-.tiers{list-style:none;margin:0;padding:0;border-top:1px solid var(--rule)}
-.tiers li{display:grid;grid-template-columns:1fr auto;align-items:baseline;gap:10px 18px;
-  padding:clamp(18px,2.6vh,26px) 0;border-bottom:1px solid var(--rule)}
-.tiers .who{font-size:clamp(18px,1.9vw,22px);font-weight:600;letter-spacing:-.01em}
-.tiers .what{grid-column:1/-1;color:var(--grey);font-size:14.5px;line-height:1.45;margin-top:2px}
-.tiers .amt{font-family:Anton,Impact,sans-serif;font-size:clamp(28px,2.8vw,38px);letter-spacing:.008em;line-height:1;white-space:nowrap;font-variant-numeric:tabular-nums}
-.tiers .amt small{font-family:'JBM',monospace;font-size:11px;letter-spacing:.08em;color:var(--grey);display:block;text-align:right;margin-top:2px}
-.tiers li.pick{background:linear-gradient(90deg,rgba(247,196,0,.06),transparent 70%);position:relative}
-.tiers li.pick::before{content:"Best value";position:absolute;right:0;top:-9px;font-family:'JBM',monospace;
-  font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#141208;background:var(--yellow);padding:2px 7px}
-.tiers li.pick .who{padding-left:0}
-.tiers li.free .amt{color:var(--yellow)}
-
-.stack{margin-top:clamp(28px,3.6vh,38px);border:0;border-top:1px solid var(--rule);padding:clamp(18px,2.4vh,24px) 0 0}
-.stack h3{font-family:Archivo,sans-serif;font-size:12px;letter-spacing:.11em;text-transform:uppercase;
-  color:var(--grey);font-weight:600;margin:0 0 12px}
-.stack ul{list-style:none;margin:0;padding:0;display:grid;gap:9px}
-.stack li{display:grid;grid-template-columns:16px 1fr;gap:10px;font-size:14.5px;line-height:1.45;color:#d2d1cb}
-.stack li svg{width:14px;height:14px;margin-top:3px;color:var(--yellow)}
-.market{list-style:none;margin:0;padding:0;border-top:1px solid var(--rule)}
-.market li{display:grid;grid-template-columns:1fr auto;gap:8px 16px;padding:14px 0;border-bottom:1px solid var(--rule-2);
-  font-size:15px;color:#d2d1cb;align-items:baseline}
-.market .n{font-family:Archivo,sans-serif;font-size:13.5px;letter-spacing:0;color:#a3a099;display:block;margin-top:2px;font-weight:400}
-.market .p{white-space:nowrap;font-weight:700;font-variant-numeric:tabular-nums;letter-spacing:-.01em}
-.market li.ours{color:var(--paper);background:linear-gradient(90deg,rgba(247,196,0,.08),transparent 85%);
-  border-left:2px solid var(--yellow);padding-left:12px;margin-left:-14px}
-.market li.ours .p{color:var(--yellow);font-size:19px}
-.guarantee{margin-top:22px;padding:16px 18px;border-left:2px solid var(--yellow);background:rgba(247,196,0,.045)}
-.guarantee b{color:var(--paper)}
-.guarantee p{font-size:14.5px;line-height:1.5;color:#d2d1cb}
-
-/* qa */
-.qa{display:grid;grid-template-columns:minmax(0,13em) 1fr;gap:0 clamp(20px,4vw,54px);margin:0}
-@media(max-width:700px){.qa{grid-template-columns:1fr}}
-.qa dt{font-family:Archivo,sans-serif;font-weight:700;font-size:clamp(17px,1.6vw,20px);line-height:1.25;letter-spacing:-.02em;padding:16px 0;border-top:1px solid var(--rule)}
-.qa dd{margin:0;padding:16px 0;border-top:1px solid var(--rule);color:#cbcac4;font-size:15px;line-height:1.55;max-width:58ch}
-
-/* fits */
-.fits{display:grid;grid-template-columns:1fr 1fr;gap:clamp(26px,5vw,64px)}
-@media(max-width:760px){.fits{grid-template-columns:1fr}}
-.fits h3{font-family:'JBM',monospace;font-size:11.5px;letter-spacing:.11em;text-transform:uppercase;
-  color:var(--grey);margin:0 0 14px;font-weight:400}
-.fits ul{list-style:none;margin:0;padding:0}
-.fits li{padding:11px 0;border-bottom:1px solid var(--rule-2);font-size:15px;line-height:1.45;color:#d2d1cb;
-  display:grid;grid-template-columns:16px 1fr;gap:10px}
-.fits li span.mk{color:var(--yellow);font-family:'JBM',monospace;font-size:12px;line-height:1.6}
-.no li span.mk{color:var(--grey-2)}
-
-/* cta banner (vividsites shape) */
-.vs-cta-banner{position:relative;isolation:isolate;border-radius:6px;padding:clamp(38px,6vw,72px) clamp(24px,5vw,56px);
-  text-align:center;overflow:hidden;background:radial-gradient(70% 90% at 50% 0%,rgba(247,196,0,.10),transparent 70%),var(--ink-2);
-  --d:640px}
-.vs-cta-banner-ring{position:absolute;inset:0;z-index:1;border-radius:inherit;padding:1.5px;pointer-events:none;
-  background:rgba(247,247,244,.09);
-  -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;
-  mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0)}
-.vs-cta-banner-ring>i{position:absolute;left:50%;top:50%;width:var(--d);height:var(--d);margin:calc(var(--d)/-2) 0 0 calc(var(--d)/-2);
-  background:conic-gradient(from 0deg,transparent 0 60%,var(--comet3) 76%,var(--comet2) 91%,var(--comet1) 98.4%,transparent 98.9%);
-  animation:comet 7s linear infinite}
-@keyframes comet{to{transform:rotate(360deg)}}
-@media(prefers-reduced-motion:reduce){.vs-cta-banner-ring>i{animation:none;transform:rotate(140deg)}}
-.vs-cta-banner-in{position:relative;z-index:2;display:grid;justify-items:center;gap:18px}
-.vs-cta-banner h2{font-size:clamp(30px,4.6vw,56px);letter-spacing:.006em;max-width:18ch;text-wrap:balance}
-.vs-cta-banner p{color:#b6b5af;max-width:42ch;font-size:15.5px;line-height:1.55}
-.vs-cta-actions{display:flex;flex-wrap:wrap;gap:12px 22px;justify-content:center;align-items:center;margin-top:8px}
-.vs-cta-btn{display:inline-flex;border:0;padding:0;background:none;cursor:pointer;border-radius:999px;
-  font:inherit;color:#141208;text-decoration:none;outline:none;touch-action:manipulation}
-.vs-cta-btn-body{display:inline-flex;align-items:center;gap:.55em;min-height:3.1rem;padding:0 1.5rem;border-radius:inherit;
-  background:var(--yellow);font-weight:600;box-shadow:inset 0 1px 0 rgba(255,255,255,.5),0 10px 24px -12px rgba(247,196,0,.7);
-  will-change:transform}
-.vs-cta-btn:focus-visible .vs-cta-btn-body{outline:2px solid var(--paper);outline-offset:3px}
-.vs-cta-link{color:var(--paper);text-decoration:none;font-size:15px;opacity:.85;border-bottom:1px solid rgba(247,247,244,.3);
-  padding-bottom:2px;transition:opacity .2s,border-color .2s}
-.vs-cta-link:hover{opacity:1;border-color:var(--yellow)}
-
-/* footer */
-footer{padding:clamp(40px,6vh,64px) 0 clamp(34px,5vh,52px)}
-.foot{display:flex;flex-wrap:wrap;gap:18px 34px;justify-content:space-between;align-items:flex-start}
-.foot p{color:var(--grey);font-size:13px;line-height:1.6;max-width:60ch}
-.foot a{color:var(--grey);text-decoration:none;border-bottom:1px solid rgba(156,156,150,.35)}
-.foot a:hover{color:var(--paper);border-color:var(--paper)}
-
-.cta-note{font-family:Archivo,sans-serif;font-size:13.5px;line-height:1.62;letter-spacing:0;
-  text-transform:none;color:#a9a9a4;max-width:46ch;margin-top:4px}
-.cta-note b{color:var(--paper)}
-
-/* ---------------- trust strip ---------------- */
-.trust{border-bottom:1px solid var(--rule);background:var(--ink);padding-bottom:8px}
-.trust-in{max-width:1180px;margin:0 auto;padding:0 var(--m);display:grid;grid-template-columns:repeat(4,1fr)}
-.trust-in div{padding:20px 14px 12px 0;border-right:1px solid var(--rule-2);
-  font-family:'JBM',monospace;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--grey)}
-.trust-in div:last-child{border-right:0}
-.trust-in b{display:block;font-family:Archivo,sans-serif;font-size:14.5px;font-weight:600;letter-spacing:-.01em;
-  text-transform:none;color:var(--paper);margin-bottom:2px}
-@media(max-width:760px){
-  .trust-in{grid-template-columns:1fr 1fr}
-  .trust-in div{padding:14px 12px 14px 0}
-  .trust-in div:nth-child(2){border-right:0}
-  .trust-in div:nth-child(n+3){border-top:1px solid var(--rule-2)}
-  .trust-in b{font-size:13.5px}
+html{scroll-behavior:smooth;scrollbar-color:#545458 var(--ink);-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--ink);color:var(--paper);font:500 16px/1.45 Archivo,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+button,a,input,summary{touch-action:manipulation;cursor:pointer;color:inherit;font:inherit}
+button{border:0;padding:0;background:transparent}
+a{text-decoration:none}
+button,a,summary{transition:color .2s,border-color .2s,background-color .2s}
+:focus-visible{outline:3px solid var(--mint);outline-offset:5px}
+::selection{color:var(--ink);background:var(--mint)}
+[hidden],#menu,.pause,.close,.playing .play,.expanded .expand,[aria-expanded=true] .menu{display:none!important}
+.playing .pause,.expanded .close,[aria-expanded=true] .close{display:block!important}
+.i{width:1.15em;height:1.15em;fill:none;stroke:currentColor;stroke-width:2;stroke-linejoin:round;stroke-linecap:round;flex:none;vertical-align:middle}
+.wrap{width:min(100% - 2 * var(--edge),1480px);margin-inline:auto}
+.skip{position:absolute;top:-100px;left:10px;padding:10px;color:var(--ink);background:var(--mint);z-index:5}
+.skip:focus{top:10px}
+header,footer,nav,.actions,.btn,.brand,.control,.shelf,.filters,.below,.viewerTop,.viewerBottom,summary,footer div{display:flex;align-items:center}
+header{position:relative;height:94px;justify-content:space-between;border-bottom:1px solid var(--rule);z-index:3}
+.brand{font:800 33px/.98 Bricolage,Archivo,sans-serif;letter-spacing:-.04em;gap:5px}
+.brand svg{width:39px;fill:var(--mint);margin-top:4px}
+nav{gap:clamp(24px,3vw,56px);font-weight:550;font-size:15px;color:#dfdfdf}
+nav a,footer div a{padding:12px 0}
+nav a:hover,footer a:hover,.actions>a[href='#work']:hover,.viewerBottom a:hover,#rate>div:first-child a:hover,details a:hover,summary:hover,#copy:hover,.rate:hover strong,.rate:hover svg,.viewerBottom button:hover{color:var(--mint)}
+.btn{display:inline-flex;justify-content:center;gap:20px;border-radius:100px;background:var(--mint);color:var(--ink);min-height:56px;padding:0 27px;font-weight:720;font-size:17px;white-space:nowrap}
+.btn:hover{background:#85f9e6;color:var(--ink)}
+.btn .i{stroke-width:2.45}
+.btn.outline{border:1px solid #535356;background:transparent;color:var(--paper);padding:0 21px;min-height:46px;font-size:15px;gap:16px}
+.btn.outline:hover,.filters button:hover{border-color:var(--paper);color:var(--paper)}
+.hero{display:grid;grid-template-columns:42fr 53fr;gap:5%;align-items:center;padding-block:clamp(58px,5.15vw,91px)}
+h1,h2,h3,p{margin:0}
+h1,#start h2{font:400 clamp(70px,7.18vw,119px)/1.015 Anton,Impact,sans-serif;letter-spacing:-.022em;text-transform:uppercase}
+h1 span{color:var(--mint)}
+p{color:var(--sub);line-height:1.52;text-wrap:pretty}
+.pitch p{font-size:clamp(18px,1.42vw,23px);max-width:24em;margin:26px 0 31px;letter-spacing:-.012em;font-weight:450}
+.pitch strong{color:var(--paper);white-space:nowrap;font-weight:700}
+.actions{gap:32px}
+.actions>a:not(.btn),#copy,.viewerBottom a{font-weight:610;display:inline-flex;align-items:center;gap:10px;min-height:44px}
+.reel{position:relative;isolation:isolate;overflow:hidden;border-radius:calc(var(--round) + 5px);background:var(--ink-2);aspect-ratio:3/2}
+.reel video{width:100%;height:100%;display:block;object-fit:contain;cursor:pointer}
+.control{position:absolute;bottom:0;inset-inline:0;gap:14px;padding:54px 18px 14px;background:linear-gradient(transparent,rgba(0,0,0,.85));font-size:15px;font-weight:620;color:#fff}
+.control button,.viewerTop button,.viewerBottom button,#menu{display:grid;place-items:center;width:44px;height:44px;flex:none;font-size:20px}
+.control button:focus-visible,.viewerTop button:focus-visible,.viewerBottom button:focus-visible{outline-offset:-3px}
+.control button:first-child{border:1px solid #ffffffa3;border-radius:50%;background:#08080859;font-size:17px}
+.control button:hover{color:var(--mint);border-color:currentColor}
+.clock,.runtime,#notice{font:500 13px/1.4 var(--mono);font-variant-numeric:tabular-nums}
+#scrub{appearance:none;flex:1;width:0;min-width:24px;align-self:center;height:38px;margin:0;background:linear-gradient(90deg,var(--mint) var(--pos,0%),#ffffff78 var(--pos,0%)) no-repeat center/100% 3px;border:0}
+#scrub::-webkit-slider-thumb{appearance:none;width:9px;height:9px;background:var(--mint);border-radius:100%}
+#scrub::-moz-range-thumb{border:0;background:var(--mint);width:9px;height:9px;border-radius:100%}
+#videoError:not(:empty){position:absolute;top:15px;left:15px;background:var(--ink);padding:8px}
+body:has(.expanded),body:has(dialog[open]){overflow:hidden}
+.reel.expanded{position:fixed;inset:0;width:100%;height:100%;border-radius:0;z-index:9;background:#000}
+.expanded .control{padding-bottom:max(20px,env(safe-area-inset-bottom))}
+.line{border-top:1px solid var(--rule)}
+#work{padding:clamp(38px,3.35vw,60px) 0 60px}
+h2{font-size:clamp(40px,3.72vw,62px);line-height:1.06;font-weight:700;letter-spacing:-.04em}
+.shelf,.below,summary,.viewerTop,.viewerBottom{justify-content:space-between;gap:20px}
+.shelf{margin-bottom:30px}
+.filters{gap:8px;flex-wrap:wrap}
+.filters button{border:1px solid #39393c;color:var(--sub);border-radius:50px;padding:0 17px;min-height:39px;font-size:14px;font-weight:560}
+.filters button[aria-pressed=true]{color:var(--ink);background:var(--paper);border-color:var(--paper)}
+.wall{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:32px var(--gap)}
+.card{display:block;min-width:0;align-self:start;text-align:left;border-radius:var(--round);position:relative}
+.art{display:block;position:relative;aspect-ratio:2/3;background:var(--ink-2);border-radius:var(--round);overflow:hidden}
+.art img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s var(--curve)}
+.card strong{display:block;font-size:19px;line-height:1.15;margin:15px 0 3px;font-weight:660;letter-spacing:-.02em}
+.card>span:last-child{font-size:14px;color:var(--grey)}
+.playDot,.runtime{position:absolute;bottom:13px;color:#fff;background:#070708bf}
+.runtime{right:13px;border-radius:6px;padding:3px 6px;font-size:12px}
+.playDot{width:38px;height:38px;left:13px;border-radius:50%;display:grid;place-items:center;transition:background .25s,color .25s}
+@media(hover:hover){.card:hover img{transform:scale(1.045)}.card:hover .playDot{background:var(--mint);color:var(--ink)}}
+.below{margin-top:40px}
+.below p{font-size:14px;color:var(--grey);max-width:56ch}
+#more[aria-expanded=true] svg{transform:rotate(45deg)}
+.split{display:grid;grid-template-columns:33% 1fr;gap:8%;padding:76px 0}
+.split p{max-width:62ch;margin-top:12px;font-weight:425;font-size:17px}
+.split p a,#rate>div:first-child a{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px}
+#rate>div:first-child a{display:inline-block;margin-top:20px}
+#rate>div:first-child a svg{margin-left:5px;width:15px}
+ol{margin:0;padding:0;list-style:none;counter-reset:steps}
+li{counter-increment:steps;position:relative;padding:0 0 36px 67px}
+li::before{content:counter(steps,decimal-leading-zero);font:500 16px var(--mono);color:var(--mint);position:absolute;left:0;top:6px}
+h3{font-size:27px;line-height:1.2;letter-spacing:-.035em}
+details{border-bottom:1px solid var(--rule)}
+summary{list-style:none;min-height:72px;font-size:clamp(18px,1.55vw,24px);line-height:1.3;font-weight:580;letter-spacing:-.02em;padding:20px 0}
+summary::-webkit-details-marker{display:none}
+summary svg{width:21px}
+details[open] .plus{transform:rotate(45deg);color:var(--mint)}
+details[open]{padding-bottom:25px}
+details[open] p{margin-top:0}
+details[open] p+p{margin-top:18px}
+.rate{display:grid;grid-template-columns:1fr auto 30px;gap:4px 28px;align-items:center;border-bottom:1px solid var(--rule);padding:27px 0}
+.rate:first-child{padding-top:4px}
+.rate strong{font-size:23px;font-weight:620;letter-spacing:-.025em}
+.rate span{grid-row:2;color:var(--grey);font-weight:450;max-width:48ch}
+.rate b,.rate svg{grid-row:1/3;grid-column:2;justify-self:end;font-size:27px;text-align:right;letter-spacing:-.03em}
+.rate svg{grid-column:3;font-size:19px}
+.rate small{font:500 13px var(--mono);display:block;color:var(--sub);letter-spacing:0}
+#start{padding-block:84px}
+#start h2{font-size:clamp(54px,6vw,96px)}
+#start p{font-size:19px;margin:20px 0 32px}
+#notice{display:block;margin-top:12px;color:var(--mint)}
+footer{padding:28px 0 40px;gap:28px}
+footer span,footer div{font-size:14px;color:var(--grey)}
+footer div{gap:24px;margin-left:auto}
+footer .brand{font-size:24px}
+footer .brand svg{width:27px}
+dialog{width:min(94vw,440px,max(300px,calc(56.25dvh - 15px)));border:none;background:var(--ink-2);border-radius:18px;color:var(--paper);padding:0;max-height:96dvh;overflow:auto}
+dialog::backdrop{background:rgba(0,0,0,.9)}
+dialog video{display:block;width:100%;height:min(72dvh,calc(96dvh - 116px),167vw);object-fit:contain;background:black}
+.viewerTop,.viewerBottom{padding:5px 10px 5px 18px;gap:6px}
+.viewerTop small{font:500 11px var(--mono);color:var(--sub);margin-left:auto}
+.viewerTop strong{line-height:1.15}
+.viewerBottom{padding:6px 8px;color:var(--mint);font-size:15px}
+.viewerBottom button{color:white}
+@media(max-width:1100px){
+ .wall{grid-template-columns:repeat(4,minmax(0,1fr))}
+ .hero{gap:4%;grid-template-columns:44fr 52fr}
+ .pitch p{margin:21px 0 25px}
+ .filters button{padding:0 13px}
+ .split{grid-template-columns:30% 1fr;gap:5%}
+ .control{gap:9px;padding-inline:12px}
 }
+@media(max-width:950px){
+ .shelf{align-items:flex-start;flex-direction:column}
+ .wall{grid-template-columns:repeat(3,minmax(0,1fr))}
+ header{height:80px}
+ .brand{font-size:27px}
+ .brand svg{width:30px}
+ nav{font-size:14px;gap:20px}
+ .hero{padding-block:48px}
+ h1{font-size:7.4vw}
+ .pitch p{font-size:16px}
+ .actions{gap:22px;font-size:15px}
+ .btn{min-height:48px;font-size:16px;padding:0 20px;gap:12px}
+ .control{font-size:14px}
+ .split{display:block;padding:54px 0}
+ .split h2{margin-bottom:34px}
+ #rate>div:first-child{margin-bottom:30px}
+ footer{flex-wrap:wrap;gap:18px}
+ footer div{margin-left:0;flex-basis:100%;flex-wrap:wrap;gap:4px 20px}
+}
+@media(max-width:800px){
+ header{gap:12px;height:74px}
+ header .btn.outline{margin-left:auto;padding:0 14px;gap:8px;font-size:14px;min-height:40px}
+ #menu{display:grid!important;margin-right:-10px}
+ nav{display:none;position:absolute;top:100%;inset-inline:0;align-items:stretch;flex-direction:column;background:var(--ink-2);padding:16px 24px;gap:0;border-radius:0 0 14px 14px;font-size:18px}
+ nav.open{display:flex}
+ nav a+a{border-top:1px solid var(--rule)}
+ .hero{display:flex;flex-direction:column;align-items:stretch;gap:38px;padding-block:44px}
+ h1{font-size:clamp(48px,15vw,94px)}
+ .pitch p{max-width:27em;font-size:18px}
+ .hero .reel{border-radius:14px}
+ .hero .reel.expanded{border-radius:0}
+ .split p{font-size:16px}
+}
+@media(max-width:620px){
+ :root{--round:11px}
+ .wall{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:24px}
+ .card strong{font-size:17px;margin-top:11px}
+ .card>span:last-child{font-size:13px}
+ .playDot{width:32px;height:32px;font-size:14px;bottom:10px;left:10px}
+ .runtime{bottom:10px;right:10px}
+ .hero{padding-block:39px;gap:32px}
+ .pitch p{font-size:17px;margin:18px 0 22px}
+ h1{font-size:17.65vw}
+ h2{font-size:37px}
+ .shelf{gap:18px;margin-bottom:22px}
+ .filters{gap:7px}
+ .filters button{font-size:13px;min-height:36px;padding:0 13px}
+ .control{padding:26px 5px 6px 12px;gap:8px;font-size:13px}
+ .control button:first-child{width:36px;height:36px;font-size:14px}
+ .clock{font-size:11px}
+ .below{flex-direction:column-reverse;align-items:start;gap:24px;margin-top:28px}
+ .below p{font-size:13px}
+ .below .btn{width:100%}
+ li{padding-left:42px}
+ h3{font-size:23px}
+ .rate{gap:5px 12px;grid-template-columns:1fr auto 20px;padding:22px 0}
+ .rate span{font-size:15px;grid-column:1/-1}
+ .rate strong{font-size:20px}
+ .rate b,.rate svg{grid-row:1;font-size:21px}
+ .rate svg{font-size:16px}
+ .rate small{font-size:12px}
+ #start{padding:54px 0}
+ #start p{font-size:17px}
+ #start .actions{align-items:flex-start;flex-direction:column;gap:12px}
+}
+@media(max-width:374px){
+ .brand{font-size:23px;gap:2px}
+ header{gap:4px}
+ header .btn.outline{padding:0 10px;font-size:13px}
+ header .btn .i{display:block}
+ .actions{gap:16px;font-size:14px}
+ .btn{padding:0 16px}
+ .viewerBottom a{font-size:13px;gap:4px}
+ .viewerTop strong{font-size:14px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
 
-/* ---------------- studio: no logos, no quotes ---------------- */
-.plain{display:grid;grid-template-columns:1.06fr .94fr;gap:clamp(26px,5vw,64px);align-items:start}
-@media(max-width:860px){.plain{grid-template-columns:1fr}}
-.plain p{color:#cbcac4;font-size:16.5px;line-height:1.62;max-width:46ch}
-.plain p+p{margin-top:15px}
-.plain p b{color:var(--paper)}
-.sig{display:flex;align-items:center;gap:10px;margin-top:26px;padding-top:18px;border-top:1px solid var(--rule-2)}
-.sig i{width:7px;height:7px;border-radius:50%;background:var(--yellow);display:block;flex:none}
-.deal{border:1px solid var(--rule);background:var(--ink-2);padding:clamp(20px,3vw,30px)}
-.deal h3{font-family:'JBM',monospace;font-size:11px;font-weight:400;letter-spacing:.12em;text-transform:uppercase;
-  color:var(--grey);margin:0 0 16px}
-.deal ul{list-style:none;margin:0;padding:0;display:grid;gap:12px}
-.deal li{display:grid;grid-template-columns:15px 1fr;gap:11px;font-size:14.5px;line-height:1.5;color:#d2d1cb}
-.deal li svg{width:13px;height:13px;margin-top:4px;color:var(--yellow);flex:none}
-.deal-link{display:inline-block;margin-top:20px;font-family:'JBM',monospace;font-size:11px;letter-spacing:.1em;
-  text-transform:uppercase;color:var(--paper);text-decoration:none;border-bottom:1px solid var(--yellow);padding-bottom:2px}
-.deal-link:hover{color:var(--yellow)}
-
-
-/* asks */
-.asks-intro{color:var(--grey);max-width:58ch;margin:-16px 0 28px;font-size:15px;line-height:1.5}
-.asks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:var(--rule);border:1px solid var(--rule)}
-.ask{background:var(--ink);padding:clamp(20px,3vw,32px);display:flex;flex-direction:column;gap:11px;min-width:0}
-.ask .tag{font-family:'JBM',monospace;font-size:11px;letter-spacing:.11em;text-transform:uppercase;color:var(--yellow)}
-.ask h3{font-family:Anton,Impact,sans-serif;font-size:clamp(22px,2.3vw,30px);letter-spacing:.01em;line-height:.95;text-transform:uppercase}
-.ask p{color:#d2d1cb;font-size:15px;line-height:1.5;max-width:38ch}
-@media(max-width:760px){.asks{grid-template-columns:1fr}}
-
-/* reveals */
-.reveal{opacity:0;transform:translateY(18px);transition:opacity .7s cubic-bezier(.2,.7,.3,1),transform .7s cubic-bezier(.2,.7,.3,1)}
-.reveal.in{opacity:1;transform:none}
-@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
-
-/* ---------------- hook dept additions ---------------- */
-.trust{border-bottom:1px solid var(--rule);background:var(--ink)}
-.trust-in{max-width:1180px;margin:0 auto;padding:0 var(--m);display:grid;grid-template-columns:repeat(4,1fr)}
-
-/* wall */
-.wall{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(14px,2vw,26px);margin-top:clamp(24px,3vh,34px)}
-.wall-card{margin:0;display:flex;flex-direction:column;gap:12px}
-.wall-play{all:unset;display:block;position:relative;cursor:pointer;aspect-ratio:9/16;overflow:hidden;
-  background:#111;border:1px solid var(--rule)}
-.wall-play img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .7s cubic-bezier(.2,.7,.3,1),opacity .3s}
-.wall-play:hover img{transform:scale(1.035)}
-.wall-play:focus-visible{outline:2px solid var(--yellow);outline-offset:3px}
-.wall-ring{position:absolute;left:50%;top:50%;width:62px;height:62px;margin:-31px 0 0 -31px;border-radius:50%;
-  display:grid;place-items:center;background:rgba(10,10,11,.55);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);
-  box-shadow:inset 0 0 0 1px rgba(247,247,244,.45);color:var(--paper);transition:background .25s,color .25s,transform .3s}
-.wall-ring svg{width:19px;height:19px;margin-left:2px}
-.wall-play:hover .wall-ring{background:var(--yellow);color:#141208;transform:scale(1.06)}
-.wall-tag{position:absolute;left:10px;top:10px;font-family:'JBM',monospace;font-size:11px;letter-spacing:.11em;
-  text-transform:uppercase;color:#141208;background:var(--yellow);padding:3px 7px}
-.wall-video-static{display:block;width:100%;aspect-ratio:9/16;overflow:hidden;border:1px solid var(--rule)}
-.wall-video-static img{width:100%;height:100%;object-fit:cover;display:block}
-.wall-video{width:100%;aspect-ratio:9/16;background:#000;display:block;border:1px solid var(--rule)}
-.wall-card figcaption{display:flex;flex-direction:column;gap:5px}
-.wall-card figcaption b{font-size:15.5px;font-weight:600;letter-spacing:-.01em;line-height:1.3}
-.wall-card figcaption span{color:var(--grey);font-size:14px;line-height:1.45}
-.wall-note{margin-top:clamp(20px,3vh,28px);color:var(--grey-2);font-size:13.5px;line-height:1.5;max-width:64ch}
-@media(max-width:820px){.wall{grid-template-columns:1fr 1fr}}
-@media(max-width:620px){.wall{grid-template-columns:1fr 1fr;gap:12px}.wall-card figcaption span{display:none}.wall-card figcaption b{font-size:13px}.wall-ring{width:46px;height:46px;margin:-23px 0 0 -23px}.wall-ring svg{width:15px;height:15px}.wall-tag{font-size:9px;padding:2px 5px;left:6px;top:6px}}
-
-/* everything we make */
-.make{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--rule);border:1px solid var(--rule);margin-top:clamp(22px,3vh,30px)}
-.mk{background:var(--ink);padding:clamp(18px,2.4vw,26px);display:flex;flex-direction:column;gap:7px;min-width:0}
-.mk .tag{font-family:'JBM',monospace;font-size:11px;letter-spacing:.11em;text-transform:uppercase;color:var(--yellow)}
-.mk h3{font-family:Anton,Impact,sans-serif;font-size:clamp(19px,1.9vw,25px);line-height:1;letter-spacing:.01em;text-transform:uppercase}
-.mk p{color:#c8c7c1;font-size:14px;line-height:1.5}
-@media(max-width:900px){.make{grid-template-columns:1fr 1fr}}
-@media(max-width:560px){.make{grid-template-columns:1fr}}
-
-/* steps */
-.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--rule);border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
-.steps li{background:var(--ink);padding:clamp(22px,3vw,34px) clamp(18px,2.4vw,26px);display:flex;flex-direction:column;gap:10px}
-.steps .num{font-family:Anton,Impact,sans-serif;font-size:clamp(28px,3vw,40px);line-height:.9;color:var(--yellow)}
-.steps h3{font-family:Archivo,sans-serif;font-size:19px;font-weight:700;letter-spacing:-.02em;text-transform:none;line-height:1.2}
-.steps p{color:#c8c7c1;font-size:14.5px;line-height:1.55}
-@media(max-width:760px){.steps{grid-template-columns:1fr}}
-
-/* anchor tier */
-.tiers li.anchor{background:linear-gradient(90deg,rgba(247,196,0,.07),transparent 72%);border-left:2px solid var(--yellow);padding-left:14px;margin-left:-16px}
-.tiers li.anchor .amt{color:var(--yellow)}
-.tiers li.anchor .who::after{content:" · one client";font-family:'JBM',monospace;font-size:11px;letter-spacing:.11em;text-transform:uppercase;color:var(--grey);font-weight:400;vertical-align:middle}
-
-/* briefs */
-.briefs{list-style:none;margin:0;padding:0;border-top:1px solid var(--rule)}
-.briefs li{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1.1fr) minmax(0,1.2fr);gap:10px clamp(14px,3vw,40px);
-  padding:clamp(16px,2.2vh,22px) 0;border-bottom:1px solid var(--rule-2);align-items:baseline}
-.briefs .bk{font-family:'JBM',monospace;font-size:11px;letter-spacing:.09em;text-transform:uppercase;color:var(--yellow)}
-.briefs .bh{font-size:clamp(15px,1.5vw,17px);font-weight:600;letter-spacing:-.01em;line-height:1.35}
-.briefs .bw{color:var(--grey);font-size:14px;line-height:1.45}
-@media(max-width:760px){.briefs li{grid-template-columns:1fr;gap:6px}}
-
-@media(max-width:600px){
-  .trust-in{grid-template-columns:1fr 1fr}
-  .make{grid-template-columns:1fr 1fr}
-  .mk{padding:16px}
-  .mk h3{font-size:17px}
-  .mk p{font-size:13px}
-  .tiers .who{font-size:17px}
-  .tiers li.anchor{padding-left:10px;margin-left:-12px}
+@media(max-width:450px){
+ header .long{display:none}
+ header .btn.outline{font-size:14px;padding-inline:15px;min-height:38px}
+ header{gap:8px}
+ .pitch p{text-wrap:balance}
+}
+@media(max-width:359px){
+ header{gap:2px}
+ header .brand{font-size:22px}
+ header .btn.outline{padding-inline:11px}
 }
 </style>
 </head>
-<body>
-<a class="wordmark" href="#top"><i aria-hidden="true"></i>Hook Dept.</a>
-
-<nav class="vs-capsule-nav" id="nav" aria-label="Sections">
-  <div class="vs-capsule-nav-bar">
-    <div class="vs-capsule-nav-track">
-      <ul class="vs-capsule-nav-list">
-        <li><a class="vs-capsule-nav-link" href="#work">Work</a></li>
-        <li><a class="vs-capsule-nav-link" href="#make">What we make</a></li>
-        <li><a class="vs-capsule-nav-link" href="#how">How</a></li>
-        <li><a class="vs-capsule-nav-link" href="#rate">Price</a></li>
-        <li><a class="vs-capsule-nav-link" href="#start">Start</a></li>
-      </ul>
-    </div>
-  </div>
-</nav>
-
-<header class="hero" id="top">
-  <div class="hero-copy">
-    <h1>Every ad<br>you need.<br><span class="l2">Made <em>to order.</em></span></h1>
-    <p class="lede">Video, hooks, statics, cutdowns, crops, the plan to run them. Any product, any market.
-      <b>Send one link.</b> Get a finished ad on your product, captions burned in.</p>
-    <div class="hero-act">
-      <a class="btn" href="#start">Get your ad
-        <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="square"/></svg>
-      </a>
-      <a class="btn btn-ghost" href="#work">See the ads</a>
-      <span class="price-note">$79 one ad · $149 three · $490 ten · ad department $2,900/mo</span>
-    </div>
-  </div>
-  <div class="hero-media">
-    <span class="corner tl" aria-hidden="true"></span><span class="corner tr" aria-hidden="true"></span>
-    <span class="corner bl" aria-hidden="true"></span><span class="corner br" aria-hidden="true"></span>
-    <span class="spec-badge">Spec ad</span>
-    <video id="heroVid" src="wall/snuffle-mat.mp4" poster="wall/snuffle-mat.jpg" autoplay muted loop playsinline preload="metadata"></video>
-    <div class="hero-meta"><b>Pet</b> · made with no client, no brief</div>
-  </div>
+<body id="top">
+<a class="skip" href="#work">Skip to the work</a>
+<header class="wrap">
+ <a class="brand" href="#top" aria-label="hookedept home"><svg viewBox="0 0 42 32" aria-hidden="true"><path d="M0 2h11l10 14-10 14H0l10-14zm16 0h11l10 14-10 14H16l10-14z"/></svg>hookedept</a>
+ <nav id="nav" aria-label="Main"><a href="#work">Work</a><a href="#how">How it works</a><a href="#rate">Pricing</a><a href="#answers">FAQ</a></nav>
+ <a class="btn outline" href="#start"><span>Start<span class="long"> a project</span></span> <svg class="i arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+ <button id="menu" aria-controls="nav" aria-expanded="false" aria-label="Menu"><svg class="i menu" aria-hidden="true" viewBox="0 0 24 24"><path d="M2 8h20M2 16h20"/></svg><svg class="i close" aria-hidden="true" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></svg></button>
 </header>
-
-<div class="trust">
-  <div class="trust-in">
-    <div><b>One link</b>That is the whole brief</div>
-    <div><b>48 hours</b>Link in, file out</div>
-    <div><b>Any product</b>Any market, any language</div>
-    <div><b>One person</b>No agency, no account manager</div>
+<main>
+<section class="hero wrap">
+ <div class="pitch">
+  <h1>Product ads<br><span>in 48 hours.</span></h1>
+  <p>Send your product link and price. Get a vertical video ad with voiceover and captions for <strong>US$79.</strong></p>
+  <div class="actions"><a class="btn" href="mailto:hello@hookdept.com?subject=Ad%20request%3A%20a%20video%20ad&amp;body=Hi%20Seth%2C%0A%0AI%E2%80%99m%20interested%20in%20a%20video%20ad.%0A%0AProduct%20link%3A%20%0APrice%20to%20show%3A%20%0AWhat%20I%E2%80%99d%20like%20to%20highlight%3A%20%0A">Get my ad <svg class="i arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="#work">See the work <svg class="i down" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v17m-7-7 7 7 7-7"/></svg></a></div>
+ </div>
+ <div class="reel" id="reel" role="group" aria-label="Studio showreel">
+  <video id="heroVid" src="wall/showreel.mp4" poster="wall/showreel.jpg" width="1152" height="768" muted loop playsinline preload="none" aria-label="Silent montage of product ads, including soda, cosmetics, watches, pets, technology and a focus timer. Full ads below."></video>
+  <div class="control">
+   <button id="heroToggle" aria-label="Play showreel"><svg class="i play" aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 3 21 12 6 21z"/></svg><svg class="i pause" aria-hidden="true" viewBox="0 0 24 24"><path stroke-width="4.5" d="M7.5 4v16m9-16v16"/></svg></button>
+   <span>Showreel</span>
+   <input id="scrub" aria-label="Showreel position in seconds" type="range" min="0" max="16" step=".05" value="0">
+   <span class="clock">00:16</span>
+   <button id="expand" aria-label="Expand showreel"><svg class="i expand" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6M9 21H3v-6"/></svg><svg class="i close" aria-hidden="true" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></svg></button>
   </div>
+  <span role="status" id="videoError"></span>
+ </div>
+</section>
+<section class="wrap line" id="work">
+ <div class="shelf"><h2>The work</h2><div class="filters" role="group" aria-label="Filter by category"><button type="button" data-filter="all" aria-pressed="true">All</button><button type="button" data-filter="product" aria-pressed="false">Products</button><button type="button" data-filter="food" aria-pressed="false">Food & drink</button><button type="button" data-filter="life" aria-pressed="false">Lifestyle</button><button type="button" data-filter="tech" aria-pressed="false">Tech & apps</button><button type="button" data-filter="places" aria-pressed="false">Experiences</button></div></div>
+ <div class="wall" id="samples"><button class="card" data-video="wall/one-more.mp4" data-group="life" aria-label="Play One More, Running shoes, 18 seconds">
+ <span class="art"><img src="wall/one-more.jpg" loading="lazy" width="720" height="1280" alt=""><span class="playDot"><svg class="i play" aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 3 21 12 6 21z"/></svg></span><span class="runtime">0:18</span></span>
+ <strong>One More</strong><span>Running shoes</span></button>
+<button class="card" data-video="wall/pip-pop.mp4" data-group="food" aria-label="Play PIP, Citrus soda, 30 seconds">
+ <span class="art"><img src="wall/pip-pop.jpg" loading="lazy" width="720" height="1280" alt=""><span class="playDot"><svg class="i play" aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 3 21 12 6 21z"/></svg></span><span class="runtime">0:30</span></span>
+ <strong>PIP</strong><span>Citrus soda</span></button>
+<button class="card" data-video="wall/orvane-ring.mp4" data-group="product" aria-label="Play Orvane, Jewellery & luxury, 40 seconds">
+ <span class="art"><img src="wall/orvane-ring.jpg" loading="lazy" width="720" height="1280" alt=""><span class="playDot"><svg class="i play" aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 3 21 12 6 21z"/></svg></span><span class="runtime">0:40</span></span>
+ <strong>Orvane</strong><span>Jewellery & luxury</span></button>
+<button class="card" data-video="wall/snuffle-mat.mp4" data-group="product" aria-label="Play Cold Coffee, Pet care, 15 seconds">
+ <span class="art"><img src="wall/snuffle-mat.jpg" loading="lazy" width="720" height="1280" alt=""><span class="playDot"><svg class="i play" aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 3 21 12 6 21z"/></svg></span><span class="runtime">0:15</span></span>
+ <strong>Cold Coffee</strong><span>Pet care</span></button>
+<button class="card" data-video="wall/tempo.mp4" data-group="product" aria-label="Play Tempo, Focus timer, 15 seconds">
+ <span class="art"><img src="wall/tempo.jpg" loading="lazy" width="720" height="1280" alt=""><span class="playDot"><svg class="i play" aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 3 21 12 6 21z"/></svg></span><span class="runtime">0:15</span></span>
+ <strong>Tempo</strong><span>Focus timer</span></button>
+<button class="card" data-video="wall/mori-whisk.mp4" data-group="food" aria-label="Play Mori, Matcha whisk, 18 seconds">
+ <span class="art"><img src="wall/mori-whisk.jpg" loading="lazy" width="720" height="1280" alt=""><span class="playDot"><svg class="i play" aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 3 21 12 6 21z"/></svg></span><span class="runtime">0:18</span></span>
+ <strong>Mori</strong><span>Matcha whisk</span></button>
+<button class="card" data-video="wall/hadal-below.mp4" data-group="product" aria-label="Play Hadal, Dive watch, 18 seconds">
+ <span class="art"><img src="wall/hadal-below.jpg" loading="lazy" width="720" height="1280" alt=""><span class="playDot"><svg class="i play" aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 3 21 12 6 21z"/></svg></span><span class="runtime">0:18</span></span>
+ <strong>Hadal</strong><span>Dive watch</span></button>
+<button class="card" data-video="wall/gloss-not-glasses.mp4" data-group="life" aria-label="Play Milky Pink, Lip gloss, 18 seconds">
+ <span class="art"><img src="wall/gloss-not-glasses.jpg" loading="lazy" width="720" height="1280" alt=""><span class="playDot"><svg class="i play" aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 3 21 12 6 21z"/></svg></span><span class="runtime">0:18</span></span>
+ <strong>Milky Pink</strong><span>Lip gloss</span></button>
+<button class="card" data-video="wall/orb-find.mp4" data-group="tech" aria-label="Play ORB, Bluetooth tracker, 15 seconds">
+ <span class="art"><img src="wall/orb-find.jpg" loading="lazy" width="720" height="1280" alt=""><span class="playDot"><svg class="i play" aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 3 21 12 6 21z"/></svg></span><span class="runtime">0:15</span></span>
+ <strong>ORB</strong><span>Bluetooth tracker</span></button>
+<button class="card" data-video="wall/lion-floor-board.mp4" data-group="life" aria-label="Play First Light, Headlamp, 15 seconds">
+ <span class="art"><img src="wall/lion-floor-board.jpg" loading="lazy" width="720" height="1280" alt=""><span class="playDot"><svg class="i play" aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 3 21 12 6 21z"/></svg></span><span class="runtime">0:15</span></span>
+ <strong>First Light</strong><span>Headlamp</span></button>
+<button class="card" data-video="wall/swingmate.mp4" data-group="tech" aria-label="Play SwingMate, Roster app, 30 seconds">
+ <span class="art"><img src="wall/swingmate.jpg" loading="lazy" width="720" height="1280" alt=""><span class="playDot"><svg class="i play" aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 3 21 12 6 21z"/></svg></span><span class="runtime">0:30</span></span>
+ <strong>SwingMate</strong><span>Roster app</span></button>
+<button class="card" data-video="wall/fox-bar-harbor.mp4" data-group="food" aria-label="Play The $7 Matcha, Café, 22 seconds">
+ <span class="art"><img src="wall/fox-bar-harbor.jpg" loading="lazy" width="720" height="1280" alt=""><span class="playDot"><svg class="i play" aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 3 21 12 6 21z"/></svg></span><span class="runtime">0:22</span></span>
+ <strong>The $7 Matcha</strong><span>Café</span></button>
+<button class="card" data-video="wall/lion-chain-start.mp4" data-group="places" aria-label="Play A Seat in the Dark, Planetarium, 13 seconds">
+ <span class="art"><img src="wall/lion-chain-start.jpg" loading="lazy" width="720" height="1280" alt=""><span class="playDot"><svg class="i play" aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 3 21 12 6 21z"/></svg></span><span class="runtime">0:13</span></span>
+ <strong>A Seat in the Dark</strong><span>Planetarium</span></button>
+<button class="card" data-video="wall/led-light-bar.mp4" data-group="tech" aria-label="Play The Long Way, 4WD lighting, 15 seconds">
+ <span class="art"><img src="wall/led-light-bar.jpg" loading="lazy" width="720" height="1280" alt=""><span class="playDot"><svg class="i play" aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 3 21 12 6 21z"/></svg></span><span class="runtime">0:15</span></span>
+ <strong>The Long Way</strong><span>4WD lighting</span></button>
+<button class="card" data-video="wall/edge-wall-shell.mp4" data-group="food" aria-label="Play 3 PM Again, Citrus soda, 15 seconds">
+ <span class="art"><img src="wall/edge-wall-shell.jpg" loading="lazy" width="720" height="1280" alt=""><span class="playDot"><svg class="i play" aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 3 21 12 6 21z"/></svg></span><span class="runtime">0:15</span></span>
+ <strong>3 PM Again</strong><span>Citrus soda</span></button>
+<button class="card" data-video="wall/pair-east-name.mp4" data-group="places" aria-label="Play Empty Store, Retail, 15 seconds">
+ <span class="art"><img src="wall/pair-east-name.jpg" loading="lazy" width="720" height="1280" alt=""><span class="playDot"><svg class="i play" aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 3 21 12 6 21z"/></svg></span><span class="runtime">0:15</span></span>
+ <strong>Empty Store</strong><span>Retail</span></button>
 </div>
-
-<section id="work" class="wrap">
-  <div class="sec-head"><h2>Proof, not promises</h2><span class="rule-line reveal" aria-hidden="true"></span></div>
-  <p class="ex-lead">Seventeen finished ads across drinks, gadgets, apps, sport, beauty, watches, food and drink, jewellery, hospitality, retail, travel and 4WD. None of these
-    brands paid and none have seen them. Same shop, same turnaround, whatever the product is.</p>
-
-  <div class="wall">
-    <figure class="wall-card reveal">
-      <button class="wall-play" type="button" data-video="wall/edge-wall-shell.mp4" aria-label="Play the made-to-order ad">
-        <img src="wall/edge-wall-shell.jpg" alt="A lime soda can with a clock face on the lid, 3:00 PM AGAIN?" width="720" height="1280" loading="lazy">
-        <span class="wall-ring" aria-hidden="true"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.5 12 8l-7 4.5z" fill="currentColor"/></svg></span>
-        <span class="wall-tag">15 seconds</span>
-      </button>
-    </figure>
-    <figure class="wall-card reveal">
-      <button class="wall-play" type="button" data-video="wall/pip-pop.mp4" aria-label="Play the PIP soda ad">
-        <img src="wall/pip-pop.jpg" alt="Three PIP citrus soda cans: key lime, tangerine and pink grapefruit" width="720" height="1280" loading="lazy">
-        <span class="wall-ring" aria-hidden="true"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.5 12 8l-7 4.5z" fill="currentColor"/></svg></span>
-        <span class="wall-tag">30 seconds</span>
-      </button>
-    </figure>
-    <figure class="wall-card reveal">
-      <button class="wall-play" type="button" data-video="wall/orb-find.mp4" aria-label="Play the ORB finder ad">
-        <img src="wall/orb-find.jpg" alt="A pebble-shaped Bluetooth finder on a table" width="720" height="1280" loading="lazy">
-        <span class="wall-ring" aria-hidden="true"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.5 12 8l-7 4.5z" fill="currentColor"/></svg></span>
-        <span class="wall-tag">15 seconds</span>
-      </button>
-    </figure>
-    <figure class="wall-card reveal">
-      <button class="wall-play" type="button" data-video="wall/swingmate.mp4" aria-label="Play the SwingMate app ad">
-        <img src="wall/swingmate.jpg" alt="A fishing rod and lure over dark water with the SwingMate name" width="720" height="1280" loading="lazy">
-        <span class="wall-ring" aria-hidden="true"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.5 12 8l-7 4.5z" fill="currentColor"/></svg></span>
-        <span class="wall-tag">30 seconds</span>
-      </button>
-    </figure>
-    <figure class="wall-card reveal">
-      <button class="wall-play" type="button" data-video="wall/one-more.mp4" aria-label="Play the One More running ad">
-        <img src="wall/one-more.jpg" alt="A runner sprinting straight at the camera on a track" width="720" height="1280" loading="lazy">
-        <span class="wall-ring" aria-hidden="true"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.5 12 8l-7 4.5z" fill="currentColor"/></svg></span>
-        <span class="wall-tag">18 seconds</span>
-      </button>
-    </figure>
-    <figure class="wall-card reveal">
-      <button class="wall-play" type="button" data-video="wall/mori-whisk.mp4" aria-label="Play the Mori matcha whisk ad">
-        <img src="wall/mori-whisk.jpg" alt="Matcha being poured over milk beside a bamboo whisk" width="720" height="1280" loading="lazy">
-        <span class="wall-ring" aria-hidden="true"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.5 12 8l-7 4.5z" fill="currentColor"/></svg></span>
-        <span class="wall-tag">18 seconds</span>
-      </button>
-    </figure>
-    <figure class="wall-card reveal">
-      <button class="wall-play" type="button" data-video="wall/gloss-not-glasses.mp4" aria-label="Play the Milky Pink lip gloss ad">
-        <img src="wall/gloss-not-glasses.jpg" alt="A woman holding up a tube of pink lip gloss, looking over pink sunglasses" width="720" height="1280" loading="lazy">
-        <span class="wall-ring" aria-hidden="true"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.5 12 8l-7 4.5z" fill="currentColor"/></svg></span>
-        <span class="wall-tag">18 seconds</span>
-      </button>
-    </figure>
-
-    <figure class="wall-card reveal">
-      <button class="wall-play" type="button" data-video="wall/hadal-below.mp4" aria-label="Play the HADAL dive watch ad">
-        <img src="wall/hadal-below.jpg" alt="A HADAL automatic dive watch over dark ocean water" width="720" height="1280" loading="lazy">
-        <span class="wall-ring" aria-hidden="true"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.5 12 8l-7 4.5z" fill="currentColor"/></svg></span>
-        <span class="wall-tag">18 seconds</span>
-      </button>
-    </figure>
-    <figure class="wall-card reveal">
-      <button class="wall-play" type="button" data-video="wall/orvane-ring.mp4" aria-label="Play the emerald ring ad">
-        <img src="wall/orvane-ring.jpg" alt="An emerald ring on red silk with a streak of light across the stone" width="720" height="1280" loading="lazy">
-        <span class="wall-ring" aria-hidden="true"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.5 12 8l-7 4.5z" fill="currentColor"/></svg></span>
-        <span class="wall-tag">Best in show</span>
-      </button>
-    </figure>
-    <figure class="wall-card reveal">
-      <button class="wall-play" type="button" data-video="wall/fox-bar-harbor.mp4" aria-label="Play the cafe menu ad">
-        <img src="wall/fox-bar-harbor.jpg" alt="A cafe menu card showing an iced matcha for $7.00 under the line Would you pay $7 for this?" width="720" height="1280" loading="lazy">
-        <span class="wall-ring" aria-hidden="true"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.5 12 8l-7 4.5z" fill="currentColor"/></svg></span>
-        <span class="wall-tag">22 seconds</span>
-      </button>
-    </figure>
-    <figure class="wall-card reveal">
-      <button class="wall-play" type="button" data-video="wall/port-year-post.mp4" aria-label="Play the bookstore crowd ad">
-        <img src="wall/port-year-post.jpg" alt="Huge crowd of shoppers inside a bookstore under the line Great product. Empty store?" width="720" height="1280" loading="lazy">
-        <span class="wall-ring" aria-hidden="true"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.5 12 8l-7 4.5z" fill="currentColor"/></svg></span>
-        <span class="wall-tag">15 seconds</span>
-      </button>
-    </figure>
-    <figure class="wall-card reveal">
-      <button class="wall-play" type="button" data-video="wall/front-pen-desk.mp4" aria-label="Play the whale watching ad">
-        <img src="wall/front-pen-desk.jpg" alt="A whale breaching beside a boat under the line How do you sell 2 hours on a boat?" width="720" height="1280" loading="lazy">
-        <span class="wall-ring" aria-hidden="true"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.5 12 8l-7 4.5z" fill="currentColor"/></svg></span>
-        <span class="wall-tag">27 seconds</span>
-      </button>
-    </figure>
-    <figure class="wall-card reveal">
-      <button class="wall-play" type="button" data-video="wall/lion-chain-start.mp4" aria-label="Play the planetarium ad">
-        <img src="wall/lion-chain-start.jpg" alt="A planetarium ticket reading A SEAT above rows of red seats under the line How do you sell a seat in the dark?" width="720" height="1280" loading="lazy">
-        <span class="wall-ring" aria-hidden="true"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.5 12 8l-7 4.5z" fill="currentColor"/></svg></span>
-        <span class="wall-tag">13 seconds</span>
-      </button>
-    </figure>
-    <figure class="wall-card reveal">
-      <button class="wall-play" type="button" data-video="wall/lion-floor-board.mp4" aria-label="Play the headlamp ad">
-        <img src="wall/lion-floor-board.jpg" alt="A hiker in a beanie and orange jacket, headlamp lit, climbing a mountain slope at dawn, under the lines Nobody climbs a mountain for a headlamp and Sell the sunrise" width="720" height="1280" loading="lazy">
-        <span class="wall-ring" aria-hidden="true"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.5 12 8l-7 4.5z" fill="currentColor"/></svg></span>
-        <span class="wall-tag">15 seconds</span>
-      </button>
-    </figure>
-    <figure class="wall-card reveal">
-      <button class="wall-play" type="button" data-video="wall/led-light-bar.mp4" aria-label="Play the LED light bar ad">
-        <img src="wall/led-light-bar.jpg" alt="A 4WD with an LED light bar lit on a night track under the line Take the long way." width="720" height="1280" loading="lazy">
-        <span class="wall-ring" aria-hidden="true"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.5 12 8l-7 4.5z" fill="currentColor"/></svg></span>
-        <span class="wall-tag">15 seconds</span>
-      </button>
-    </figure>
-    <figure class="wall-card reveal">
-      <button class="wall-play" type="button" data-video="wall/pair-east-name.mp4" aria-label="Play the store crowd ad">
-        <img src="wall/pair-east-name.jpg" alt="An empty bookstore under the line Great product. Empty store? then a rush of shoppers" width="720" height="1280" loading="lazy">
-        <span class="wall-ring" aria-hidden="true"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.5 12 8l-7 4.5z" fill="currentColor"/></svg></span>
-        <span class="wall-tag">15 seconds</span>
-      </button>
-    </figure>
-    <figure class="wall-card reveal">
-      <button class="wall-play" type="button" data-video="wall/snuffle-mat.mp4" aria-label="Play the snuffle mat pet ad">
-        <img src="wall/snuffle-mat.jpg" alt="A golden retriever looks up at a cup of coffee, under the line Why my coffee is always cold." width="720" height="1280" loading="lazy">
-        <span class="wall-ring" aria-hidden="true"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.5 12 8l-7 4.5z" fill="currentColor"/></svg></span>
-        <span class="wall-tag">15 seconds</span>
-      </button>
-    </figure>
-
-
-
-
-
-
-
-  </div>
-
-  <p class="wall-note">Made without the brands’ involvement and not endorsed by them. No client has paid for these,
-    because there are no clients yet.</p>
+ <div class="below">
+  <p>Independent concepts using 3D animation and AI footage. No brand commissioned or endorsed these ads.</p>
+  <button id="more" aria-controls="samples" class="btn outline" aria-expanded="false">Show all 16 <svg class="i plus" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></svg></button>
+ </div>
 </section>
-
-<section id="make" class="wrap">
-  <div class="sec-head"><h2>If it’s an ad, we make it</h2><span class="rule-line reveal" aria-hidden="true"></span></div>
-  <p class="ex-lead">Ask for one thing or all of it. Anything not on this list gets a fixed price before work
-    starts, so you are never guessing what a custom job costs.</p>
-
-  <div class="make">
-    <div class="mk reveal"><h3>Vertical ads <span class="tag">Video</span></h3><p>1080 × 1920, captions burned in, voice included. The default order.</p></div>
-    <div class="mk reveal"><h3>Hooks <span class="tag">Words</span></h3><p>Ten opening lines, ranked, with the first three seconds storyboarded.</p></div>
-    <div class="mk reveal"><h3>Cutdowns <span class="tag">Video</span></h3><p>6, 10 and 15 second versions from one master, so one shoot covers four placements.</p></div>
-    <div class="mk reveal"><h3>Statics <span class="tag">Stills</span></h3><p>Product stills turned into feed ads with the price and the claim on them.</p></div>
-    <div class="mk reveal"><h3>Carousels <span class="tag">Stills</span></h3><p>Three to eight frames that tell the story one swipe at a time.</p></div>
-    <div class="mk reveal"><h3>Crops <span class="tag">Format</span></h3><p>1:1, 4:5, 16:9, 9:16. Every placement from the same cut.</p></div>
-    <div class="mk reveal"><h3>Scripts <span class="tag">Words</span></h3><p>The full read, timed to the frame. Written for your own read.</p></div>
-    <div class="mk reveal"><h3>Landing copy <span class="tag">Words</span></h3><p>The page the ad points at, written to match the promise in the hook.</p></div>
-    <div class="mk reveal"><h3>Launch notes <span class="tag">Plan</span></h3><p>Which cut to run first, what to check after 1,000 impressions, when to swap.</p></div>
-    <div class="mk reveal"><h3>Translations <span class="tag">Reach</span></h3><p>The same ad, captioned and voiced in another language.</p></div>
-    <div class="mk reveal"><h3>Thumbnails <span class="tag">Stills</span></h3><p>Frames that hold a click in a feed that is trying to scroll past you.</p></div>
-    <div class="mk reveal"><h3>Something else <span class="tag">Ask</span></h3><p>Describe it. If it is an ad, it is ours to make. If it is not, I will say so.</p></div>
-  </div>
+<section class="wrap line split" id="how">
+ <h2>How it works</h2>
+ <div>
+ <ol>
+  <li><h3>Send the link.</h3><p>Email your product page and the price you want on screen. Have a photo or a favourite clip? Send that too.</p></li>
+  <li><h3>I make the ad.</h3><p>I write the opening, cut the footage and record the voiceover. You deal directly with me, Seth, from the first email to the final edit.</p></li>
+  <li><h3>Run it where you sell.</h3><p>You get a vertical MP4 for Reels, TikTok and Shorts, plus a clean copy without captions. Paid usage is included.</p></li>
+ </ol>
+ <details id="make"><summary>What else can I order? <svg class="i plus" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></svg></summary><p>Shorter edits at 6, 10 or 15 seconds, square and widescreen crops, stills, carousels and thumbnails. I also write scripts, landing page copy and launch notes, and can translate captions and voiceovers. <a href="mailto:hello@hookdept.com">Ask for a quote.</a></p></details>
+ <details id="briefs"><summary>See three example opening lines <svg class="i plus" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></svg></summary><p>These are uncommissioned ideas, not tested product claims.</p>
+ <p><b>Canopy drawer kit</b><br>“This drawer fits. Your fridge doesn’t.”</p>
+ <p><b>Hydraulic quick-couplers</b><br>“Same thread. Different pressure rating. One of them costs you a pump.”</p>
+ <p><b>Brake bleeder kit</b><br>“Two hours bleeding brakes with a mate. Four minutes on your own.”</p></details>
+ </div>
 </section>
-
-<section id="how" class="wrap">
-  <div class="sec-head"><h2>Three steps, no meetings</h2><span class="rule-line reveal" aria-hidden="true"></span></div>
-  <ol class="steps">
-    <li class="reveal"><span class="num">01</span><h3>Send a link</h3><p>Product page, or a photo and the price. That is the whole brief. There is no call, deck or onboarding document to sit through.</p></li>
-    <li class="reveal"><span class="num">02</span><h3>Get the finished ad</h3><p>48 hours later: one finished cut of your product, captions burned in, ready to run.</p></li>
-    <li class="reveal"><span class="num">03</span><h3>Scale what works</h3><p>Want more openings? Order three hooks on the same product, or ten a month, and learn which first three seconds holds.</p></li>
-  </ol>
+<section class="wrap line split" id="rate">
+ <div><h2>Pricing</h2><p>All prices in USD. Your first invoice comes on delivery.</p><p>Every video includes a 1080 × 1920 MP4, paid ad rights and one round of changes within seven days.</p><a href="terms.html">Read the terms <svg class="i arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
+ <div><a class="rate" href="mailto:hello@hookdept.com?subject=Ad%20request%3A%20One%20video%20ad&amp;body=Hi%20Seth%2C%0A%0AI%E2%80%99m%20interested%20in%20One%20video%20ad.%0A%0AProduct%20link%3A%20%0APrice%20to%20show%3A%20%0AWhat%20I%E2%80%99d%20like%20to%20highlight%3A%20%0A" aria-label="Email Seth about One video ad, US$79, 48 hours"><strong>One video ad</strong><span>One opening, one edit, ready to run.</span><b>$79<small>48 hours</small></b><svg class="i arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a class="rate" href="mailto:hello@hookdept.com?subject=Ad%20request%3A%20Three%20video%20ads&amp;body=Hi%20Seth%2C%0A%0AI%E2%80%99m%20interested%20in%20Three%20video%20ads.%0A%0AProduct%20link%3A%20%0APrice%20to%20show%3A%20%0AWhat%20I%E2%80%99d%20like%20to%20highlight%3A%20%0A" aria-label="Email Seth about Three video ads, US$149, 72 hours"><strong>Three video ads</strong><span>Test three different openings for the same product. Includes a fourth written hook.</span><b>$149<small>72 hours</small></b><svg class="i arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a class="rate" href="mailto:hello@hookdept.com?subject=Ad%20request%3A%20Ten%20video%20ads&amp;body=Hi%20Seth%2C%0A%0AI%E2%80%99m%20interested%20in%20Ten%20video%20ads.%0A%0AProduct%20link%3A%20%0APrice%20to%20show%3A%20%0AWhat%20I%E2%80%99d%20like%20to%20highlight%3A%20%0A" aria-label="Email Seth about Ten video ads, US$490, Monthly"><strong>Ten video ads</strong><span>Five videos every fortnight and a monthly review of which openings held attention.</span><b>$490<small>Monthly</small></b><svg class="i arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a class="rate" href="mailto:hello@hookdept.com?subject=Ad%20request%3A%20Ad%20department&amp;body=Hi%20Seth%2C%0A%0AI%E2%80%99m%20interested%20in%20Ad%20department.%0A%0AProduct%20link%3A%20%0APrice%20to%20show%3A%20%0AWhat%20I%E2%80%99d%20like%20to%20highlight%3A%20%0A" aria-label="Email Seth about Ad department, US$2,900, Monthly"><strong>Ad department</strong><span>Up to 20 finished assets a month, including stills, cutdowns, launch notes and a performance review.</span><b>$2,900<small>Monthly</small></b><svg class="i arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a class="rate" href="mailto:hello@hookdept.com?subject=Ad%20request%3A%20Ten%20written%20hooks&amp;body=Hi%20Seth%2C%0A%0AI%E2%80%99m%20interested%20in%20Ten%20written%20hooks.%0A%0AProduct%20link%3A%20%0APrice%20to%20show%3A%20%0AWhat%20I%E2%80%99d%20like%20to%20highlight%3A%20%0A" aria-label="Email Seth about Ten written hooks, US$29, 48 hours"><strong>Ten written hooks</strong><span>Ten ranked opening lines, with a storyboard for the first three seconds of each.</span><b>$29<small>48 hours</small></b><svg class="i arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
 </section>
-
-<section id="rate" class="wrap">
-  <div class="sec-head"><h2>The rate card</h2><span class="rule-line reveal" aria-hidden="true"></span></div>
-  <div class="rate">
-    <div class="reveal">
-      <ul class="tiers">
-        <li class="anchor">
-          <span class="who">The ad department</span>
-          <span class="amt">$2,900<small>a month</small></span>
-          <span class="what">Everything on this page, as much as you need: up to twenty finished assets a month,
-            hooks rewritten until one holds, statics, crops, launch notes, and a monthly read on what is
-            working. One client at a time, so I am not splitting attention.</span>
-        </li>
-        <li>
-          <span class="who">Ten ads a month</span>
-          <span class="amt">$490<small>five a fortnight</small></span>
-          <span class="what">Steady feed for a live ad account, plus a monthly read on which hooks held and
-            which died.</span>
-        </li>
-        <li class="pick">
-          <span class="who">Three ads, three hooks</span>
-          <span class="amt">$149<small>72 hours</small></span>
-          <span class="what">Three different first three seconds on the same product, so you learn which hook the
-            platform rewards. Start here if you have never run this product before.</span>
-        </li>
-        <li>
-          <span class="who">One ad</span>
-          <span class="amt">$79<small>48 hours</small></span>
-          <span class="what">One hook, one cut. For testing whether this works at all before you spend more.</span>
-        </li>
-      </ul>
-
-      <div class="stack">
-        <h3>In every pack</h3>
-        <ul>
-          <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m3.5 8.5 3 3 6-7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg><span>1080 × 1920 MP4, 30 fps, h264, ready for Meta, TikTok and Reels</span></li>
-          <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m3.5 8.5 3 3 6-7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Captions burned in, plus a clean version of each cut</span></li>
-          <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m3.5 8.5 3 3 6-7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Voiceover in English, or silent with the script written for your own read</span></li>
-          <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m3.5 8.5 3 3 6-7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Paid ads usage on every file, with no per-platform licence and no renewal</span></li>
-          <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m3.5 8.5 3 3 6-7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg><span>A fourth hook written free on the three pack, so you test four openings, not three</span></li>
-        </ul>
-      </div>
-    </div>
-
-    <div class="reveal">
-      <p class="mono" style="margin-bottom:14px">Bought as</p>
-      <ul class="market">
-        <li class="ours"><span>Hook Dept., three<span class="n">$50 a video</span></span><span class="p">$149</span></li>
-        <li><span>Buzzmybrand, white label<span class="n">$500 minimum, then $100–120 a video</span></span><span class="p">$500+</span></li>
-        <li><span>FrameGen, studio<span class="n">product-led, two rounds of changes</span></span><span class="p">$140–160</span></li>
-        <li><span>Admiral Media, studio<span class="n">€363–500 at 20 to 80 videos</span></span><span class="p">€363+</span></li>
-        <li><span>UGC creator, regional rates<span class="n">filmed by a real person, 1–2 weeks</span></span><span class="p">$150–300</span></li>
-        <li><span>Self-serve AI tool<span class="n">$5–50, you write, check and finish it</span></span><span class="p">$5–50</span></li>
-      </ul>
-      <p class="mono plain" style="margin-top:12px;color:var(--grey-2)">Published prices and quotes, read October 2026. Check them yourself before you compare.</p>
-      <div class="guarantee">
-        <p><b>The guarantee I can measure:</b> if a pack does not beat your current best ad on hook rate or click
-          through, that pack is not invoiced. Ads Manager hands you both numbers, so the test is yours to run,
-          not mine to describe.</p>
-      </div>
-      <p class="mono plain" style="margin-top:14px;color:var(--grey-2)">Hooks, extra cuts and launch notes are quoted first. Ask for what you need.</p>
-    </div>
-  </div>
+<section class="wrap split line" id="answers"><h2>FAQ</h2><div><details><summary>What do I need to send?<svg class="i plus" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></svg></summary><p>Your product link, the price you want on screen and where to send the invoice. Photos, video or a feature you want to highlight are helpful, but optional.</p></details><details><summary>When does the 48-hour clock start?<svg class="i plus" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></svg></summary><p>When your link and price arrive on a working day, Perth time (GMT+8). Allow 72 hours for three ads. If I miss the agreed window and the delay wasn’t yours, tell me and the pack is free.</p></details><details><summary>Can I use the ad in paid campaigns?<svg class="i plus" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></svg></summary><p>Yes. You can run the finished files worldwide, for as long as you like, on paid and organic channels. There’s no renewal fee. Tell me before delivery if you’d prefer to keep your ad out of the portfolio.</p></details><details><summary>When do I pay?<svg class="i plus" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></svg></summary><p>I invoice your first pack on delivery. You have seven days to pay. No deposit or payment details are needed to start.</p></details><details><summary>What if I want changes?<svg class="i plus" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></svg></summary><p>One round of changes is included if you ask within seven days of delivery. That covers the on-screen price, text, shot order and voice. I’ll quote any further work first.</p></details><details><summary>How does the performance guarantee work?<svg class="i plus" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></svg></summary><p>If the pack doesn’t beat your current best ad on hook rate or click-through rate, I won’t invoice that pack. If you don’t have a baseline, email me before ordering so we can agree on a comparison. See the <a href="terms.html">full terms</a>.</p></details><details><summary>Who makes the ads?<svg class="i plus" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></svg></summary><p>I’m Seth, the editor behind hookedept in Perth, Australia. I write the script, cut the footage and check the final files. Your email comes straight to me.</p></details></div></section>
+<section class="wrap line" id="start">
+ <h2>Send your product link.</h2>
+ <p>Include the price you want on screen. I’ll reply within one working day.</p>
+ <div class="actions"><a class="btn" href="mailto:hello@hookdept.com?subject=Ad%20request%3A%20a%20video%20ad&amp;body=Hi%20Seth%2C%0A%0AI%E2%80%99m%20interested%20in%20a%20video%20ad.%0A%0AProduct%20link%3A%20%0APrice%20to%20show%3A%20%0AWhat%20I%E2%80%99d%20like%20to%20highlight%3A%20%0A">Email your brief <svg class="i arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+ <button id="copy" aria-label="Copy hello@hookdept.com">hello@hookdept.com <svg class="i copy" aria-hidden="true" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5V3H3v13h2"/></svg></button></div>
+ <span id="notice" role="status"></span>
 </section>
-
-<section id="briefs" class="wrap">
-  <div class="sec-head"><h2>Briefs I wrote anyway</h2><span class="rule-line reveal" aria-hidden="true"></span></div>
-  <p class="ex-lead">Three products nobody hired me for. Each line is the opening I would shoot, written from the
-    number that decides whether the product works. It shows the thinking before you send anything.</p>
-  <ul class="briefs">
-    <li class="reveal"><span class="bk">Canopy drawer kit</span><span class="bh">“This drawer fits. Your fridge doesn’t.”</span><span class="bw">Ten millimetres of lid clearance, sold direct to ute owners who already have the canopy on.</span></li>
-    <li class="reveal"><span class="bk">Hydraulic quick-couplers</span><span class="bh">“Same thread. Different pressure rating. One of them costs you a pump.”</span><span class="bw">The collar fails before the hose does, and the rating is not printed where you can see it.</span></li>
-    <li class="reveal"><span class="bk">Brake bleeder kit</span><span class="bh">“Two hours bleeding brakes with a mate. Four minutes on your own.”</span><span class="bw">400 ml holds one caliper, so the second one needs a refill.</span></li>
-  </ul>
-</section>
-
-<section id="answers" class="wrap">
-  <div class="sec-head"><h2>The short answers</h2><span class="rule-line reveal" aria-hidden="true"></span></div>
-  <dl class="qa">
-    <dt>What is this?</dt>
-    <dd>An ad department for businesses that need ads and do not want an agency. Video first, then whatever else
-      the campaign needs.</dd>
-    <dt>What does it cost?</dt>
-    <dd>One ad is $79, three are $149, ten a month is $490, or $2,900 a month for the whole department. Prices are USD, paid ads usage included.</dd>
-    <dt>How fast?</dt>
-    <dd>One ad in 48 hours, a pack of three in 72. The clock starts when the link arrives, not when a call gets booked.</dd>
-    <dt>Do I need a brief?</dt>
-    <dd>No. One product link, the price to put on screen and what you want back. A photo set helps.</dd>
-    <dt>What if the ads are no good?</dt>
-    <dd>If a pack does not beat your best ad on hook rate or click through, that pack is not invoiced, and I tell
-      you what I think went wrong before you decide whether to try again.</dd>
-    <dt>What if I have no best ad to beat?</dt>
-    <dd>Then the bar is the platform benchmark, not my opinion: about a quarter of impressions need to reach
-      three seconds on Meta, a third on TikTok. Those are working numbers, not published promises.</dd>
-    <dt>Who am I dealing with?</dt>
-    <dd>Seth. I write, cut, voice and check every file myself, so the reply
-      comes from the person doing the work. One working day to answer.</dd>
-  </dl>
-</section>
-
-<section id="start" class="wrap">
-  <div class="vs-cta-banner reveal">
-    <div class="vs-cta-banner-ring" aria-hidden="true"><i></i></div>
-    <div class="vs-cta-banner-in">
-      <h2>Send one link.<br>Get the ad back.</h2>
-      <p>Put the product URL, the price to show on screen and what you want back. That is the brief. One ad is $79, back in 48 hours, ready to run.</p>
-      <div class="vs-cta-actions">
-        <a class="vs-cta-btn" href="https://github.com/lilfangsproject-wq/danbar-spec/issues/new?title=Ad%20request&amp;body=Product%20URL%3A%0APrice%20to%20show%3A%0AWhat%20I%20want%20back%3A%0AWho%20to%20reply%20to%3A"><span class="vs-cta-btn-body">Get your ad
-          <svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="square"/></svg>
-        </span></a>
-        <a class="vs-cta-link" href="terms.html">Read the terms first</a>
-      </div>
-      <p class="cta-note">Opens a four-line form: product URL, price to show, what you want back, who to reply to.
-        No payment details. Prefer a message? Email <a href="mailto:hello@hookdept.com">hello@hookdept.com</a>
-        or reply to the DM that brought you here and I will take it from that thread.</p>
-    </div>
-  </div>
-</section>
-
-<footer class="wrap">
-  <div class="foot">
-    <p>Hook Dept. is one person: Seth, working with brands anywhere. This page sets no cookies and runs no
-      trackers or analytics. The ads above were made without the brands’ involvement and are not endorsed
-      by them. Footage generated with AI; product shapes taken from the brands’ own images. Prices in USD.</p>
-    <p><a href="terms.html">Terms</a> ·
-      <a href="mailto:hello@hookdept.com">hello@hookdept.com</a> ·
-      <a href="https://www.tiktok.com/@hookdept">TikTok @hookdept</a> ·
-      <a href="https://github.com/lilfangsproject-wq/danbar-spec">Source</a> ·
-      <a href="https://github.com/lilfangsproject-wq/danbar-spec/issues/new?title=Ad%20request">Get your ad</a> ·
-      Hook Dept. · 2026</p>
-  </div>
-</footer>
-
-<script>
-(function(){
-  var nav=document.getElementById('nav'), last=0;
-  addEventListener('scroll',function(){
-    var y=scrollY;
-    nav.classList.toggle('show', y<last || y<80);
-    nav.classList.toggle('hide', y>last && y>240);
-    last=y;
-  },{passive:true});
-  var links=[].slice.call(document.querySelectorAll('.vs-capsule-nav-link'));
-  var secs=links.map(function(a){return document.querySelector(a.getAttribute('href'));});
-  if('IntersectionObserver' in window){
-    var io=new IntersectionObserver(function(es){
-      es.forEach(function(e){
-        if(!e.isIntersecting) return;
-        var i=secs.indexOf(e.target);
-        links.forEach(function(a,j){ j===i ? a.setAttribute('aria-current','page') : a.removeAttribute('aria-current'); });
-      });
-    },{rootMargin:'-45% 0px -50% 0px'});
-    secs.forEach(function(s){ if(s) io.observe(s); });
+</main>
+<footer class="wrap line"><a class="brand" href="#top" aria-label="hookedept home"><svg viewBox="0 0 42 32" aria-hidden="true"><path d="M0 2h11l10 14-10 14H0l10-14zm16 0h11l10 14-10 14H16l10-14z"/></svg>hookedept</a><span>Perth, Australia</span><div><a href="terms.html">Terms</a><a href="https://www.tiktok.com/@hookdept">TikTok</a><a href="https://github.com/lilfangsproject-wq/danbar-spec">Source</a><a href="https://github.com/lilfangsproject-wq/danbar-spec/issues/new?title=Ad%20request&amp;body=Product%20URL%3A%0APrice%20to%20show%3A%0AWhat%20I%20want%20back%3A%0AWho%20to%20reply%20to%3A">Public GitHub request</a></div></footer>
+<dialog aria-labelledby="title">
+ <div class="viewerTop"><strong id="title"></strong><small>Concept ad</small><button aria-label="Close video" id="dismiss"><svg class="i close" aria-hidden="true" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></svg></button></div>
+ <video playsinline controls preload="none"></video>
+ <div class="viewerBottom"><button id="prev" aria-label="Previous ad"><svg class="i left" aria-hidden="true" viewBox="0 0 24 24"><path d="m15 4-8 8 8 8"/></svg></button><a id="similar" href="mailto:hello@hookdept.com?subject=Ad%20request%3A%20a%20video%20ad&amp;body=Hi%20Seth%2C%0A%0AI%E2%80%99m%20interested%20in%20a%20video%20ad.%0A%0AProduct%20link%3A%20%0APrice%20to%20show%3A%20%0AWhat%20I%E2%80%99d%20like%20to%20highlight%3A%20%0A">Request a similar ad <svg class="i arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><button id="next" aria-label="Next ad"><svg class="i right" aria-hidden="true" viewBox="0 0 24 24"><path d="m9 4 8 8-8 8"/></svg></button></div>
+</dialog>
+<script>(() => {
+ 'use strict';
+ const $=s=>document.querySelector(s), all=s=>Array.from(document.querySelectorAll(s));
+ const menu=$('#menu'),nav=$('#nav'),hero=$('#heroVid'),reel=$('#reel'),toggle=$('#heroToggle'),expand=$('#expand'),scrub=$('#scrub');
+ const dialog=$('dialog'),video=$('dialog video'),motion=matchMedia('(prefers-reduced-motion: reduce)');
+ function setMenu(open){
+  menu.setAttribute('aria-expanded',String(open));
+  nav.classList.toggle('open',open);
+ }
+ menu.onclick=()=>{setMenu(!nav.classList.contains('open'));if(nav.classList.contains('open'))nav.querySelector('a').focus()};
+ document.addEventListener('click',e=>{if(!menu.contains(e.target))setMenu(false)});
+ document.addEventListener('focusin',e=>{if(!e.target.closest('header'))setMenu(false)});
+ const playLabel=()=>{
+  reel.classList.toggle('playing',!hero.paused);
+  toggle.setAttribute('aria-label',hero.paused?'Play showreel':'Pause showreel');
+ };
+ let wantsPlay=!motion.matches&&!navigator.connection?.saveData, inView=false;
+ hero.muted=true;
+ hero.onplay=hero.onpause=playLabel;
+ hero.onloadedmetadata=()=>{if(scrub.valueAsNumber>0 && hero.currentTime===0)hero.currentTime=scrub.valueAsNumber};
+ hero.onerror=()=>{$('#videoError').textContent='Reel unavailable. Watch the full ads below.'};
+ function syncReel(){
+  if(wantsPlay&&inView&&!document.hidden&&!dialog.open)hero.play().catch(playLabel);
+  else hero.pause();
+ }
+ hero.onclick=toggle.onclick=()=>{wantsPlay=hero.paused;syncReel()};
+ hero.ontimeupdate=()=>{
+  scrub.value=hero.currentTime;
+  scrub.style.setProperty('--pos',100*hero.currentTime/16+'%');
+ };
+ scrub.oninput=()=>{if(hero.readyState<1)hero.preload='auto';hero.currentTime=Number(scrub.value)};
+ motion.addEventListener('change',()=>{if(motion.matches){wantsPlay=false;syncReel()}});
+ new IntersectionObserver(entries=>{inView=entries[0].isIntersecting;syncReel()}).observe(reel);
+ document.addEventListener('visibilitychange',syncReel);
+ expand.onclick=()=>{
+  const full=reel.classList.toggle('expanded');
+  expand.setAttribute('aria-label',full?'Collapse showreel':'Expand showreel');
+  all('header,footer,main>section:not(.hero),.pitch,.skip').forEach(el=>el.inert=full);
+  expand.focus({preventScroll:true});
+ };
+ const filters=all('[data-filter]'),cards=all('[data-video]'),more=$('#more');
+ let group='all',expanded=false,index=0,playlist=[];
+ function display(){
+  filters.forEach(b=>b.setAttribute('aria-pressed',String(group===b.dataset.filter)));
+  cards.forEach((c,i)=>c.hidden=group==='all'?(!expanded&&i>=10):group!==c.dataset.group);
+  more.hidden=group!=='all';
+  more.setAttribute('aria-expanded',String(expanded));
+  more.firstChild.textContent=expanded?'Show fewer ':'Show all 16 ';
+ }
+ filters.forEach(b=>b.onclick=()=>{group=b.dataset.filter;expanded=false;display()});
+ more.onclick=()=>{
+  expanded=!expanded;display();
+  if(expanded)cards[10].focus();else {$('#work').scrollIntoView();filters[0].focus({preventScroll:true})}
+ };
+ display();
+ function show(i){
+  index=(i+playlist.length)%playlist.length;
+  const card=playlist[index],name=card.querySelector('strong').textContent;
+  $('#title').textContent=name;
+  $('#similar').href='mailto:hello@hookdept.com?subject='+encodeURIComponent('Ad in the style of '+name)+'&body='+encodeURIComponent('Hi Seth,\n\nI liked the '+name+' concept.\nProduct link: \nPrice to show: \n');
+  video.poster=card.querySelector('img').src;
+  video.setAttribute('aria-label',name+' — independent concept ad');
+  video.src=card.dataset.video;
+  video.play().catch(()=>{});
+ }
+ cards.forEach(card=>card.onclick=()=>{
+  playlist=cards.filter(c=>group==='all'||c.dataset.group===group);
+  dialog.showModal();syncReel();show(playlist.indexOf(card));
+ });
+ $('#dismiss').onclick=()=>dialog.close();
+ $('#prev').onclick=()=>show(index-1);
+ $('#next').onclick=()=>show(index+1);
+ dialog.onclick=e=>{if(e.target===dialog){const r=dialog.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dialog.close()}};
+ dialog.onclose=()=>{video.pause();video.removeAttribute('src');video.load();syncReel()};
+ document.addEventListener('keydown',e=>{
+  if(dialog.open){
+   if(e.target!==video&&!e.altKey&&!e.metaKey&&!e.ctrlKey){
+    if(e.key==='ArrowRight')show(index+1);
+    if(e.key==='ArrowLeft')show(index-1);
+   }
+   return;
   }
-  if('IntersectionObserver' in window){
-    var ro=new IntersectionObserver(function(es){
-      es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); ro.unobserve(e.target); } });
-    },{threshold:.12});
-    [].forEach.call(document.querySelectorAll('.reveal'),function(el){ ro.observe(el); });
-  } else {
-    [].forEach.call(document.querySelectorAll('.reveal'),function(el){ el.classList.add('in'); });
+  if(e.key==='Escape'){
+   if(reel.classList.contains('expanded'))expand.click();
+   if(nav.classList.contains('open')){setMenu(false);menu.focus()}
   }
-  [].forEach.call(document.querySelectorAll('.wall-play'),function(btn){
-    btn.addEventListener('click',function(){
-      var card=btn.closest('.wall-card');
-      var st=btn.getAttribute('data-static');
-      if(st){
-        var a=document.createElement('a');
-        a.href=st; a.target='_blank'; a.rel='noopener'; a.className='wall-video-static';
-        var im=document.createElement('img'); im.src=st; im.alt='Full size static ad';
-        a.appendChild(im); card.classList.add('playing'); btn.replaceWith(a); return;
-      }
-      var v=document.createElement('video');
-      v.src=btn.getAttribute('data-video'); v.controls=true; v.autoplay=true; v.playsInline=true;
-      v.setAttribute('playsinline',''); v.className='wall-video';
-      card.classList.add('playing');
-      btn.replaceWith(v);
-      v.play().catch(function(){});
-    });
-  });
+ });
+ $('#copy').onclick=async()=>{
+  try{await navigator.clipboard.writeText('hello@hookdept.com');$('#notice').textContent='Email address copied.'}
+  catch{const r=document.createRange();r.selectNodeContents($('#copy'));const s=getSelection();s.removeAllRanges();s.addRange(r);$('#notice').textContent='Address selected. Use Copy to save it.'}
+ };
 })();
 </script>
 </body>

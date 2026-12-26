@@ -1,8 +1,8 @@
 {
-  "name": "Hook Dept.",
+  "name": "hookedept",
   "version": "1.0.0",
-  "updated": "2026-12-25",
-  "description": "The ad department for any company: vertical video, hooks, statics, cutdowns, crops and launch notes for any product in any market. One product link is the brief.",
+  "updated": "2026-12-26",
+  "description": "Independent video ad studio. Send a product link and price for a vertical ad with captions and voiceover.",
   "url": "https://hookdept.com/",
   "contact": "mailto:hello@hookdept.com",
   "capabilities": [
@@ -81,15 +81,15 @@
   "serviceArea": "Worldwide",
   "payment": "First pack invoiced after delivery, then seven-day terms.",
   "terms": "https://hookdept.com/terms.html",
-  "notes": "No paying client yet: no client logos or testimonials on the site. All examples are work samples made without the brands' involvement, and none of those brands have seen them.",
+  "notes": "Independent concepts, not client endorsements. Includes 3D animation and AI footage.",
   "languages": [
     "en"
   ],
   "workSample": {
-    "title": "Great product. Empty store? — Hook Dept. spec ad",
-    "duration": "PT15S",
-    "url": "https://hookdept.com/wall/pair-east-name.mp4",
-    "note": "Uncommissioned work sample. No client paid for it. Flagship example on the page."
+    "title": "hookedept showreel",
+    "url": "https://hookdept.com/wall/showreel.mp4",
+    "duration": "PT16S",
+    "note": "Silent, three-panel montage of all 16 independent concept ads."
   },
   "industries": [
     "consumer goods",
@@ -104,16 +104,22 @@
   ],
   "moreWorkSamples": [
     {
-      "title": "Every ad you need. Made to order. — Hook Dept. spec ad",
+      "title": "Tempo | Focus timer",
+      "url": "https://hookdept.com/wall/tempo.mp4",
+      "duration": "PT15S",
+      "note": "An original 3D concept ad for a desk timer."
+    },
+    {
+      "title": "Every ad you need. Made to order. — hookedept spec ad",
       "duration": "PT15S",
       "url": "https://hookdept.com/wall/edge-wall-shell.mp4",
-      "note": "Uncommissioned work sample. No client paid for it. Flagship example on the page."
+      "note": "Independent concept ad."
     },
     {
       "title": "Pick your pop, PIP citrus soda spec ad",
       "duration": "PT30S",
       "url": "https://hookdept.com/wall/pip-pop.mp4",
-      "note": "Uncommissioned work sample. Not endorsed by a brand, and no client paid for it."
+      "note": "Independent concept ad."
     }
   ]
 }

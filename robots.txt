@@ -1,4 +1,4 @@
-# Hook Dept. — robots.txt
+# hookedept — robots.txt
 # Everyone is welcome, including AI crawlers. The page is a public work sample.
 
 User-agent: *

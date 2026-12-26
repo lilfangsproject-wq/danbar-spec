@@ -1,4 +1,4 @@
-# Hook Dept.
+# hookedept
 
 > The ad department for any company: vertical video, written hooks, statics, carousels, cutdowns, crops,
 > launch notes. Any product, any market. One product link is the brief.
@@ -22,18 +22,27 @@
   is not invoiced.
 
 ## Work shown on the page
-Ten ads made with no client, no brief and no brand involvement. None of these brands have seen them and
-none paid for them.
-- Drinks: "Pick your pop." PIP soda, 30 s.
-- Gadgets: "Find it. Hear it." ORB finder, 15 s.
-- Apps: "Compare your rosters." SwingMate app, 30 s.
-- Sport: "One more." runner, 18 s.
-- Food and drink: "With a spoon?" Mori matcha whisk, 18 s.
-- Beauty: "Gloss, not glasses." Milky Pink lip gloss, 18 s.
-- Jewellery: "Green with envy." emerald ring, 40 s.
-- Tools: "Same head. Wrong length. Job stops." bolt layout plate, 9.6 s.
-- Fashion: "Sunflowers stitched in. Worn on the street." embroidered denim reel, 18 s.
-- Stills: t-shirt static with price and shop on the frame.
+
+16 independent concepts, not paid endorsements. Includes AI footage and 3D animation.
+
+Showreel: https://hookdept.com/wall/showreel.mp4
+
+- One More (Running shoes): https://hookdept.com/wall/one-more.mp4
+- PIP (Citrus soda): https://hookdept.com/wall/pip-pop.mp4
+- Orvane (Jewellery & luxury): https://hookdept.com/wall/orvane-ring.mp4
+- Cold Coffee (Pet care): https://hookdept.com/wall/snuffle-mat.mp4
+- Tempo (Focus timer): https://hookdept.com/wall/tempo.mp4
+- Mori (Matcha whisk): https://hookdept.com/wall/mori-whisk.mp4
+- Hadal (Dive watch): https://hookdept.com/wall/hadal-below.mp4
+- Milky Pink (Lip gloss): https://hookdept.com/wall/gloss-not-glasses.mp4
+- ORB (Bluetooth tracker): https://hookdept.com/wall/orb-find.mp4
+- First Light (Headlamp): https://hookdept.com/wall/lion-floor-board.mp4
+- SwingMate (Roster app): https://hookdept.com/wall/swingmate.mp4
+- The $7 Matcha (Café): https://hookdept.com/wall/fox-bar-harbor.mp4
+- A Seat in the Dark (Planetarium): https://hookdept.com/wall/lion-chain-start.mp4
+- The Long Way (4WD lighting): https://hookdept.com/wall/led-light-bar.mp4
+- 3 PM Again (Citrus soda): https://hookdept.com/wall/edge-wall-shell.mp4
+- Empty Store (Retail): https://hookdept.com/wall/pair-east-name.mp4
 
 ## Written briefs on the page
 Three products nobody hired the studio for. Each line is the opening that would be shot, written from the
@@ -42,14 +51,6 @@ number that decides whether the product works.
 - Hydraulic quick-couplers, $60-$140: hook "Same thread. Different pressure rating. One of them costs
   you a pump."
 - Brake bleeder kit, $89: hook "Two hours bleeding brakes with a mate. Four minutes on your own."
-
-## Market comparison stated on the page
-Published prices and quotes, read October 2026.
-- Buzzmybrand white label: $500 minimum, then $100-120 a video
-- FrameGen studio: $140-160 a video
-- Admiral Media studio: EUR 363-500 a video at 20 to 80 videos
-- UGC creator, regional rates: $150-300 a video, 1-2 weeks
-- Self-serve AI tool: $5-50, the buyer writes, checks and finishes it
 
 ## Payment and terms
 - First paid pack invoiced after delivery, seven days to pay. Nothing charged before the files land.
@@ -71,4 +72,4 @@ Published prices and quotes, read October 2026.
 - Home: https://hookdept.com/
 - Terms: https://hookdept.com/terms.html
 - Source repository: https://github.com/lilfangsproject-wq/danbar-spec
-- Get your ad: https://github.com/lilfangsproject-wq/danbar-spec/issues/new?title=Ad%20request
+- Request an ad: mailto:hello@hookdept.com

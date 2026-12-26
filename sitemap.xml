@@ -8,14 +8,28 @@
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <image:image>
-      <image:loc>https://hookdept.com/wall/pair-east-name.jpg</image:loc>
-      <image:title>Great product. Empty store? — Hook Dept. spec ad</image:title>
+      <image:loc>https://hookdept.com/wall/showreel.jpg</image:loc>
+      <image:title>hookedept showreel</image:title>
     </image:image>
     <video:video>
-      <video:thumbnail_loc>https://hookdept.com/wall/pair-east-name.jpg</video:thumbnail_loc>
-      <video:title>Great product. Empty store? — Hook Dept. spec ad</video:title>
-      <video:description>Fifteen second vertical spec ad for Hook Dept. A dark shop with a quiet till, a phone showing hookdept.com, then a rush of customers. Uncommissioned work sample.</video:description>
-      <video:content_loc>https://hookdept.com/wall/pair-east-name.mp4</video:content_loc>
+      <video:thumbnail_loc>https://hookdept.com/wall/showreel.jpg</video:thumbnail_loc>
+      <video:title>hookedept showreel</video:title>
+      <video:description>Silent, three-panel montage of all 16 independent concept ads.</video:description>
+      <video:content_loc>https://hookdept.com/wall/showreel.mp4</video:content_loc>
+      <video:duration>16</video:duration>
+      <video:publication_date>2026-12-26</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:live>no</video:live>
+    </video:video>
+    <image:image>
+      <image:loc>https://hookdept.com/wall/tempo.jpg</image:loc>
+      <image:title>Tempo | Focus timer</image:title>
+    </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://hookdept.com/wall/tempo.jpg</video:thumbnail_loc>
+      <video:title>Tempo | Focus timer</video:title>
+      <video:description>An original 3D concept ad for a desk timer.</video:description>
+      <video:content_loc>https://hookdept.com/wall/tempo.mp4</video:content_loc>
       <video:duration>15</video:duration>
       <video:publication_date>2026-12-26</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
@@ -23,12 +37,12 @@
     </video:video>
     <image:image>
       <image:loc>https://hookdept.com/wall/edge-wall-shell.jpg</image:loc>
-      <image:title>Hook Dept. — every ad you need, made to order spec ad</image:title>
+      <image:title>hookedept — every ad you need, made to order spec ad</image:title>
     </image:image>
     <video:video>
       <video:thumbnail_loc>https://hookdept.com/wall/edge-wall-shell.jpg</video:thumbnail_loc>
-      <video:title>Every ad you need. Made to order. — Hook Dept. spec ad</video:title>
-      <video:description>Fifteen second vertical spec ad for Hook Dept. A late-night scroll, a soda can with a clock face, three products and an end card. Uncommissioned work sample.</video:description>
+      <video:title>Every ad you need. Made to order. — hookedept spec ad</video:title>
+      <video:description>Fifteen second vertical spec ad for hookedept A late-night scroll, a soda can with a clock face, three products and an end card. Uncommissioned work sample.</video:description>
       <video:content_loc>https://hookdept.com/wall/edge-wall-shell.mp4</video:content_loc>
       <video:duration>15</video:duration>
       <video:publication_date>2026-12-26</video:publication_date>
@@ -52,7 +66,7 @@
   </url>
   <url>
     <loc>https://hookdept.com/terms.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.4</priority>
   </url>
