@@ -1,7 +1,7 @@
 {
   "name": "hookedept",
   "version": "1.0.0",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "description": "Independent video ad studio. Send a product link and price for a vertical ad with captions and voiceover.",
   "url": "https://hookdept.com/",
   "contact": "mailto:hello@hookdept.com",
@@ -87,9 +87,9 @@
   ],
   "workSample": {
     "title": "hookedept showreel",
-    "url": "https://hookdept.com/wall/showreel.mp4",
+    "url": "https://hookdept.com/wall/showreel-curated-20261227.mp4",
     "duration": "PT16S",
-    "note": "Silent, three-panel montage of all 16 independent concept ads."
+    "note": "Silent, three-panel montage of six selected independent concept ads."
   },
   "industries": [
     "consumer goods",
@@ -104,22 +104,40 @@
   ],
   "moreWorkSamples": [
     {
+      "title": "One More Sip | Dog water bottle",
+      "url": "https://hookdept.com/wall/dog-water-one-more-sip.mp4",
+      "duration": "PT15S",
+      "note": "Pet accessory concept, showing a portable water bottle in use."
+    },
+    {
+      "title": "The Long Way | 4WD lighting",
+      "url": "https://hookdept.com/wall/led-light-bar.mp4",
+      "duration": "PT15S",
+      "note": "Independent concept ad for LED light bars."
+    },
+    {
+      "title": "PIP | Citrus soda",
+      "url": "https://hookdept.com/wall/pip-pop.mp4",
+      "duration": "PT30S",
+      "note": "Uncommissioned concept ad for fictional citrus soda."
+    },
+    {
+      "title": "Milky Pink | Lip gloss",
+      "url": "https://hookdept.com/wall/gloss-not-glasses.mp4",
+      "duration": "PT18S",
+      "note": "Independent lip gloss concept ad."
+    },
+    {
       "title": "Tempo | Focus timer",
       "url": "https://hookdept.com/wall/tempo.mp4",
       "duration": "PT15S",
-      "note": "An original 3D concept ad for a desk timer."
+      "note": "An original 3D concept for a desk timer."
     },
     {
-      "title": "Every ad you need. Made to order. — hookedept spec ad",
-      "duration": "PT15S",
-      "url": "https://hookdept.com/wall/edge-wall-shell.mp4",
-      "note": "Independent concept ad."
-    },
-    {
-      "title": "Pick your pop, PIP citrus soda spec ad",
-      "duration": "PT30S",
-      "url": "https://hookdept.com/wall/pip-pop.mp4",
-      "note": "Independent concept ad."
+      "title": "Hadal | Dive watch",
+      "url": "https://hookdept.com/wall/hadal-below.mp4",
+      "duration": "PT18S",
+      "note": "Independent premium watch concept ad."
     }
   ]
 }

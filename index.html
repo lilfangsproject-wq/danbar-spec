@@ -15,16 +15,17 @@
 <meta property="og:title" content="hookedept | Product video ads in 48 hours">
 <meta property="og:description" content="Send a product link and price. Get a vertical video ad with captions and voiceover in 48 hours for US$79. Watch the hookedept showreel.">
 <meta property="og:url" content="https://hookdept.com/">
-<meta property="og:image" content="https://hookdept.com/wall/showreel.jpg">
+<meta property="og:image" content="https://hookdept.com/wall/showreel-curated-20261227.jpg">
 <meta property="og:image:width" content="1152">
 <meta property="og:image:height" content="768">
-<meta property="og:image:alt" content="Three ad concepts: citrus soda, a dive watch and lip gloss.">
+<meta property="og:image:alt" content="Selected independent product ad concepts.">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://hookdept.com/wall/showreel.jpg">
-<meta name="twitter:image:alt" content="Three ad concepts: citrus soda, a dive watch and lip gloss.">
+<meta name="twitter:image" content="https://hookdept.com/wall/showreel-curated-20261227.jpg">
+<meta name="twitter:image:alt" content="Selected independent product ad concepts.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230a0a0b'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='19' fill='%231fe3c1' text-anchor='middle'%3EH%3C/text%3E%3C/svg%3E">
 <link rel="preload" href="assets/fonts/anton-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="wall/showreel-curated-20261227.jpg" as="image" fetchpriority="high">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -105,7 +106,7 @@ button,a,summary{transition:color .2s,border-color .2s,background-color .2s}
 .wrap{width:min(100% - 2 * var(--edge),1480px);margin-inline:auto}
 .skip{position:absolute;top:-100px;left:10px;padding:10px;color:var(--ink);background:var(--mint);z-index:5}
 .skip:focus{top:10px}
-header,footer,nav,.actions,.btn,.brand,.control,.shelf,.filters,.below,.viewerTop,.viewerBottom,summary,footer div{display:flex;align-items:center}
+header,footer,nav,.actions,.btn,.brand,.control,.shelf,.below,.viewerTop,.viewerBottom,summary,footer div{display:flex;align-items:center}
 header{position:relative;height:94px;justify-content:space-between;border-bottom:1px solid var(--rule);z-index:3}
 .brand{font:800 33px/.98 Bricolage,Archivo,sans-serif;letter-spacing:-.04em;gap:5px}
 .brand svg{width:39px;fill:var(--mint);margin-top:4px}
@@ -116,7 +117,7 @@ nav a:hover,footer a:hover,.actions>a[href='#work']:hover,.viewerBottom a:hover,
 .btn:hover{background:#85f9e6;color:var(--ink)}
 .btn .i{stroke-width:2.45}
 .btn.outline{border:1px solid #535356;background:transparent;color:var(--paper);padding:0 21px;min-height:46px;font-size:15px;gap:16px}
-.btn.outline:hover,.filters button:hover{border-color:var(--paper);color:var(--paper)}
+.btn.outline:hover{border-color:var(--paper);color:var(--paper)}
 .hero{display:grid;grid-template-columns:42fr 53fr;gap:5%;align-items:center;padding-block:clamp(58px,5.15vw,91px)}
 h1,h2,h3,p{margin:0}
 h1,#start h2{font:400 clamp(70px,7.18vw,119px)/1.015 Anton,Impact,sans-serif;letter-spacing:-.022em;text-transform:uppercase}
@@ -126,7 +127,7 @@ p{color:var(--sub);line-height:1.52;text-wrap:pretty}
 .pitch strong{color:var(--paper);white-space:nowrap;font-weight:700}
 .actions{gap:32px}
 .actions>a:not(.btn),#copy,.viewerBottom a{font-weight:610;display:inline-flex;align-items:center;gap:10px;min-height:44px}
-.reel{position:relative;isolation:isolate;overflow:hidden;border-radius:calc(var(--round) + 5px);background:var(--ink-2);aspect-ratio:3/2}
+.reel{position:relative;isolation:isolate;overflow:hidden;border-radius:calc(var(--round) + 5px);background:var(--ink-2) url(wall/showreel-curated-20261227.jpg) center/cover no-repeat;aspect-ratio:3/2}
 .reel video{width:100%;height:100%;display:block;object-fit:contain;cursor:pointer}
 .control{position:absolute;bottom:0;inset-inline:0;gap:14px;padding:54px 18px 14px;background:linear-gradient(transparent,rgba(0,0,0,.85));font-size:15px;font-weight:620;color:#fff}
 .control button,.viewerTop button,.viewerBottom button,#menu{display:grid;place-items:center;width:44px;height:44px;flex:none;font-size:20px}
@@ -146,12 +147,10 @@ body:has(.expanded),body:has(dialog[open]){overflow:hidden}
 h2{font-size:clamp(40px,3.72vw,62px);line-height:1.06;font-weight:700;letter-spacing:-.04em}
 .shelf,.below,summary,.viewerTop,.viewerBottom{justify-content:space-between;gap:20px}
 .shelf{margin-bottom:30px}
-.filters{gap:8px;flex-wrap:wrap}
-.filters button{border:1px solid #39393c;color:var(--sub);border-radius:50px;padding:0 17px;min-height:39px;font-size:14px;font-weight:560}
-.filters button[aria-pressed=true]{color:var(--ink);background:var(--paper);border-color:var(--paper)}
-.wall{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:32px var(--gap)}
+.shelf,.wall,.below{max-width:1020px;margin-inline:auto}
+.wall{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px var(--gap)}
 .card{display:block;min-width:0;align-self:start;text-align:left;border-radius:var(--round);position:relative}
-.art{display:block;position:relative;aspect-ratio:2/3;background:var(--ink-2);border-radius:var(--round);overflow:hidden}
+.art{display:block;position:relative;aspect-ratio:9/16;background:var(--ink-2);border-radius:var(--round);overflow:hidden}
 .art img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s var(--curve)}
 .card strong{display:block;font-size:19px;line-height:1.15;margin:15px 0 3px;font-weight:660;letter-spacing:-.02em}
 .card>span:last-child{font-size:14px;color:var(--grey)}
@@ -161,7 +160,6 @@ h2{font-size:clamp(40px,3.72vw,62px);line-height:1.06;font-weight:700;letter-spa
 @media(hover:hover){.card:hover img{transform:scale(1.045)}.card:hover .playDot{background:var(--mint);color:var(--ink)}}
 .below{margin-top:40px}
 .below p{font-size:14px;color:var(--grey);max-width:56ch}
-#more[aria-expanded=true] svg{transform:rotate(45deg)}
 .split{display:grid;grid-template-columns:33% 1fr;gap:8%;padding:76px 0}
 .split p{max-width:62ch;margin-top:12px;font-weight:425;font-size:17px}
 .split p a,#rate>div:first-child a{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px}
@@ -201,19 +199,17 @@ dialog video{display:block;width:100%;height:min(72dvh,calc(96dvh - 116px),167vw
 .viewerTop,.viewerBottom{padding:5px 10px 5px 18px;gap:6px}
 .viewerTop small{font:500 11px var(--mono);color:var(--sub);margin-left:auto}
 .viewerTop strong{line-height:1.15}
+.viewerTop .close{display:block!important}
 .viewerBottom{padding:6px 8px;color:var(--mint);font-size:15px}
 .viewerBottom button{color:white}
 @media(max-width:1100px){
- .wall{grid-template-columns:repeat(4,minmax(0,1fr))}
  .hero{gap:4%;grid-template-columns:44fr 52fr}
  .pitch p{margin:21px 0 25px}
- .filters button{padding:0 13px}
  .split{grid-template-columns:30% 1fr;gap:5%}
  .control{gap:9px;padding-inline:12px}
 }
 @media(max-width:950px){
  .shelf{align-items:flex-start;flex-direction:column}
- .wall{grid-template-columns:repeat(3,minmax(0,1fr))}
  header{height:80px}
  .brand{font-size:27px}
  .brand svg{width:30px}
@@ -256,8 +252,6 @@ dialog video{display:block;width:100%;height:min(72dvh,calc(96dvh - 116px),167vw
  h1{font-size:17.65vw}
  h2{font-size:37px}
  .shelf{gap:18px;margin-bottom:22px}
- .filters{gap:7px}
- .filters button{font-size:13px;min-height:36px;padding:0 13px}
  .control{padding:26px 5px 6px 12px;gap:8px;font-size:13px}
  .control button:first-child{width:36px;height:36px;font-size:14px}
  .clock{font-size:11px}
@@ -317,7 +311,7 @@ dialog video{display:block;width:100%;height:min(72dvh,calc(96dvh - 116px),167vw
   <div class="actions"><a class="btn" href="mailto:hello@hookdept.com?subject=Ad%20request%3A%20a%20video%20ad&amp;body=Hi%20Seth%2C%0A%0AI%E2%80%99m%20interested%20in%20a%20video%20ad.%0A%0AProduct%20link%3A%20%0APrice%20to%20show%3A%20%0AWhat%20I%E2%80%99d%20like%20to%20highlight%3A%20%0A">Get my ad <svg class="i arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="#work">See the work <svg class="i down" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v17m-7-7 7 7 7-7"/></svg></a></div>
  </div>
  <div class="reel" id="reel" role="group" aria-label="Studio showreel">
-  <video id="heroVid" src="wall/showreel.mp4" poster="wall/showreel.jpg" width="1152" height="768" muted loop playsinline preload="none" aria-label="Silent montage of product ads, including soda, cosmetics, watches, pets, technology and a focus timer. Full ads below."></video>
+  <video id="heroVid" src="wall/showreel-curated-20261227.mp4" poster="wall/showreel-curated-20261227.jpg" width="1152" height="768" muted loop playsinline preload="none" aria-label="Silent montage of six independent product ad concepts. Full ads below."></video>
   <div class="control">
    <button id="heroToggle" aria-label="Play showreel"><svg class="i play" aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 3 21 12 6 21z"/></svg><svg class="i pause" aria-hidden="true" viewBox="0 0 24 24"><path stroke-width="4.5" d="M7.5 4v16m9-16v16"/></svg></button>
    <span>Showreel</span>
@@ -329,59 +323,30 @@ dialog video{display:block;width:100%;height:min(72dvh,calc(96dvh - 116px),167vw
  </div>
 </section>
 <section class="wrap line" id="work">
- <div class="shelf"><h2>The work</h2><div class="filters" role="group" aria-label="Filter by category"><button type="button" data-filter="all" aria-pressed="true">All</button><button type="button" data-filter="product" aria-pressed="false">Products</button><button type="button" data-filter="food" aria-pressed="false">Food & drink</button><button type="button" data-filter="life" aria-pressed="false">Lifestyle</button><button type="button" data-filter="tech" aria-pressed="false">Tech & apps</button><button type="button" data-filter="places" aria-pressed="false">Experiences</button></div></div>
- <div class="wall" id="samples"><button class="card" data-video="wall/one-more.mp4" data-group="life" aria-label="Play One More, Running shoes, 18 seconds">
- <span class="art"><img src="wall/one-more.jpg" loading="lazy" width="720" height="1280" alt=""><span class="playDot"><svg class="i play" aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 3 21 12 6 21z"/></svg></span><span class="runtime">0:18</span></span>
- <strong>One More</strong><span>Running shoes</span></button>
-<button class="card" data-video="wall/pip-pop.mp4" data-group="food" aria-label="Play PIP, Citrus soda, 30 seconds">
- <span class="art"><img src="wall/pip-pop.jpg" loading="lazy" width="720" height="1280" alt=""><span class="playDot"><svg class="i play" aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 3 21 12 6 21z"/></svg></span><span class="runtime">0:30</span></span>
- <strong>PIP</strong><span>Citrus soda</span></button>
-<button class="card" data-video="wall/orvane-ring.mp4" data-group="product" aria-label="Play Orvane, Jewellery & luxury, 40 seconds">
- <span class="art"><img src="wall/orvane-ring.jpg" loading="lazy" width="720" height="1280" alt=""><span class="playDot"><svg class="i play" aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 3 21 12 6 21z"/></svg></span><span class="runtime">0:40</span></span>
- <strong>Orvane</strong><span>Jewellery & luxury</span></button>
-<button class="card" data-video="wall/snuffle-mat.mp4" data-group="product" aria-label="Play Cold Coffee, Pet care, 15 seconds">
- <span class="art"><img src="wall/snuffle-mat.jpg" loading="lazy" width="720" height="1280" alt=""><span class="playDot"><svg class="i play" aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 3 21 12 6 21z"/></svg></span><span class="runtime">0:15</span></span>
- <strong>Cold Coffee</strong><span>Pet care</span></button>
-<button class="card" data-video="wall/tempo.mp4" data-group="product" aria-label="Play Tempo, Focus timer, 15 seconds">
- <span class="art"><img src="wall/tempo.jpg" loading="lazy" width="720" height="1280" alt=""><span class="playDot"><svg class="i play" aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 3 21 12 6 21z"/></svg></span><span class="runtime">0:15</span></span>
- <strong>Tempo</strong><span>Focus timer</span></button>
-<button class="card" data-video="wall/mori-whisk.mp4" data-group="food" aria-label="Play Mori, Matcha whisk, 18 seconds">
- <span class="art"><img src="wall/mori-whisk.jpg" loading="lazy" width="720" height="1280" alt=""><span class="playDot"><svg class="i play" aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 3 21 12 6 21z"/></svg></span><span class="runtime">0:18</span></span>
- <strong>Mori</strong><span>Matcha whisk</span></button>
-<button class="card" data-video="wall/hadal-below.mp4" data-group="product" aria-label="Play Hadal, Dive watch, 18 seconds">
- <span class="art"><img src="wall/hadal-below.jpg" loading="lazy" width="720" height="1280" alt=""><span class="playDot"><svg class="i play" aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 3 21 12 6 21z"/></svg></span><span class="runtime">0:18</span></span>
- <strong>Hadal</strong><span>Dive watch</span></button>
-<button class="card" data-video="wall/gloss-not-glasses.mp4" data-group="life" aria-label="Play Milky Pink, Lip gloss, 18 seconds">
- <span class="art"><img src="wall/gloss-not-glasses.jpg" loading="lazy" width="720" height="1280" alt=""><span class="playDot"><svg class="i play" aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 3 21 12 6 21z"/></svg></span><span class="runtime">0:18</span></span>
- <strong>Milky Pink</strong><span>Lip gloss</span></button>
-<button class="card" data-video="wall/orb-find.mp4" data-group="tech" aria-label="Play ORB, Bluetooth tracker, 15 seconds">
- <span class="art"><img src="wall/orb-find.jpg" loading="lazy" width="720" height="1280" alt=""><span class="playDot"><svg class="i play" aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 3 21 12 6 21z"/></svg></span><span class="runtime">0:15</span></span>
- <strong>ORB</strong><span>Bluetooth tracker</span></button>
-<button class="card" data-video="wall/lion-floor-board.mp4" data-group="life" aria-label="Play First Light, Headlamp, 15 seconds">
- <span class="art"><img src="wall/lion-floor-board.jpg" loading="lazy" width="720" height="1280" alt=""><span class="playDot"><svg class="i play" aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 3 21 12 6 21z"/></svg></span><span class="runtime">0:15</span></span>
- <strong>First Light</strong><span>Headlamp</span></button>
-<button class="card" data-video="wall/swingmate.mp4" data-group="tech" aria-label="Play SwingMate, Roster app, 30 seconds">
- <span class="art"><img src="wall/swingmate.jpg" loading="lazy" width="720" height="1280" alt=""><span class="playDot"><svg class="i play" aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 3 21 12 6 21z"/></svg></span><span class="runtime">0:30</span></span>
- <strong>SwingMate</strong><span>Roster app</span></button>
-<button class="card" data-video="wall/fox-bar-harbor.mp4" data-group="food" aria-label="Play The $7 Matcha, Café, 22 seconds">
- <span class="art"><img src="wall/fox-bar-harbor.jpg" loading="lazy" width="720" height="1280" alt=""><span class="playDot"><svg class="i play" aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 3 21 12 6 21z"/></svg></span><span class="runtime">0:22</span></span>
- <strong>The $7 Matcha</strong><span>Café</span></button>
-<button class="card" data-video="wall/lion-chain-start.mp4" data-group="places" aria-label="Play A Seat in the Dark, Planetarium, 13 seconds">
- <span class="art"><img src="wall/lion-chain-start.jpg" loading="lazy" width="720" height="1280" alt=""><span class="playDot"><svg class="i play" aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 3 21 12 6 21z"/></svg></span><span class="runtime">0:13</span></span>
- <strong>A Seat in the Dark</strong><span>Planetarium</span></button>
-<button class="card" data-video="wall/led-light-bar.mp4" data-group="tech" aria-label="Play The Long Way, 4WD lighting, 15 seconds">
- <span class="art"><img src="wall/led-light-bar.jpg" loading="lazy" width="720" height="1280" alt=""><span class="playDot"><svg class="i play" aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 3 21 12 6 21z"/></svg></span><span class="runtime">0:15</span></span>
+ <div class="shelf"><h2>The work</h2></div>
+ <div class="wall" id="samples">
+<button type="button" class="card" data-video="wall/dog-water-one-more-sip.mp4" aria-label="Play One More Sip, Dog water bottle, 15 seconds">
+ <span class="art"><img src="wall/dog-water-one-more-sip.jpg" loading="lazy" decoding="async" width="720" height="1280" alt=""><span class="playDot"><svg class="i play" aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 3 21 12 6 21z"/></svg></span><span class="runtime">0:15</span></span>
+ <strong>One More Sip</strong><span>Dog water bottle</span></button>
+<button type="button" class="card" data-video="wall/led-light-bar.mp4" aria-label="Play The Long Way, 4WD lighting, 15 seconds">
+ <span class="art"><img src="wall/led-light-bar.jpg" loading="lazy" decoding="async" width="720" height="1280" alt=""><span class="playDot"><svg class="i play" aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 3 21 12 6 21z"/></svg></span><span class="runtime">0:15</span></span>
  <strong>The Long Way</strong><span>4WD lighting</span></button>
-<button class="card" data-video="wall/edge-wall-shell.mp4" data-group="food" aria-label="Play 3 PM Again, Citrus soda, 15 seconds">
- <span class="art"><img src="wall/edge-wall-shell.jpg" loading="lazy" width="720" height="1280" alt=""><span class="playDot"><svg class="i play" aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 3 21 12 6 21z"/></svg></span><span class="runtime">0:15</span></span>
- <strong>3 PM Again</strong><span>Citrus soda</span></button>
-<button class="card" data-video="wall/pair-east-name.mp4" data-group="places" aria-label="Play Empty Store, Retail, 15 seconds">
- <span class="art"><img src="wall/pair-east-name.jpg" loading="lazy" width="720" height="1280" alt=""><span class="playDot"><svg class="i play" aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 3 21 12 6 21z"/></svg></span><span class="runtime">0:15</span></span>
- <strong>Empty Store</strong><span>Retail</span></button>
-</div>
+<button type="button" class="card" data-video="wall/pip-pop.mp4" aria-label="Play PIP, Citrus soda, 30 seconds">
+ <span class="art"><img src="wall/pip-pop.jpg" loading="lazy" decoding="async" width="720" height="1280" alt=""><span class="playDot"><svg class="i play" aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 3 21 12 6 21z"/></svg></span><span class="runtime">0:30</span></span>
+ <strong>PIP</strong><span>Citrus soda</span></button>
+<button type="button" class="card" data-video="wall/gloss-not-glasses.mp4" aria-label="Play Milky Pink, Lip gloss, 18 seconds">
+ <span class="art"><img src="wall/gloss-not-glasses.jpg" loading="lazy" decoding="async" width="720" height="1280" alt=""><span class="playDot"><svg class="i play" aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 3 21 12 6 21z"/></svg></span><span class="runtime">0:18</span></span>
+ <strong>Milky Pink</strong><span>Lip gloss</span></button>
+<button type="button" class="card" data-video="wall/tempo.mp4" aria-label="Play Tempo, Focus timer, 15 seconds">
+ <span class="art"><img src="wall/tempo.jpg" loading="lazy" decoding="async" width="720" height="1280" alt=""><span class="playDot"><svg class="i play" aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 3 21 12 6 21z"/></svg></span><span class="runtime">0:15</span></span>
+ <strong>Tempo</strong><span>Focus timer</span></button>
+<button type="button" class="card" data-video="wall/hadal-below.mp4" aria-label="Play Hadal, Dive watch, 18 seconds">
+ <span class="art"><img src="wall/hadal-below.jpg" loading="lazy" decoding="async" width="720" height="1280" alt=""><span class="playDot"><svg class="i play" aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 3 21 12 6 21z"/></svg></span><span class="runtime">0:18</span></span>
+ <strong>Hadal</strong><span>Dive watch</span></button>
+ </div>
  <div class="below">
   <p>Independent concepts using 3D animation and AI footage. No brand commissioned or endorsed these ads.</p>
-  <button id="more" aria-controls="samples" class="btn outline" aria-expanded="false">Show all 16 <svg class="i plus" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></svg></button>
+  <a class="btn outline" href="mailto:hello@hookdept.com?subject=Ad%20request%3A%20a%20video%20ad&amp;body=Hi%20Seth%2C%0A%0AI%E2%80%99m%20interested%20in%20a%20video%20ad.%0A%0AProduct%20link%3A%20%0APrice%20to%20show%3A%20%0AWhat%20I%E2%80%99d%20like%20to%20highlight%3A%20%0A">Request an ad <svg class="i arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
  </div>
 </section>
 <section class="wrap line split" id="how">
@@ -412,7 +377,7 @@ dialog video{display:block;width:100%;height:min(72dvh,calc(96dvh - 116px),167vw
  <span id="notice" role="status"></span>
 </section>
 </main>
-<footer class="wrap line"><a class="brand" href="#top" aria-label="hookedept home"><svg viewBox="0 0 42 32" aria-hidden="true"><path d="M0 2h11l10 14-10 14H0l10-14zm16 0h11l10 14-10 14H16l10-14z"/></svg>hookedept</a><span>Perth, Australia</span><div><a href="terms.html">Terms</a><a href="https://www.tiktok.com/@hookdept">TikTok</a><a href="https://github.com/lilfangsproject-wq/danbar-spec">Source</a><a href="https://github.com/lilfangsproject-wq/danbar-spec/issues/new?title=Ad%20request&amp;body=Product%20URL%3A%0APrice%20to%20show%3A%0AWhat%20I%20want%20back%3A%0AWho%20to%20reply%20to%3A">Public GitHub request</a></div></footer>
+<footer class="wrap line"><a class="brand" href="#top" aria-label="hookedept home"><svg viewBox="0 0 42 32" aria-hidden="true"><path d="M0 2h11l10 14-10 14H0l10-14zm16 0h11l10 14-10 14H16l10-14z"/></svg>hookedept</a><span>Perth, Australia</span><div><a href="terms.html">Terms</a><a href="https://www.tiktok.com/@hookdept">TikTok</a></div></footer>
 <dialog aria-labelledby="title">
  <div class="viewerTop"><strong id="title"></strong><small>Concept ad</small><button aria-label="Close video" id="dismiss"><svg class="i close" aria-hidden="true" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></svg></button></div>
  <video playsinline controls preload="none"></video>
@@ -458,45 +423,34 @@ dialog video{display:block;width:100%;height:min(72dvh,calc(96dvh - 116px),167vw
   all('header,footer,main>section:not(.hero),.pitch,.skip').forEach(el=>el.inert=full);
   expand.focus({preventScroll:true});
  };
- const filters=all('[data-filter]'),cards=all('[data-video]'),more=$('#more');
- let group='all',expanded=false,index=0,playlist=[];
- function display(){
-  filters.forEach(b=>b.setAttribute('aria-pressed',String(group===b.dataset.filter)));
-  cards.forEach((c,i)=>c.hidden=group==='all'?(!expanded&&i>=10):group!==c.dataset.group);
-  more.hidden=group!=='all';
-  more.setAttribute('aria-expanded',String(expanded));
-  more.firstChild.textContent=expanded?'Show fewer ':'Show all 16 ';
- }
- filters.forEach(b=>b.onclick=()=>{group=b.dataset.filter;expanded=false;display()});
- more.onclick=()=>{
-  expanded=!expanded;display();
-  if(expanded)cards[10].focus();else {$('#work').scrollIntoView();filters[0].focus({preventScroll:true})}
- };
- display();
+ const playlist=all('#samples .card');
+ let index=0,opener=null;
  function show(i){
   index=(i+playlist.length)%playlist.length;
   const card=playlist[index],name=card.querySelector('strong').textContent;
   $('#title').textContent=name;
   $('#similar').href='mailto:hello@hookdept.com?subject='+encodeURIComponent('Ad in the style of '+name)+'&body='+encodeURIComponent('Hi Seth,\n\nI liked the '+name+' concept.\nProduct link: \nPrice to show: \n');
+  video.pause();
   video.poster=card.querySelector('img').src;
   video.setAttribute('aria-label',name+' — independent concept ad');
   video.src=card.dataset.video;
   video.play().catch(()=>{});
  }
- cards.forEach(card=>card.onclick=()=>{
-  playlist=cards.filter(c=>group==='all'||c.dataset.group===group);
-  dialog.showModal();syncReel();show(playlist.indexOf(card));
+ playlist.forEach((card,i)=>card.onclick=()=>{
+  opener=card;
+  dialog.showModal();syncReel();show(i);
+  $('#dismiss').focus({preventScroll:true});
  });
  $('#dismiss').onclick=()=>dialog.close();
  $('#prev').onclick=()=>show(index-1);
  $('#next').onclick=()=>show(index+1);
  dialog.onclick=e=>{if(e.target===dialog){const r=dialog.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dialog.close()}};
- dialog.onclose=()=>{video.pause();video.removeAttribute('src');video.load();syncReel()};
+ dialog.onclose=()=>{video.pause();video.removeAttribute('src');video.removeAttribute('poster');video.load();syncReel();opener?.focus({preventScroll:true});opener=null};
  document.addEventListener('keydown',e=>{
   if(dialog.open){
    if(e.target!==video&&!e.altKey&&!e.metaKey&&!e.ctrlKey){
-    if(e.key==='ArrowRight')show(index+1);
-    if(e.key==='ArrowLeft')show(index-1);
+    if(e.key==='ArrowRight'){e.preventDefault();show(index+1)}
+    if(e.key==='ArrowLeft'){e.preventDefault();show(index-1)}
    }
    return;
   }

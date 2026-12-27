@@ -4,20 +4,74 @@
         xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://hookdept.com/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <image:image>
-      <image:loc>https://hookdept.com/wall/showreel.jpg</image:loc>
+      <image:loc>https://hookdept.com/wall/showreel-curated-20261227.jpg</image:loc>
       <image:title>hookedept showreel</image:title>
     </image:image>
     <video:video>
-      <video:thumbnail_loc>https://hookdept.com/wall/showreel.jpg</video:thumbnail_loc>
+      <video:thumbnail_loc>https://hookdept.com/wall/showreel-curated-20261227.jpg</video:thumbnail_loc>
       <video:title>hookedept showreel</video:title>
-      <video:description>Silent, three-panel montage of all 16 independent concept ads.</video:description>
-      <video:content_loc>https://hookdept.com/wall/showreel.mp4</video:content_loc>
+      <video:description>Silent, three-panel montage of six selected independent concept ads.</video:description>
+      <video:content_loc>https://hookdept.com/wall/showreel-curated-20261227.mp4</video:content_loc>
       <video:duration>16</video:duration>
-      <video:publication_date>2026-12-26</video:publication_date>
+      <video:publication_date>2026-12-27</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:live>no</video:live>
+    </video:video>
+    <image:image>
+      <image:loc>https://hookdept.com/wall/dog-water-one-more-sip.jpg</image:loc>
+      <image:title>One More Sip | Dog water bottle</image:title>
+    </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://hookdept.com/wall/dog-water-one-more-sip.jpg</video:thumbnail_loc>
+      <video:title>One More Sip | Dog water bottle</video:title>
+      <video:description>Pet accessory concept, showing a portable water bottle in use.</video:description>
+      <video:content_loc>https://hookdept.com/wall/dog-water-one-more-sip.mp4</video:content_loc>
+      <video:duration>15</video:duration>
+      <video:publication_date>2026-12-27</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:live>no</video:live>
+    </video:video>
+    <image:image>
+      <image:loc>https://hookdept.com/wall/led-light-bar.jpg</image:loc>
+      <image:title>The Long Way | 4WD lighting</image:title>
+    </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://hookdept.com/wall/led-light-bar.jpg</video:thumbnail_loc>
+      <video:title>The Long Way | 4WD lighting</video:title>
+      <video:description>Independent concept ad for LED light bars.</video:description>
+      <video:content_loc>https://hookdept.com/wall/led-light-bar.mp4</video:content_loc>
+      <video:duration>15</video:duration>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:live>no</video:live>
+    </video:video>
+    <image:image>
+      <image:loc>https://hookdept.com/wall/pip-pop.jpg</image:loc>
+      <image:title>PIP | Citrus soda</image:title>
+    </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://hookdept.com/wall/pip-pop.jpg</video:thumbnail_loc>
+      <video:title>PIP | Citrus soda</video:title>
+      <video:description>Uncommissioned concept ad for fictional citrus soda.</video:description>
+      <video:content_loc>https://hookdept.com/wall/pip-pop.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-25</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:live>no</video:live>
+    </video:video>
+    <image:image>
+      <image:loc>https://hookdept.com/wall/gloss-not-glasses.jpg</image:loc>
+      <image:title>Milky Pink | Lip gloss</image:title>
+    </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://hookdept.com/wall/gloss-not-glasses.jpg</video:thumbnail_loc>
+      <video:title>Milky Pink | Lip gloss</video:title>
+      <video:description>Independent lip gloss concept ad.</video:description>
+      <video:content_loc>https://hookdept.com/wall/gloss-not-glasses.mp4</video:content_loc>
+      <video:duration>18</video:duration>
       <video:family_friendly>yes</video:family_friendly>
       <video:live>no</video:live>
     </video:video>
@@ -28,7 +82,7 @@
     <video:video>
       <video:thumbnail_loc>https://hookdept.com/wall/tempo.jpg</video:thumbnail_loc>
       <video:title>Tempo | Focus timer</video:title>
-      <video:description>An original 3D concept ad for a desk timer.</video:description>
+      <video:description>An original 3D concept for a desk timer.</video:description>
       <video:content_loc>https://hookdept.com/wall/tempo.mp4</video:content_loc>
       <video:duration>15</video:duration>
       <video:publication_date>2026-12-26</video:publication_date>
@@ -36,30 +90,15 @@
       <video:live>no</video:live>
     </video:video>
     <image:image>
-      <image:loc>https://hookdept.com/wall/edge-wall-shell.jpg</image:loc>
-      <image:title>hookedept — every ad you need, made to order spec ad</image:title>
+      <image:loc>https://hookdept.com/wall/hadal-below.jpg</image:loc>
+      <image:title>Hadal | Dive watch</image:title>
     </image:image>
     <video:video>
-      <video:thumbnail_loc>https://hookdept.com/wall/edge-wall-shell.jpg</video:thumbnail_loc>
-      <video:title>Every ad you need. Made to order. — hookedept spec ad</video:title>
-      <video:description>Fifteen second vertical spec ad for hookedept A late-night scroll, a soda can with a clock face, three products and an end card. Uncommissioned work sample.</video:description>
-      <video:content_loc>https://hookdept.com/wall/edge-wall-shell.mp4</video:content_loc>
-      <video:duration>15</video:duration>
-      <video:publication_date>2026-12-26</video:publication_date>
-      <video:family_friendly>yes</video:family_friendly>
-      <video:live>no</video:live>
-    </video:video>
-    <image:image>
-      <image:loc>https://hookdept.com/wall/pip-pop.jpg</image:loc>
-      <image:title>PIP citrus soda — Pick your pop spec ad</image:title>
-    </image:image>
-    <video:video>
-      <video:thumbnail_loc>https://hookdept.com/wall/pip-pop.jpg</video:thumbnail_loc>
-      <video:title>Pick your pop — PIP citrus soda spec ad</video:title>
-      <video:description>Thirty second vertical drinks ad for a fictional citrus soda. Uncommissioned work sample with no brand involvement.</video:description>
-      <video:content_loc>https://hookdept.com/wall/pip-pop.mp4</video:content_loc>
-      <video:duration>30</video:duration>
-      <video:publication_date>2026-12-25</video:publication_date>
+      <video:thumbnail_loc>https://hookdept.com/wall/hadal-below.jpg</video:thumbnail_loc>
+      <video:title>Hadal | Dive watch</video:title>
+      <video:description>Independent premium watch concept ad.</video:description>
+      <video:content_loc>https://hookdept.com/wall/hadal-below.mp4</video:content_loc>
+      <video:duration>18</video:duration>
       <video:family_friendly>yes</video:family_friendly>
       <video:live>no</video:live>
     </video:video>
