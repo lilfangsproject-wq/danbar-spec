@@ -61,5 +61,4 @@ number that decides whether the product works.
 ## Links
 - Home: https://hookdept.com/
 - Terms: https://hookdept.com/terms.html
-- Source repository: https://github.com/lilfangsproject-wq/danbar-spec
 - Request an ad: mailto:hello@hookdept.com

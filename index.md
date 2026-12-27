@@ -81,4 +81,3 @@ through, that pack is not invoiced.
 
 - Home: https://hookdept.com/
 - Terms: https://hookdept.com/terms.html
-- Source: https://github.com/lilfangsproject-wq/danbar-spec
