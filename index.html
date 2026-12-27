@@ -22,7 +22,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://hookdept.com/wall/showreel-curated-20261227.jpg">
 <meta name="twitter:image:alt" content="Selected independent product ad concepts.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230a0a0b'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='19' fill='%231fe3c1' text-anchor='middle'%3EH%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2048%2048%22%3E%3Crect%20width%3D%2248%22%20height%3D%2248%22%20rx%3D%2210%22%20fill%3D%22%230a0a0b%22/%3E%3Cpath%20transform%3D%22translate%286%208%29%22%20fill%3D%22%231fe3c1%22%20d%3D%22M0%202h11l10%2014-10%2014H0l10-14zm16%200h11l10%2014-10%2014H16l10-14z%22/%3E%3C/svg%3E">
 <link rel="preload" href="assets/fonts/anton-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="wall/showreel-curated-20261227.jpg" as="image" fetchpriority="high">
@@ -183,7 +183,7 @@ details[open] p+p{margin-top:18px}
 .rate b,.rate svg{grid-row:1/3;grid-column:2;justify-self:end;font-size:27px;text-align:right;letter-spacing:-.03em}
 .rate svg{grid-column:3;font-size:19px}
 .rate small{font:500 13px var(--mono);display:block;color:var(--sub);letter-spacing:0}
-#start{padding-block:84px}
+.brief-section{padding:84px 0}
 #start h2{font-size:clamp(54px,6vw,96px)}
 #start p{font-size:19px;margin:20px 0 32px}
 #notice{display:block;margin-top:12px;color:var(--mint)}
@@ -292,6 +292,35 @@ dialog video{display:block;width:100%;height:min(72dvh,calc(96dvh - 116px),167vw
  header .brand{font-size:22px}
  header .btn.outline{padding-inline:11px}
 }
+
+.promise,#feedback{font-size:15px;color:var(--sub);line-height:1.48;margin-top:17px}
+.promise{display:flex;gap:9px;align-items:center}
+.promise:before{content:"";width:11px;height:6px;transform:translateY(-2px) rotate(-45deg);border:solid var(--mint);border-width:0 0 2px 2px}
+.reel:not(.expanded){aspect-ratio:27/16}
+.reel:not(.expanded) video{object-fit:cover}
+.control{background:linear-gradient(transparent,rgba(0,0,0,.77) 70%,rgba(0,0,0,.87))}
+#start{display:grid;grid-template-columns:42fr 53fr;gap:5%;align-items:start}
+#start h2{font-size:clamp(60px,6.45vw,96px)}
+#start p{max-width:34ch;margin-bottom:16px}
+#copy{color:var(--mint)}
+#brief{display:grid;gap:21px;min-width:0;max-width:620px}
+#brief label{font-weight:620}
+#brief label span{font-weight:450;color:var(--sub)}
+#brief :is(input,select,textarea){appearance:auto;margin:9px 0 0;display:block;width:100%;font:450 16px/1.4 Archivo,Arial,sans-serif;padding:14px 15px;min-height:52px;background:var(--ink-2);color:var(--paper);border:1px solid var(--grey-2);border-radius:var(--round);cursor:text;resize:vertical}
+#brief select{cursor:pointer}
+#brief :is(input,textarea)::placeholder{color:var(--grey);opacity:1}
+#brief .copytext{min-height:46px;font-weight:620}
+#brief .copytext:hover{color:var(--mint)}
+#feedback{margin:0}
+#notice:empty{display:none}
+#example{display:flex;align-items:center;gap:7px;color:var(--sub)}
+#example button{margin-left:auto;color:var(--mint);min-height:44px}
+#start #brief .actions{flex-direction:row;align-items:center;gap:clamp(14px,5vw,30px);flex-wrap:wrap}
+@media(max-width:620px){#start{padding-block:32px}#start p{margin-top:10px}#brief :is(input,select,textarea){padding:10px 12px;min-height:46px;margin-top:6px}#brief{gap:13px}#brief .btn{min-height:46px}}
+#rate>div:first-child a{min-height:32px}
+@media(max-width:950px){#start{grid-template-columns:1fr;gap:22px}#start h2 br{display:none}#start p{max-width:48ch}#brief{max-width:none;gap:15px}.promise,#feedback{font-size:14px}.promise{margin-top:13px}}
+@media(max-width:620px){.hero{padding-block:32px;gap:26px}.pitch p{margin:15px 0 20px}.pitch .actions{gap:20px}.pitch .actions>a:not(.btn){gap:7px}#start h2{font-size:13vw}#start p{margin:15px 0 5px}.control button:first-child{width:40px;height:40px}}
+@media(max-width:374px){.pitch .actions{gap:14px}.pitch .btn{padding-inline:13px;gap:8px;font-size:15px}}
 </style>
 </head>
 <body id="top">
@@ -306,8 +335,9 @@ dialog video{display:block;width:100%;height:min(72dvh,calc(96dvh - 116px),167vw
 <section class="hero wrap">
  <div class="pitch">
   <h1>Product ads<br><span>in 48 hours.</span></h1>
-  <p>Send your product link and price. Get a vertical video ad with voiceover and captions for <strong>US$79.</strong></p>
-  <div class="actions"><a class="btn" href="mailto:hello@hookdept.com?subject=Ad%20request%3A%20a%20video%20ad&amp;body=Hi%20Seth%2C%0A%0AI%E2%80%99m%20interested%20in%20a%20video%20ad.%0A%0AProduct%20link%3A%20%0APrice%20to%20show%3A%20%0AWhat%20I%E2%80%99d%20like%20to%20highlight%3A%20%0A">Get my ad <svg class="i arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="#work">See the work <svg class="i down" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v17m-7-7 7 7 7-7"/></svg></a></div>
+  <p>Send me your product link. I’ll make a vertical video ad with voiceover and captions for <strong>US$79.</strong></p>
+  <div class="actions"><a class="btn" href="mailto:hello@hookdept.com?subject=Ad%20request%3A%20a%20video%20ad&amp;body=Hi%20Seth%2C%0A%0AI%E2%80%99m%20interested%20in%20a%20video%20ad.%0A%0AProduct%20link%3A%20%0APrice%20to%20show%3A%20%0AWhat%20I%E2%80%99d%20like%20to%20highlight%3A%20%0A">Start my ad <svg class="i arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="#work">Watch the ads <svg class="i down" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v17m-7-7 7 7 7-7"/></svg></a></div>
+  <div class="promise">No deposit. Paid ad rights included.</div>
  </div>
  <div class="reel" id="reel" role="group" aria-label="Studio showreel">
   <video id="heroVid" src="wall/showreel-curated-20261227.mp4" poster="wall/showreel-curated-20261227.jpg" width="1152" height="768" muted loop playsinline preload="none" aria-label="Silent montage of six independent product ad concepts. Full ads below."></video>
@@ -322,7 +352,7 @@ dialog video{display:block;width:100%;height:min(72dvh,calc(96dvh - 116px),167vw
  </div>
 </section>
 <section class="wrap line" id="work">
- <div class="shelf"><h2>The work</h2></div>
+ <div class="shelf"><h2>Watch the ads</h2></div>
  <div class="wall" id="samples">
 <button type="button" class="card" data-video="wall/dog-water-one-more-sip.mp4" aria-label="Play One More Sip, Dog water bottle, 15 seconds">
  <span class="art"><img src="wall/dog-water-one-more-sip.jpg" loading="lazy" decoding="async" width="720" height="1280" alt=""><span class="playDot"><svg class="i play" aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 3 21 12 6 21z"/></svg></span><span class="runtime">0:15</span></span>
@@ -365,15 +395,27 @@ dialog video{display:block;width:100%;height:min(72dvh,calc(96dvh - 116px),167vw
 </section>
 <section class="wrap line split" id="rate">
  <div><h2>Pricing</h2><p>All prices in USD. Your first invoice comes on delivery.</p><p>Every video includes a 1080 × 1920 MP4, paid ad rights and one round of changes within seven days.</p><a href="terms.html">Read the terms <svg class="i arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
- <div><a class="rate" href="mailto:hello@hookdept.com?subject=Ad%20request%3A%20One%20video%20ad&amp;body=Hi%20Seth%2C%0A%0AI%E2%80%99m%20interested%20in%20One%20video%20ad.%0A%0AProduct%20link%3A%20%0APrice%20to%20show%3A%20%0AWhat%20I%E2%80%99d%20like%20to%20highlight%3A%20%0A" aria-label="Email Seth about One video ad, US$79, 48 hours"><strong>One video ad</strong><span>One opening, one edit, ready to run.</span><b>$79<small>48 hours</small></b><svg class="i arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a class="rate" href="mailto:hello@hookdept.com?subject=Ad%20request%3A%20Three%20video%20ads&amp;body=Hi%20Seth%2C%0A%0AI%E2%80%99m%20interested%20in%20Three%20video%20ads.%0A%0AProduct%20link%3A%20%0APrice%20to%20show%3A%20%0AWhat%20I%E2%80%99d%20like%20to%20highlight%3A%20%0A" aria-label="Email Seth about Three video ads, US$149, 72 hours"><strong>Three video ads</strong><span>Test three different openings for the same product. Includes a fourth written hook.</span><b>$149<small>72 hours</small></b><svg class="i arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a class="rate" href="mailto:hello@hookdept.com?subject=Ad%20request%3A%20Ten%20video%20ads&amp;body=Hi%20Seth%2C%0A%0AI%E2%80%99m%20interested%20in%20Ten%20video%20ads.%0A%0AProduct%20link%3A%20%0APrice%20to%20show%3A%20%0AWhat%20I%E2%80%99d%20like%20to%20highlight%3A%20%0A" aria-label="Email Seth about Ten video ads, US$490, Monthly"><strong>Ten video ads</strong><span>Five videos every fortnight and a monthly review of which openings held attention.</span><b>$490<small>Monthly</small></b><svg class="i arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a class="rate" href="mailto:hello@hookdept.com?subject=Ad%20request%3A%20Ad%20department&amp;body=Hi%20Seth%2C%0A%0AI%E2%80%99m%20interested%20in%20Ad%20department.%0A%0AProduct%20link%3A%20%0APrice%20to%20show%3A%20%0AWhat%20I%E2%80%99d%20like%20to%20highlight%3A%20%0A" aria-label="Email Seth about Ad department, US$2,900, Monthly"><strong>Ad department</strong><span>Up to 20 finished assets a month, including stills, cutdowns, launch notes and a performance review.</span><b>$2,900<small>Monthly</small></b><svg class="i arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a class="rate" href="mailto:hello@hookdept.com?subject=Ad%20request%3A%20Ten%20written%20hooks&amp;body=Hi%20Seth%2C%0A%0AI%E2%80%99m%20interested%20in%20Ten%20written%20hooks.%0A%0AProduct%20link%3A%20%0APrice%20to%20show%3A%20%0AWhat%20I%E2%80%99d%20like%20to%20highlight%3A%20%0A" aria-label="Email Seth about Ten written hooks, US$29, 48 hours"><strong>Ten written hooks</strong><span>Ten ranked opening lines, with a storyboard for the first three seconds of each.</span><b>$29<small>48 hours</small></b><svg class="i arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
+ <div><a class="rate" href="mailto:hello@hookdept.com?subject=Ad%20request%3A%20One%20video%20ad&amp;body=Hi%20Seth%2C%0A%0AI%E2%80%99m%20interested%20in%20One%20video%20ad.%0A%0AProduct%20link%3A%20%0APrice%20to%20show%3A%20%0AWhat%20I%E2%80%99d%20like%20to%20highlight%3A%20%0A" aria-label="Start a brief for One video ad, US$79, 48 hours"><strong>One video ad</strong><span>One opening, one edit, ready to run.</span><b>$79<small>48 hours</small></b><svg class="i arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a class="rate" href="mailto:hello@hookdept.com?subject=Ad%20request%3A%20Three%20video%20ads&amp;body=Hi%20Seth%2C%0A%0AI%E2%80%99m%20interested%20in%20Three%20video%20ads.%0A%0AProduct%20link%3A%20%0APrice%20to%20show%3A%20%0AWhat%20I%E2%80%99d%20like%20to%20highlight%3A%20%0A" aria-label="Start a brief for Three video ads, US$149, 72 hours"><strong>Three video ads</strong><span>Test three different openings for the same product. Includes a fourth written hook.</span><b>$149<small>72 hours</small></b><svg class="i arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a class="rate" href="mailto:hello@hookdept.com?subject=Ad%20request%3A%20Ten%20video%20ads&amp;body=Hi%20Seth%2C%0A%0AI%E2%80%99m%20interested%20in%20Ten%20video%20ads.%0A%0AProduct%20link%3A%20%0APrice%20to%20show%3A%20%0AWhat%20I%E2%80%99d%20like%20to%20highlight%3A%20%0A" aria-label="Start a brief for Ten video ads, US$490, Monthly"><strong>Ten video ads</strong><span>Five videos every fortnight and a monthly review of which openings held attention.</span><b>$490<small>Monthly</small></b><svg class="i arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a class="rate" href="mailto:hello@hookdept.com?subject=Ad%20request%3A%20Ad%20department&amp;body=Hi%20Seth%2C%0A%0AI%E2%80%99m%20interested%20in%20Ad%20department.%0A%0AProduct%20link%3A%20%0APrice%20to%20show%3A%20%0AWhat%20I%E2%80%99d%20like%20to%20highlight%3A%20%0A" aria-label="Start a brief for Ad department, US$2,900, Monthly"><strong>Ad department</strong><span>Up to 20 finished assets a month, including stills, cutdowns, launch notes and a performance review.</span><b>$2,900<small>Monthly</small></b><svg class="i arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a class="rate" href="mailto:hello@hookdept.com?subject=Ad%20request%3A%20Ten%20written%20hooks&amp;body=Hi%20Seth%2C%0A%0AI%E2%80%99m%20interested%20in%20Ten%20written%20hooks.%0A%0AProduct%20link%3A%20%0APrice%20to%20show%3A%20%0AWhat%20I%E2%80%99d%20like%20to%20highlight%3A%20%0A" aria-label="Start a brief for Ten written hooks, US$29, 48 hours"><strong>Ten written hooks</strong><span>Ten ranked opening lines, with a storyboard for the first three seconds of each.</span><b>$29<small>48 hours</small></b><svg class="i arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
 </section>
 <section class="wrap split line" id="answers"><h2>FAQ</h2><div><details><summary>What do I need to send?<svg class="i plus" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></svg></summary><p>Your product link, the price you want on screen and where to send the invoice. Photos, video or a feature you want to highlight are helpful, but optional.</p></details><details><summary>When does the 48-hour clock start?<svg class="i plus" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></svg></summary><p>When your link and price arrive on a working day, Perth time (GMT+8). Allow 72 hours for three ads. If I miss the agreed window and the delay wasn’t yours, tell me and the pack is free.</p></details><details><summary>Can I use the ad in paid campaigns?<svg class="i plus" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></svg></summary><p>Yes. You can run the finished files worldwide, for as long as you like, on paid and organic channels. There’s no renewal fee. Tell me before delivery if you’d prefer to keep your ad out of the portfolio.</p></details><details><summary>When do I pay?<svg class="i plus" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></svg></summary><p>I invoice your first pack on delivery. You have seven days to pay. No deposit or payment details are needed to start.</p></details><details><summary>What if I want changes?<svg class="i plus" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></svg></summary><p>One round of changes is included if you ask within seven days of delivery. That covers the on-screen price, text, shot order and voice. I’ll quote any further work first.</p></details><details><summary>How does the performance guarantee work?<svg class="i plus" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></svg></summary><p>If the pack doesn’t beat your current best ad on hook rate or click-through rate, I won’t invoice that pack. If you don’t have a baseline, email me before ordering so we can agree on a comparison. See the <a href="terms.html">full terms</a>.</p></details><details><summary>Who makes the ads?<svg class="i plus" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></svg></summary><p>I’m Seth, the editor behind hookedept in Perth, Australia. I write the script, cut the footage and check the final files. Your email comes straight to me.</p></details></div></section>
-<section class="wrap line" id="start">
- <h2>Send your product link.</h2>
- <p>Include the price you want on screen. I’ll reply within one working day.</p>
- <div class="actions"><a class="btn" href="mailto:hello@hookdept.com?subject=Ad%20request%3A%20a%20video%20ad&amp;body=Hi%20Seth%2C%0A%0AI%E2%80%99m%20interested%20in%20a%20video%20ad.%0A%0AProduct%20link%3A%20%0APrice%20to%20show%3A%20%0AWhat%20I%E2%80%99d%20like%20to%20highlight%3A%20%0A">Email your brief <svg class="i arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
- <button id="copy" aria-label="Copy hello@hookdept.com">hello@hookdept.com <svg class="i copy" aria-hidden="true" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5V3H3v13h2"/></svg></button></div>
+<section class="wrap line brief-section" id="start" aria-labelledby="startTitle">
+ <div>
+  <h2 id="startTitle">Start your <br>brief.</h2>
+  <p>Send me your product link and the price you want on screen. I’ll reply within one working day.</p>
+  <button id="copy" aria-label="Copy hello@hookdept.com">hello@hookdept.com <svg class="i copy" aria-hidden="true" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5V3H3v13h2"/></svg></button>
  <span id="notice" role="status"></span>
+ </div>
+ <form id="brief" hidden>
+  <label>What do you need?<select name="pack"><option>One video ad · US$79</option><option>Three video ads · US$149</option><option>Ten video ads · US$490 / month</option><option>Ad department · US$2,900 / month</option><option>Ten written hooks · US$29</option></select></label>
+  <label>Product link<input type="text" name="product" inputmode="url" autocapitalize="none" autocomplete="url" spellcheck="false" required maxlength="700" placeholder="yourstore.com/product"></label>
+  <label>Price to show<input name="price" type="text" required maxlength="65" placeholder="e.g. $49 or “No price”"></label>
+  <div id="example" hidden>Example: <strong></strong><button type="button" aria-label="Remove example">Remove</button></div>
+  <label>What should I highlight? <span>(optional)</span><textarea rows="2" maxlength="350" name="note" placeholder="A feature, an offer or an ad you liked"></textarea></label>
+  <div class="actions"><button class="btn" type="submit">Open email <svg class="i arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></button><button type="submit" value="copy" class="copytext">Copy brief</button></div>
+  <div id="feedback" role="status">Review the draft in your email app before sending.</div>
+  <textarea hidden readonly id="manual" aria-label="Your brief to copy" rows="6"></textarea>
+ </form>
+ <noscript><a class="btn" href="mailto:hello@hookdept.com">Email Seth</a></noscript>
 </section>
 </main>
 <footer class="wrap line"><a class="brand" href="#top" aria-label="hookedept home"><svg viewBox="0 0 42 32" aria-hidden="true"><path d="M0 2h11l10 14-10 14H0l10-14zm16 0h11l10 14-10 14H16l10-14z"/></svg>hookedept</a><span>Perth, Australia</span><div><a href="terms.html">Terms</a><a href="https://www.tiktok.com/@hookdept">TikTok</a></div></footer>
@@ -409,6 +451,7 @@ dialog video{display:block;width:100%;height:min(72dvh,calc(96dvh - 116px),167vw
  }
  hero.onclick=toggle.onclick=()=>{wantsPlay=hero.paused;syncReel()};
  hero.ontimeupdate=()=>{
+  document.querySelector('.clock').textContent='00:'+String(Math.ceil(Math.max(0,16-hero.currentTime))).padStart(2,'0');
   scrub.value=hero.currentTime;
   scrub.style.setProperty('--pos',100*hero.currentTime/16+'%');
  };
@@ -428,7 +471,6 @@ dialog video{display:block;width:100%;height:min(72dvh,calc(96dvh - 116px),167vw
   index=(i+playlist.length)%playlist.length;
   const card=playlist[index],name=card.querySelector('strong').textContent;
   $('#title').textContent=name;
-  $('#similar').href='mailto:hello@hookdept.com?subject='+encodeURIComponent('Ad in the style of '+name)+'&body='+encodeURIComponent('Hi Seth,\n\nI liked the '+name+' concept.\nProduct link: \nPrice to show: \n');
   video.pause();
   video.poster=card.querySelector('img').src;
   video.setAttribute('aria-label',name+' — independent concept ad');
@@ -462,6 +504,65 @@ dialog video{display:block;width:100%;height:min(72dvh,calc(96dvh - 116px),167vw
   try{await navigator.clipboard.writeText('hello@hookdept.com');$('#notice').textContent='Email address copied.'}
   catch{const r=document.createRange();r.selectNodeContents($('#copy'));const s=getSelection();s.removeAllRanges();s.addRange(r);$('#notice').textContent='Address selected. Use Copy to save it.'}
  };
+
+ const form=$('#brief'), fields=form.elements, message=$('#feedback'), manual=$('#manual');
+ const product=fields.product, price=fields.price, note=fields.note, pack=fields.pack;
+ form.hidden=false;
+ let example='';
+ function setExample(title){
+  example=title;
+  $('#example').hidden=!title;
+  $('#example strong').textContent=title;
+ }
+ $('#example button').onclick=()=>{setExample('');resetFeedback();note.focus()};
+ function resetFeedback(){
+  message.textContent='Review the draft in your email app before sending.';
+  manual.hidden=true;manual.value='';
+ }
+ form.addEventListener('input',e=>{e.target.setCustomValidity?.('');resetFeedback()});
+ function start(link,item,fromAd=false){
+  link.href='#start';
+  link.addEventListener('click',e=>{
+   if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;
+   if(item!==null)pack.selectedIndex=item;
+   setExample(fromAd?$('#title').textContent:'');
+   if(fromAd)dialog.close();
+   resetFeedback();
+   requestAnimationFrame(()=>product.focus({preventScroll:true}));
+  });
+ }
+ all('.rate').forEach((a,i)=>start(a,i));
+ start($('.pitch .btn'),0);
+ start($('.below .btn'),null);
+ start($('header .btn'),null);
+ start($('#similar'),0,true);
+ form.addEventListener('submit',async e=>{
+  e.preventDefault();
+  let raw=product.value.trim();
+  try{
+   if(!raw||/^[a-z][\w+.-]*:/i.test(raw)&&!/^https?:\/\//i.test(raw))throw Error();
+   const link=new URL(/^https?:\/\//i.test(raw)?raw:'https://'+raw);
+   if(!link.hostname.includes('.')||link.username||link.password)throw Error();
+   raw=link.href;
+  }catch{
+   product.setCustomValidity('Enter a product link, like yourstore.com/product.');
+   product.reportValidity();return;
+  }
+  if(!price.value.trim()){price.setCustomValidity('Enter a price or type “No price”.');price.reportValidity();return}
+  const body=['Hi Seth,','','I’m interested in: '+pack.value,'Product link: '+raw,'Price to show: '+price.value.trim()];
+  if(example)body.push('Example I liked: '+example);
+  if(note.value.trim())body.push('What to highlight: '+note.value.trim());
+  const text=body.join('\n');
+  const target='mailto:hello@hookdept.com?subject='+encodeURIComponent('Ad request: '+pack.value)+'&body='+encodeURIComponent(text);
+  manual.hidden=true;
+  if(e.submitter?.value==='copy'||target.length>1900){
+   try{await navigator.clipboard.writeText(text);message.textContent='Brief copied. Paste it into an email to hello@hookdept.com.'}
+   catch{manual.value=text;manual.hidden=false;manual.focus();manual.select();message.textContent='Copy the text below and email it to hello@hookdept.com.'}
+  }else{
+   message.textContent='If your email app didn’t open, copy the brief and email it to hello@hookdept.com.';
+   window.location.href=target;
+  }
+ });
 })();
 </script>
 </body>
