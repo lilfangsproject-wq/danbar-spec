@@ -32,6 +32,15 @@ Vertical video ads. Written hooks, ranked. Statics. Carousels. Cutdowns at 6, 10
 1:1, 4:5, 16:9 and 9:16. Thumbnails. Scripts. Landing page copy. Launch notes. Translations. Anything
 else: describe it and get a fixed quote before work starts.
 
+
+## Additional services
+
+- **Video repurposing:** Turn footage you already own into short-form edits for Reels, TikTok and Shorts. Cutdowns, captions and platform crops as scoped. Source footage, target platforms and number of clips.
+- **Ecommerce product imagery:** AI-assisted product renders, lifestyle visuals and listing assets from approved reference photos. Packaging, colours, labels and proportions checked against supplied references. Product photos and required formats.
+- **UGC creative direction:** Hooks, scripts, shot lists and creator briefs for brands and agencies with their own creators. Filming and production are not included unless agreed. Product, audience and objective.
+
+New services are quoted per brief. Scope, price, turnaround and usage rights are agreed before work starts. Existing product-ad packages are unchanged. Contact: hello@hookdept.com.
+
 ## Work shown on the page
 
 Six selected independent concepts, not paid endorsements. Includes AI footage and 3D animation.

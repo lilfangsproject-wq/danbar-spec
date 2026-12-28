@@ -2,7 +2,7 @@
   "name": "hookedept",
   "version": "1.0.0",
   "updated": "2026-12-27",
-  "description": "Independent video ad studio. Send a product link and price for a vertical ad with captions and voiceover.",
+  "description": "Independent product ads, video repurposing, ecommerce product imagery and UGC creative direction. Watch the hookedept showreel and request a quote.",
   "url": "https://hookdept.com/",
   "contact": "mailto:hello@hookdept.com",
   "capabilities": [
@@ -76,6 +76,24 @@
       },
       "turnaround": "P1M",
       "input": "One product range and the markets it sells in."
+    },
+    {
+      "id": "video-repurposing",
+      "name": "Video repurposing",
+      "description": "Turn footage you already own into short-form edits for Reels, TikTok and Shorts. Cutdowns, captions and platform crops as scoped.",
+      "input": "Source footage, target platforms and number of clips."
+    },
+    {
+      "id": "ecommerce-product-imagery",
+      "name": "Ecommerce product imagery",
+      "description": "AI-assisted product renders, lifestyle visuals and listing assets from approved reference photos. Packaging, colours, labels and proportions checked against supplied references.",
+      "input": "Product photos and required formats."
+    },
+    {
+      "id": "ugc-creative-direction",
+      "name": "UGC creative direction",
+      "description": "Hooks, scripts, shot lists and creator briefs for brands and agencies with their own creators. Filming and production are not included unless agreed.",
+      "input": "Product, audience and objective."
     }
   ],
   "serviceArea": "Worldwide",
@@ -139,5 +157,6 @@
       "duration": "PT18S",
       "note": "Independent premium watch concept ad."
     }
-  ]
+  ],
+  "serviceExpansionTerms": "New services are quoted per brief. Scope, price, turnaround and usage rights are agreed before work starts. Existing product-ad packages are unchanged."
 }
