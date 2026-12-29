@@ -1,6 +1,6 @@
 # hookedept
 
-Video ads, content editing and ecommerce creative for brands, agencies and creators. Existing product ads begin at US$79; other services are quoted per brief. Start at https://hookdept.com/#start or email hello@hookdept.com.
+Video ads, content editing and ecommerce creative for brands, agencies and creators. Your first single ad is US$69 if you’re a new customer; a standard single ad is US$79. Other services are quoted per brief. Start at https://hookdept.com/#start or email hello@hookdept.com.
 
 ## Product ad packages
 
@@ -14,12 +14,13 @@ between, because there is no agency.
 | Bought as | Price | Per video | Delivery |
 |---|---|---|---|
 | Ten written hooks | $29 | - | 48 hours |
-| One ad | $79 | 79 | 48 hours |
+| First single ad (new customers) | US$69 | 69 | 48 hours |
+| Standard single ad | US$79 | 79 | 48 hours |
 | Three ads, three hooks | $149 | 49.67 | 72 hours |
 | Ten a month | $490 | 49 | 5 a fortnight |
 | The ad department, monthly | $2,900 | - | up to 20 assets a month |
 
-USD. Paid ads usage included at every price. The pack is invoiced after delivery, then seven day terms.
+USD. One introductory ad per new customer. The introductory price does not apply to bundles, recurring packages or retainers. Paid ads usage included at every price. The pack is invoiced after delivery, then seven day terms.
 Nothing is charged before the files land. The ad department is one client at a time, so it is asked for,
 not ordered.
 
@@ -36,7 +37,7 @@ else: describe it and get a fixed quote before work starts.
 - **Ecommerce product imagery:** AI-assisted product renders, lifestyle visuals and listing assets from approved reference photos. Packaging, colours, labels and proportions checked against supplied references. Product photos and required formats.
 - **UGC creative direction:** Hooks, scripts, shot lists and creator briefs for brands and agencies with their own creators. Filming and production are not included unless agreed. Product, audience and objective.
 
-New services are quoted per brief. Scope, price, turnaround and usage rights are agreed before work starts. Existing product-ad packages are unchanged. Contact: hello@hookdept.com.
+New services are quoted per brief. Scope, price, turnaround and usage rights are agreed before work starts. Product-ad package scope is unchanged. Contact: hello@hookdept.com.
 
 ## Work shown on the page
 
@@ -69,8 +70,7 @@ holds 400 ml. That's one caliper, no refill."
 
 **What is this?** An ad department for businesses that need ads and do not want an agency.
 
-**What does it cost?** One ad is $79, three are $149, ten a month is $490, or
-$2,900 a month for the whole department.
+**What does it cost?** Your first single video ad is US$69 if you’re a new customer. One introductory ad per new customer. A standard single ad is US$79. Three ads are US$149, ten are US$490 a month, and the ad department is US$2,900 a month. Paid ad usage is included.
 
 **How fast is it?** One ad in 48 hours, 72 for three. The clock starts when the link and price arrive on a working day (GMT+8).
 

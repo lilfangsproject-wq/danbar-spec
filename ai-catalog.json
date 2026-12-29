@@ -2,7 +2,7 @@
   "name": "hookedept",
   "version": "1.0.0",
   "updated": "2026-12-29",
-  "description": "Product video ads, short-form editing, ecommerce imagery and UGC creative direction for brands and agencies. View independent creative work and start a brief.",
+  "description": "Product video ads, short-form editing, ecommerce imagery and UGC direction. First single ad US$69 for new customers (one per customer); standard single ad US$79.",
   "url": "https://hookdept.com/",
   "contact": "mailto:hello@hookdept.com",
   "capabilities": [
@@ -19,8 +19,19 @@
       "input": "One product URL, plus the price to show on screen."
     },
     {
+      "id": "introductory-single-ad",
+      "name": "First single vertical ad for new customers",
+      "description": "One 1080x1920 MP4 ad, one hook, captions burned in, delivered in 48 hours. One introductory ad per new customer, on the first single ad only. Not available for bundles, recurring packages or retainers.",
+      "price": {
+        "amount": 69,
+        "currency": "USD",
+        "unit": "ad"
+      },
+      "turnaround": "PT48H"
+    },
+    {
       "id": "single-ad",
-      "name": "Single vertical ad",
+      "name": "Standard single vertical ad",
       "description": "One 1080x1920 MP4 ad, one hook, captions burned in, delivered in 48 hours.",
       "price": {
         "amount": 79,
@@ -158,5 +169,5 @@
       "note": "Independent premium watch concept ad."
     }
   ],
-  "serviceExpansionTerms": "New services are quoted per brief. Scope, price, turnaround and usage rights are agreed before work starts. Existing product-ad packages are unchanged."
+  "serviceExpansionTerms": "New services are quoted per brief. Scope, price, turnaround and usage rights are agreed before work starts. Product-ad package scope is unchanged."
 }
