@@ -1,11 +1,8 @@
 # hookedept
 
-Every ad your company needs, made by one person, from one link. Video, hooks, statics, carousels,
-cutdowns, crops, launch notes. Any product, any market.
+Video ads, content editing and ecommerce creative for brands, agencies and creators. Existing product ads begin at US$79; other services are quoted per brief. Start at https://hookdept.com/#start or email hello@hookdept.com.
 
-You send one product link and the price to put on screen.
-
-## Why it is easy
+## Product ad packages
 
 No brief. No call. No onboarding document. The brief is the product link.
 The clock starts when the product link and price arrive on a working day (GMT+8).
@@ -33,9 +30,9 @@ Vertical video ads. Written hooks, ranked. Statics. Carousels. Cutdowns at 6, 10
 else: describe it and get a fixed quote before work starts.
 
 
-## Additional services
+## Quoted creative services
 
-- **Video repurposing:** Turn footage you already own into short-form edits for Reels, TikTok and Shorts. Cutdowns, captions and platform crops as scoped. Source footage, target platforms and number of clips.
+- **Video repurposing:** Turn footage you already own into short-form edits for Reels, TikTok and Shorts. One-off or recurring editing, cutdowns, captions and crops as scoped. Source footage, target platforms and number of clips.
 - **Ecommerce product imagery:** AI-assisted product renders, lifestyle visuals and listing assets from approved reference photos. Packaging, colours, labels and proportions checked against supplied references. Product photos and required formats.
 - **UGC creative direction:** Hooks, scripts, shot lists and creator briefs for brands and agencies with their own creators. Filming and production are not included unless agreed. Product, audience and objective.
 

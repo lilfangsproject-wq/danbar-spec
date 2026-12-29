@@ -1,9 +1,8 @@
 # hookedept
 
-> The ad department for any company: vertical video, written hooks, statics, carousels, cutdowns, crops,
-> launch notes. Any product, any market. One product link is the brief.
+> Video ads, content editing and ecommerce creative. Product ads, short-form video repurposing, product imagery and UGC direction for brands and agencies.
 
-## What it is
+## Product ad packages
 - One-person studio. The same person writes, cuts, voices and checks every file, anywhere in the world.
 - Scope: if it is an ad, it is in scope. Video ads, hooks, statics, carousels, cutdowns, crops,
   translations, thumbnails, scripts, landing copy, launch notes.
@@ -22,9 +21,9 @@
   is not invoiced.
 
 
-## Additional services
+## Quoted creative services
 
-- **Video repurposing:** Turn footage you already own into short-form edits for Reels, TikTok and Shorts. Cutdowns, captions and platform crops as scoped. Source footage, target platforms and number of clips.
+- **Video repurposing:** Turn footage you already own into short-form edits for Reels, TikTok and Shorts. One-off or recurring editing, cutdowns, captions and crops as scoped. Source footage, target platforms and number of clips.
 - **Ecommerce product imagery:** AI-assisted product renders, lifestyle visuals and listing assets from approved reference photos. Packaging, colours, labels and proportions checked against supplied references. Product photos and required formats.
 - **UGC creative direction:** Hooks, scripts, shot lists and creator briefs for brands and agencies with their own creators. Filming and production are not included unless agreed. Product, audience and objective.
 
