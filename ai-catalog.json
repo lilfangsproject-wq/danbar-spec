@@ -16,7 +16,7 @@
         "unit": "pack of three"
       },
       "turnaround": "PT72H",
-      "input": "One product URL, plus the price to show on screen."
+      "input": "A reply email and a product link. Confirm the price to show or choose to leave it out before production."
     },
     {
       "id": "introductory-single-ad",

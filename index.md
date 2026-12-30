@@ -1,13 +1,12 @@
 # hookedept
 
-Video ads, content editing and ecommerce creative for brands, agencies and creators. Your first single ad is US$69 if you’re a new customer; a standard single ad is US$79. Other services are quoted per brief. Start at https://hookdept.com/#start or email hello@hookdept.com.
+Product ads and short-form editing for brands, agencies and creators. The first single ad costs US$69 for a new customer. Standard single ads cost US$79. Editing is quoted per brief.
+
+Send a product link for an ad, or describe the footage and number of edits you need. Include a reply email. The form at https://hookdept.com/#start gives you a receipt once your enquiry is saved.
 
 ## Product ad packages
 
-No brief. No call. No onboarding document. The brief is the product link.
-The clock starts when the product link and price arrive on a working day (GMT+8).
-The person who writes the hook cuts the file and answers the email. There is no account manager in
-between, because there is no agency.
+Send the product link and confirm the price or choose to leave it out. Turnaround starts once both are confirmed on a working day (GMT+8).
 
 ## Prices
 
@@ -54,8 +53,7 @@ Showreel: https://hookdept.com/wall/showreel-curated-20261227.mp4
 
 ## Written briefs on the page
 
-Three products nobody hired me for. Each line is the opening I would shoot, written from the number that
-decides whether the product works.
+Three independent examples of how a product detail can open an ad.
 
 **Canopy drawer kit, $1,850 fitted.** "This drawer fits. Your fridge doesn't." / "Ten millimetres. That's
 what stops the slide closing."
@@ -68,22 +66,22 @@ holds 400 ml. That's one caliper, no refill."
 
 ## The short answers
 
-**What is this?** An ad department for businesses that need ads and do not want an agency.
+**What is this?** Product ads for sellers and editing support for businesses and agencies.
 
 **What does it cost?** Your first single video ad is US$69 if you’re a new customer. One introductory ad per new customer. A standard single ad is US$79. Three ads are US$149, ten are US$490 a month, and the ad department is US$2,900 a month. Paid ad usage is included.
 
-**How fast is it?** One ad in 48 hours, 72 for three. The clock starts when the link and price arrive on a working day (GMT+8).
+**How fast is it?** One ad in 48 hours, 72 for three. Send the product link and confirm the price or choose to leave it out. Turnaround starts once both are confirmed on a working day (GMT+8).
 
-**Do I need a brief?** No. One product URL, the price to show and what you want back.
+**Do I need a brief?** A product link or a short description of the edit is enough to enquire.
 
 **What if the ads are no good?** If a pack does not beat your current best ad on hook rate or click
 through, that pack is not invoiced.
 
-**Who am I dealing with?** Seth. One person writes, cuts, voices and checks every file.
+**Who am I dealing with?** Seth is your contact for quotes, edits and delivery.
 
 ## Links
 
-- Request an ad: mailto:hello@hookdept.com
+- Send a brief at https://hookdept.com/#start or email hello@hookdept.com.
 
 - Home: https://hookdept.com/
 - Terms: https://hookdept.com/terms.html
