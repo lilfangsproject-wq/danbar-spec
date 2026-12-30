@@ -1,7 +1,7 @@
 {
   "name": "hookedept",
   "version": "1.0.0",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "description": "Product video ads, short-form editing, ecommerce imagery and UGC direction. First single ad US$69 for new customers (one per customer); standard single ad US$79.",
   "url": "https://hookdept.com/",
   "contact": "mailto:hello@hookdept.com",
@@ -118,7 +118,7 @@
     "title": "hookedept showreel",
     "url": "https://hookdept.com/wall/showreel-curated-20261227.mp4",
     "duration": "PT16S",
-    "note": "Silent, three-panel montage of six selected independent concept ads."
+    "note": "Silent three-panel montage of six independent ad concepts."
   },
   "industries": [
     "consumer goods",
@@ -133,16 +133,46 @@
   ],
   "moreWorkSamples": [
     {
-      "title": "One More Sip | Dog water bottle",
-      "url": "https://hookdept.com/wall/dog-water-one-more-sip.mp4",
-      "duration": "PT15S",
-      "note": "Pet accessory concept, showing a portable water bottle in use."
-    },
-    {
       "title": "The Long Way | 4WD lighting",
       "url": "https://hookdept.com/wall/led-light-bar.mp4",
       "duration": "PT15S",
       "note": "Independent concept ad for LED light bars."
+    },
+    {
+      "title": "One AA | Battery",
+      "url": "https://hookdept.com/wall/one-aa.mp4",
+      "duration": "PT24S",
+      "note": "A single AA battery powers a city in this visual effects concept."
+    },
+    {
+      "title": "SwingMate | Roster app",
+      "url": "https://hookdept.com/wall/swingmate.mp4",
+      "duration": "PT30S",
+      "note": "Two brothers compare FIFO rosters to find a Saturday together."
+    },
+    {
+      "title": "Not My Shop | Studio promo",
+      "url": "https://hookdept.com/wall/not-my-shop.mp4",
+      "duration": "PT16S",
+      "note": "One presenter moves between a salon, a café and an eyewear shop."
+    },
+    {
+      "title": "First Light | Headlamp",
+      "url": "https://hookdept.com/wall/first-light.mp4",
+      "duration": "PT15S",
+      "note": "A hiker sets out before dawn to reach the summit for sunrise."
+    },
+    {
+      "title": "Wedding Lift | DashVac car vacuum",
+      "url": "https://hookdept.com/wall/dashvac.mp4",
+      "duration": "PT15S",
+      "note": "A wedding guest has seconds to clean the car seat before the groom gets in."
+    },
+    {
+      "title": "One More Sip | Dog water bottle",
+      "url": "https://hookdept.com/wall/dog-water-one-more-sip.mp4",
+      "duration": "PT15S",
+      "note": "Pet accessory concept, showing a portable water bottle in use."
     },
     {
       "title": "PIP | Citrus soda",

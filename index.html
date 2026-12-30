@@ -159,6 +159,11 @@ h2{font-size:clamp(40px,3.72vw,62px);line-height:1.06;font-weight:700;letter-spa
 .runtime{right:13px;border-radius:6px;padding:3px 6px;font-size:12px}
 .playDot{width:38px;height:38px;left:13px;border-radius:50%;display:grid;place-items:center;transition:background .25s,color .25s}
 @media(hover:hover){.card:hover img{transform:scale(1.045)}.card:hover .playDot{background:var(--mint);color:var(--ink)}}
+#extraWork{max-width:1020px;margin:32px auto 0;border-top:1px solid var(--rule)}
+#extraWork summary{font-size:17px;cursor:pointer;letter-spacing:normal}
+#extraWork summary:hover{color:var(--mint)}
+#extraWork[open] summary span:first-child,#extraWork:not([open]) summary span:nth-child(2){display:none}
+#extraWork .wall{margin:0 auto 8px}
 .below{margin-top:40px}
 .below p{font-size:14px;color:var(--grey);max-width:56ch}
 .split{display:grid;grid-template-columns:33% 1fr;gap:8%;padding:76px 0}
@@ -369,7 +374,7 @@ dialog video{display:block;width:100%;height:min(72dvh,calc(96dvh - 116px),167vw
   <div class="promise"><span>First ad US$69 for new customers. Standard US$79.<br>Editing quoted per brief. <a href="#work">Watch the ads</a></span></div>
  </div>
  <div class="reel" id="reel" role="group" aria-label="Studio showreel">
-  <video id="heroVid" src="wall/showreel-curated-20261227.mp4" poster="wall/showreel-curated-20261227.jpg" width="1152" height="768" muted loop playsinline preload="none" aria-label="Silent montage of six independent product ad concepts. Full ads below."></video>
+  <video id="heroVid" src="wall/showreel-curated-20261227.mp4" poster="wall/showreel-curated-20261227.jpg" width="1152" height="768" muted loop playsinline preload="none" aria-label="Silent montage of six independent concept ads."></video>
   <div class="control">
    <button id="heroToggle" aria-label="Play showreel"><svg class="i play" aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 3 21 12 6 21z"/></svg><svg class="i pause" aria-hidden="true" viewBox="0 0 24 24"><path stroke-width="4.5" d="M7.5 4v16m9-16v16"/></svg></button>
    <span>Showreel</span>
@@ -392,12 +397,31 @@ dialog video{display:block;width:100%;height:min(72dvh,calc(96dvh - 116px),167vw
 <section class="wrap line" id="work">
  <div class="shelf"><h2>Selected work</h2></div>
  <div class="wall" id="samples">
-<button type="button" class="card" data-video="wall/dog-water-one-more-sip.mp4" aria-label="Play One More Sip, Dog water bottle, 15 seconds">
- <span class="art"><img src="wall/dog-water-one-more-sip.jpg" loading="lazy" decoding="async" width="720" height="1280" alt=""><span class="playDot"><svg class="i play" aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 3 21 12 6 21z"/></svg></span><span class="runtime">0:15</span></span>
- <strong>One More Sip</strong><span>Dog water bottle</span></button>
 <button type="button" class="card" data-video="wall/led-light-bar.mp4" aria-label="Play The Long Way, 4WD lighting, 15 seconds">
  <span class="art"><img src="wall/led-light-bar.jpg" loading="lazy" decoding="async" width="720" height="1280" alt=""><span class="playDot"><svg class="i play" aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 3 21 12 6 21z"/></svg></span><span class="runtime">0:15</span></span>
  <strong>The Long Way</strong><span>4WD lighting</span></button>
+<button type="button" class="card" data-video="wall/one-aa.mp4" aria-label="Play One AA, Battery, 24 seconds">
+ <span class="art"><img src="wall/one-aa.jpg" loading="lazy" decoding="async" width="720" height="1280" alt=""><span class="playDot"><svg class="i play" aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 3 21 12 6 21z"/></svg></span><span class="runtime">0:24</span></span>
+ <strong>One AA</strong><span>Battery</span></button>
+<button type="button" class="card" data-video="wall/swingmate.mp4" aria-label="Play SwingMate, Roster app, 30 seconds">
+ <span class="art"><img src="wall/swingmate.jpg" loading="lazy" decoding="async" width="720" height="1280" alt=""><span class="playDot"><svg class="i play" aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 3 21 12 6 21z"/></svg></span><span class="runtime">0:30</span></span>
+ <strong>SwingMate</strong><span>Roster app</span></button>
+<button type="button" class="card" data-video="wall/not-my-shop.mp4" aria-label="Play Not My Shop, Studio promo, 16 seconds">
+ <span class="art"><img src="wall/not-my-shop.jpg" loading="lazy" decoding="async" width="720" height="1280" alt=""><span class="playDot"><svg class="i play" aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 3 21 12 6 21z"/></svg></span><span class="runtime">0:16</span></span>
+ <strong>Not My Shop</strong><span>Studio promo</span></button>
+<button type="button" class="card" data-video="wall/first-light.mp4" aria-label="Play First Light, Headlamp, 15 seconds">
+ <span class="art"><img src="wall/first-light.jpg" loading="lazy" decoding="async" width="720" height="1280" alt=""><span class="playDot"><svg class="i play" aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 3 21 12 6 21z"/></svg></span><span class="runtime">0:15</span></span>
+ <strong>First Light</strong><span>Headlamp</span></button>
+<button type="button" class="card" data-video="wall/dashvac.mp4" aria-label="Play Wedding Lift, DashVac car vacuum, 15 seconds">
+ <span class="art"><img src="wall/dashvac.jpg" loading="lazy" decoding="async" width="720" height="1280" alt=""><span class="playDot"><svg class="i play" aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 3 21 12 6 21z"/></svg></span><span class="runtime">0:15</span></span>
+ <strong>Wedding Lift</strong><span>DashVac car vacuum</span></button>
+ </div>
+ <details id="extraWork">
+  <summary><span>Show 5 more ads</span><span>Show fewer ads</span><svg class="i plus" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></svg></summary>
+  <div class="wall">
+<button type="button" class="card" data-video="wall/dog-water-one-more-sip.mp4" aria-label="Play One More Sip, Dog water bottle, 15 seconds">
+ <span class="art"><img src="wall/dog-water-one-more-sip.jpg" loading="lazy" decoding="async" width="720" height="1280" alt=""><span class="playDot"><svg class="i play" aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 3 21 12 6 21z"/></svg></span><span class="runtime">0:15</span></span>
+ <strong>One More Sip</strong><span>Dog water bottle</span></button>
 <button type="button" class="card" data-video="wall/pip-pop.mp4" aria-label="Play PIP, Citrus soda, 30 seconds">
  <span class="art"><img src="wall/pip-pop.jpg" loading="lazy" decoding="async" width="720" height="1280" alt=""><span class="playDot"><svg class="i play" aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 3 21 12 6 21z"/></svg></span><span class="runtime">0:30</span></span>
  <strong>PIP</strong><span>Citrus soda</span></button>
@@ -410,9 +434,10 @@ dialog video{display:block;width:100%;height:min(72dvh,calc(96dvh - 116px),167vw
 <button type="button" class="card" data-video="wall/hadal-below.mp4" aria-label="Play Hadal, Dive watch, 18 seconds">
  <span class="art"><img src="wall/hadal-below.jpg" loading="lazy" decoding="async" width="720" height="1280" alt=""><span class="playDot"><svg class="i play" aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 3 21 12 6 21z"/></svg></span><span class="runtime">0:18</span></span>
  <strong>Hadal</strong><span>Dive watch</span></button>
- </div>
+  </div>
+ </details>
  <div class="below">
-  <p>Independent concepts using 3D animation and AI footage. No brand commissioned or endorsed these ads.</p>
+  <p>Studio work and independent concept ads using 3D animation and AI footage. No brand endorsements.</p>
   <a class="btn outline" href="mailto:hello@hookdept.com?subject=Ad%20request%3A%20Single%20video%20ad&amp;body=Hi%20Seth%2C%0A%0AI%E2%80%99m%20interested%20in%3A%20Single%20video%20ad%0A%0ARequested%20rate%20%28choose%20one%29%3A%20US%2469%20for%20my%20first%20single%20ad%20as%20a%20new%20customer%20%28one%20per%20customer%29%2C%20or%20US%2479%20standard.%0A%0AProduct%20link%3A%20%0APrice%20to%20show%3A%20%0AWhat%20I%E2%80%99d%20like%20to%20highlight%3A%20%0A">Request an ad <svg class="i arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
  </div>
 </section>
@@ -508,10 +533,11 @@ dialog video{display:block;width:100%;height:min(72dvh,calc(96dvh - 116px),167vw
   all('header,footer,main>section:not(.hero),.pitch,.skip').forEach(el=>el.inert=full);
   expand.focus({preventScroll:true});
  };
- const playlist=all('#samples .card');
+ const playlist=all('#work .card'),extraWork=$('#extraWork');
  let index=0,opener=null;
  function show(i){
-  index=(i+playlist.length)%playlist.length;
+  const count=extraWork.open ? playlist.length : $('#samples').childElementCount;
+  index=(i+count)%count;
   const card=playlist[index],name=card.querySelector('strong').textContent;
   $('#title').textContent=name;
   video.pause();

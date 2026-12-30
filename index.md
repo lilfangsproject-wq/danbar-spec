@@ -40,12 +40,20 @@ New services are quoted per brief. Scope, price, turnaround and usage rights are
 
 ## Work shown on the page
 
-Six selected independent concepts, not paid endorsements. Includes AI footage and 3D animation.
+Six featured ads and five more examples. Includes studio work, AI footage and 3D animation.
 
 Showreel: https://hookdept.com/wall/showreel-curated-20261227.mp4
 
-- One More Sip (Dog water bottle): https://hookdept.com/wall/dog-water-one-more-sip.mp4
 - The Long Way (4WD lighting): https://hookdept.com/wall/led-light-bar.mp4
+- One AA (Battery): https://hookdept.com/wall/one-aa.mp4
+- SwingMate (Roster app): https://hookdept.com/wall/swingmate.mp4
+- Not My Shop (Studio promo): https://hookdept.com/wall/not-my-shop.mp4
+- First Light (Headlamp): https://hookdept.com/wall/first-light.mp4
+- Wedding Lift (DashVac car vacuum): https://hookdept.com/wall/dashvac.mp4
+
+### More ads
+
+- One More Sip (Dog water bottle): https://hookdept.com/wall/dog-water-one-more-sip.mp4
 - PIP (Citrus soda): https://hookdept.com/wall/pip-pop.mp4
 - Milky Pink (Lip gloss): https://hookdept.com/wall/gloss-not-glasses.mp4
 - Tempo (Focus timer): https://hookdept.com/wall/tempo.mp4

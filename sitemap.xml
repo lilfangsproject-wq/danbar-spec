@@ -4,7 +4,7 @@
         xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://hookdept.com/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -14,23 +14,9 @@
     <video:video>
       <video:thumbnail_loc>https://hookdept.com/wall/showreel-curated-20261227.jpg</video:thumbnail_loc>
       <video:title>hookedept showreel</video:title>
-      <video:description>Silent, three-panel montage of six selected independent concept ads.</video:description>
+      <video:description>Silent three-panel montage of six independent ad concepts.</video:description>
       <video:content_loc>https://hookdept.com/wall/showreel-curated-20261227.mp4</video:content_loc>
       <video:duration>16</video:duration>
-      <video:publication_date>2026-12-27</video:publication_date>
-      <video:family_friendly>yes</video:family_friendly>
-      <video:live>no</video:live>
-    </video:video>
-    <image:image>
-      <image:loc>https://hookdept.com/wall/dog-water-one-more-sip.jpg</image:loc>
-      <image:title>One More Sip | Dog water bottle</image:title>
-    </image:image>
-    <video:video>
-      <video:thumbnail_loc>https://hookdept.com/wall/dog-water-one-more-sip.jpg</video:thumbnail_loc>
-      <video:title>One More Sip | Dog water bottle</video:title>
-      <video:description>Pet accessory concept, showing a portable water bottle in use.</video:description>
-      <video:content_loc>https://hookdept.com/wall/dog-water-one-more-sip.mp4</video:content_loc>
-      <video:duration>15</video:duration>
       <video:publication_date>2026-12-27</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
       <video:live>no</video:live>
@@ -45,6 +31,90 @@
       <video:description>Independent concept ad for LED light bars.</video:description>
       <video:content_loc>https://hookdept.com/wall/led-light-bar.mp4</video:content_loc>
       <video:duration>15</video:duration>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:live>no</video:live>
+    </video:video>
+    <image:image>
+      <image:loc>https://hookdept.com/wall/one-aa.jpg</image:loc>
+      <image:title>One AA | Battery</image:title>
+    </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://hookdept.com/wall/one-aa.jpg</video:thumbnail_loc>
+      <video:title>One AA | Battery</video:title>
+      <video:description>A single AA battery powers a city in this visual effects concept.</video:description>
+      <video:content_loc>https://hookdept.com/wall/one-aa.mp4</video:content_loc>
+      <video:duration>24</video:duration>
+      <video:publication_date>2026-12-30</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:live>no</video:live>
+    </video:video>
+    <image:image>
+      <image:loc>https://hookdept.com/wall/swingmate.jpg</image:loc>
+      <image:title>SwingMate | Roster app</image:title>
+    </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://hookdept.com/wall/swingmate.jpg</video:thumbnail_loc>
+      <video:title>SwingMate | Roster app</video:title>
+      <video:description>Two brothers compare FIFO rosters to find a Saturday together.</video:description>
+      <video:content_loc>https://hookdept.com/wall/swingmate.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-30</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:live>no</video:live>
+    </video:video>
+    <image:image>
+      <image:loc>https://hookdept.com/wall/not-my-shop.jpg</image:loc>
+      <image:title>Not My Shop | Studio promo</image:title>
+    </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://hookdept.com/wall/not-my-shop.jpg</video:thumbnail_loc>
+      <video:title>Not My Shop | Studio promo</video:title>
+      <video:description>One presenter moves between a salon, a café and an eyewear shop.</video:description>
+      <video:content_loc>https://hookdept.com/wall/not-my-shop.mp4</video:content_loc>
+      <video:duration>16</video:duration>
+      <video:publication_date>2026-12-30</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:live>no</video:live>
+    </video:video>
+    <image:image>
+      <image:loc>https://hookdept.com/wall/first-light.jpg</image:loc>
+      <image:title>First Light | Headlamp</image:title>
+    </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://hookdept.com/wall/first-light.jpg</video:thumbnail_loc>
+      <video:title>First Light | Headlamp</video:title>
+      <video:description>A hiker sets out before dawn to reach the summit for sunrise.</video:description>
+      <video:content_loc>https://hookdept.com/wall/first-light.mp4</video:content_loc>
+      <video:duration>15</video:duration>
+      <video:publication_date>2026-12-30</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:live>no</video:live>
+    </video:video>
+    <image:image>
+      <image:loc>https://hookdept.com/wall/dashvac.jpg</image:loc>
+      <image:title>Wedding Lift | DashVac car vacuum</image:title>
+    </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://hookdept.com/wall/dashvac.jpg</video:thumbnail_loc>
+      <video:title>Wedding Lift | DashVac car vacuum</video:title>
+      <video:description>A wedding guest has seconds to clean the car seat before the groom gets in.</video:description>
+      <video:content_loc>https://hookdept.com/wall/dashvac.mp4</video:content_loc>
+      <video:duration>15</video:duration>
+      <video:publication_date>2026-12-30</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:live>no</video:live>
+    </video:video>
+    <image:image>
+      <image:loc>https://hookdept.com/wall/dog-water-one-more-sip.jpg</image:loc>
+      <image:title>One More Sip | Dog water bottle</image:title>
+    </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://hookdept.com/wall/dog-water-one-more-sip.jpg</video:thumbnail_loc>
+      <video:title>One More Sip | Dog water bottle</video:title>
+      <video:description>Pet accessory concept, showing a portable water bottle in use.</video:description>
+      <video:content_loc>https://hookdept.com/wall/dog-water-one-more-sip.mp4</video:content_loc>
+      <video:duration>15</video:duration>
+      <video:publication_date>2026-12-27</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
       <video:live>no</video:live>
     </video:video>
